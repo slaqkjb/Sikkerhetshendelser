@@ -6,7 +6,9 @@ iPhone-app som viser dagens cybersikkerhetshendelser som kort. Eier: Kenneth (Gi
 
 1. **Innhentingsjobb** (`hent-saker.js`, Node 24, ingen pakker): henter RSS-kilder, sender artiklene til Claude API, og skriver `saker.json` pluss `arkiv/ÅÅÅÅ-MM-DD.json` og `arkiv/index.json`.
 2. **Tidsplan** (`.github/workflows/daglig.yml`): kjører jobben ca. 06:30, 12:30 og 17:30 norsk tid og committer resultatet. Kan også startes manuelt (workflow_dispatch).
-3. **App** (`App.js`, Expo / React Native, kun innebygde komponenter): leser JSON fra `https://raw.githubusercontent.com/slaqkjb/Sikkerhetshendelser/main/`. Kjøres foreløpig i Expo Snack / Expo Go.
+3. **App** (`app/`, Expo SDK 58 / React Native, kun innebygde komponenter): all appkode ligger i `app/App.js`, som leser JSON fra `https://raw.githubusercontent.com/slaqkjb/Sikkerhetshendelser/main/`. Testes i Expo Snack / Expo Go ved å lime inn `app/App.js`. `app.json` har bundle-ID `no.slaqkjb.sikkerhetshendelser`, `eas.json` har profilene `preview` og `production`.
+
+Innhentingsjobben bruker ingen npm-pakker og kjøres fra roten. `node_modules` finnes bare i `app/`.
 
 ## Dataformat (saker.json)
 
@@ -28,7 +30,7 @@ iPhone-app som viser dagens cybersikkerhetshendelser som kort. Eier: Kenneth (Gi
 }
 ```
 
-Endres formatet, må både `hent-saker.js` og `App.js` oppdateres.
+Endres formatet, må både `hent-saker.js` og `app/App.js` oppdateres.
 
 ## Viktige valg
 
@@ -41,12 +43,11 @@ Endres formatet, må både `hent-saker.js` og `App.js` oppdateres.
 
 ## Status
 
-Fungerer: innhenting, arkiv, Norge-merking, appen i Expo Go med ekte saker.
+Fungerer: innhenting, arkiv, Norge-merking, appen i Expo Go med ekte saker. Appen er et Expo-prosjekt i `app/`.
 
 ## Gjenstår
 
-- Legge `App.js` inn i repoet som et Expo-prosjekt (i dag ligger den bare i Expo Snack).
-- Apple Developer Program, bygg med EAS og distribusjon via TestFlight, senere App Store.
+- Apple Developer Program (innmeldt, venter på godkjenning), bygg med EAS og distribusjon via TestFlight, senere App Store.
 - Push-varsler (krever eget bygg, ikke Expo Go).
 - Flere norske kilder (Datatilsynet har ingen bekreftet RSS-adresse ennå).
 - Vurdere privat repo for koden og eget offentlig repo kun for JSON-dataene.
