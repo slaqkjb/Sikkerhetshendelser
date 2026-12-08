@@ -150,8 +150,13 @@ async function spoerClaude(artikler) {
       max_tokens: 8000,
       system: INSTRUKS,
       tools: [VERKTOY],
-      tool_choice: { type: 'tool', name: 'lagre_saker' },
-      messages: [{ role: 'user', content: 'Artikler:\n\n' + liste }],
+      tool_choice: { type: 'auto' },
+      messages: [
+        {
+          role: 'user',
+          content: 'Artikler:\n\n' + liste + '\n\nLever utvalget ved å kalle verktøyet lagre_saker. Ikke svar med vanlig tekst.',
+        },
+      ],
     }),
     signal: AbortSignal.timeout(180000),
   });
@@ -159,8 +164,18 @@ async function spoerClaude(artikler) {
   if (!svar.ok) throw new Error(`Claude API svarte ${svar.status}: ${await svar.text()}`);
   const data = await svar.json();
   const blokk = (data.content || []).find((b) => b.type === 'tool_use');
-  if (!blokk || !Array.isArray(blokk.input.saker)) throw new Error('Fikk ikke saker tilbake fra modellen');
-  return blokk.input.saker;
+  if (blokk && Array.isArray(blokk.input.saker)) return blokk.input.saker;
+
+  // Reserveløsning: modellen svarte med tekst i stedet for verktøykall. Prøv å lese JSON fra teksten.
+  const tekst = (data.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
+  const m = tekst.match(/\{[\s\S]*\}/);
+  if (m) {
+    try {
+      const obj = JSON.parse(m[0]);
+      if (Array.isArray(obj.saker)) return obj.saker;
+    } catch (e) {}
+  }
+  throw new Error('Fikk ikke saker tilbake fra modellen (stop_reason: ' + data.stop_reason + ')');
 }
 
 // ---------- Hovedløp ----------
