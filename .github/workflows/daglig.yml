@@ -1,0 +1,34 @@
+# Legges i repoet som .github/workflows/daglig.yml
+name: Hent dagens saker
+
+on:
+  schedule:
+    # Tidene er i UTC. 05:30, 11:30 og 16:30 UTC = 06:30, 12:30 og 17:30 norsk vintertid.
+    - cron: '30 5,11,16 * * *'
+  workflow_dispatch: # gir en «Run workflow»-knapp for manuell kjøring
+
+permissions:
+  contents: write
+
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Hent og oppsummer saker
+        run: node hent-saker.js
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      - name: Lagre saker.json i repoet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add saker.json
+          git diff --cached --quiet || git commit -m "Oppdaterte saker"
+          git push
