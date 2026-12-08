@@ -1,16 +1,16 @@
 {
   "dato": "2026-12-08",
-  "oppdatert": "2026-12-08T17:35:35.244Z",
+  "oppdatert": "2026-12-08T17:39:25.566Z",
   "saker": [
     {
       "id": "2026-12-08-1",
-      "tittel": "Exchange-nulldagsfeil under aktiv utnyttelse, ingen patch",
+      "tittel": "Exchange-sårbarhet CVE-2026-145693 utnyttes aktivt uten patch",
       "kategori": "teknologi",
       "alvorlighet": "kritisk",
       "status": "bekreftet",
-      "sammendrag": "Microsoft melder at en ukjent sårbarhet (CVE-2026-145693, CVSS 9,3) i Outlook Web Access på lokal Exchange Server utnyttes aktivt. CISA har lagt den til i KEV-katalogen og krever tiltak innen torsdag.",
-      "tekst": "Microsoft opplyste søndag at angripere utnytter en tidligere ukjent sårbarhet i webmail-grensesnittet til lokal Exchange Server. En spesiallaget e-post kan kjøre skadelig JavaScript i leserens økt når den åpnes og visse andre vilkår er oppfylt. Feilen er registrert som CVE-2026-145693 med CVSS 9,3. Det fantes ingen patch da saken ble omtalt. CISA la sårbarheten til i katalogen over utnyttede sårbarheter mandag og ga amerikanske etater frist til torsdag for å redusere risikoen.",
-      "betydning": "Norske virksomheter som driver Exchange Server selv, bør følge Microsofts anbefalte tiltak umiddelbart og vurdere å begrense tilgangen til OWA til de en patch er tilgjengelig.",
+      "sammendrag": "Microsoft melder at en ukjent sårbarhet i Outlook Web Access i lokal Exchange Server utnyttes aktivt. CISA har lagt den til i KEV-katalogen og pålagt amerikanske etater å tiltak innen torsdag.",
+      "tekst": "Microsoft opplyste søndag at angripere utnytter en tidligere ukjent sårbarhet (CVE-2026-145693, CVSS 9,3) i webmail-grensesnittet til lokal Exchange Server. En spesiallaget e-post kan kjøre skadelig JavaScript i leserens webmail-økt når den åpnes og visse andre vilkår er oppfylt. Det fantes ingen patch da saken ble omtalt. CISA la sårbarheten til i katalogen over utnyttede sårbarheter mandag og ga amerikanske etater frist til torsdag for å redusere risikoen.",
+      "betydning": "Norske virksomheter som driver egen Exchange Server med OWA tilgjengelig bør følge Microsofts anbefalte tiltak umiddelbart og se etter tegn på kompromittering av e-postkontoer.",
       "norge": false,
       "kilder": [
         {
@@ -37,9 +37,9 @@
       "kategori": "teknologi",
       "alvorlighet": "kritisk",
       "status": "bekreftet",
-      "sammendrag": "Angripere tok over to bot-kontoer hos HashiCorp og stjal hemmeligheter, blant annet legitimasjon som kan brukes til å signere og publisere utgivelser. Selskapet har begrenset nye utgivelser og ber kunder pause automatiske oppgraderinger.",
-      "tekst": "Angriperne misbrukte to automasjonskontoer for å kjøre kode som stjal legitimasjon i 12 repositorier, deriblant Vault og flere Terraform-leverandører. Det antas at nøkler for signering av utgivelser er stjålet. HashiCorp har begrenset nye programvareutgivelser og anbefaler brukere å unngå automatiske oppgraderinger av Terraform, Vault og andre produkter en periode. Foreløpig er det ikke funnet bevis for at utgivelser er manipulert.",
-      "betydning": "Norske virksomheter som bruker Terraform eller Vault i CI/CD-løyper bør pause automatiske oppgraderinger og verifisere artefakter, siden angrepet kan ramme leverandørkjeden.",
+      "sammendrag": "Angripere kompromitterte to bot-kontoer hos HashiCorp og kjørte kode som stjal hemmeligheter i 12 repositorier. HashiCorp har begrenset nye utgivelser og råder kunder til å pause automatiske oppgraderinger.",
+      "tekst": "Angripere misbrukte to automatiseringskontoer hos HashiCorp til å kjøre arbeidsflyter som stjal legitimasjon i 12 repositorier, blant andre Vault og sentrale Terraform-leverandører. Det kan ha gitt tilgang til legitimasjon som brukes til å signere og publisere programvare. HashiCorp har begrenset nye utgivelser og anbefaler å unngå automatiske oppgraderinger av Terraform, Vault og andre produkter inntil videre. Selskapet hadde ikke funnet bevis for videre skade på det tidspunktet.",
+      "betydning": "Norske virksomheter som bruker Terraform eller Vault i automatiserte pipelines bør pause automatiske oppgraderinger og verifisere at installerte versjoner er legitime.",
       "norge": false,
       "kilder": [
         {
@@ -58,30 +58,13 @@
     },
     {
       "id": "2026-12-08-3",
-      "tittel": "Fortra tilbakekaller alle Cobalt Strike-lisensnøkler etter angrep",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Fortra har tatt nedlastingsserveren for Cobalt Strike offline og tilbakekalt alle lisensnøkler etter det selskapet kaller en «AI-drevet cybersikkerhetshendelse».",
-      "tekst": "Fortra bekrefter en hendelse som selskapet beskriver som AI-drevet. Som følge av dette er nedlastingsserveren for Cobalt Strike tatt ned, og alle lisensnøkler er tilbakekalt. Omfanget og hva angriperne fikk tilgang til, går ikke frem av oppsummeringen.",
-      "betydning": "Virksomheter med legitim bruk av Cobalt Strike, for eksempel i red team-arbeid, mister tilgang til verktøyet til nye nøkler er utstedt.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-4",
-      "tittel": "Munich Re tok systemer offline etter angrep",
+      "tittel": "Munich Re tok systemer offline etter dataangrep",
       "kategori": "finans",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Forsikringsselskapet Munich Re opplyser at flere konsernenheter ble utsatt for angrep forrige uke. Systemer ble tatt ned som forholdsregel, og en «kontrollert omstart» er satt i gang.",
-      "tekst": "Munich Re opplyser at selskapet oppdaget og håndterte angrep mot «flere konsernenheter» i forrige uke. Systemer ble tatt ned globalt som en forholdsregel. Denne uken er en kontrollert omstart påbegynt. Hvem som står bak, og om data er stjålet, er ikke oppgitt.",
-      "betydning": "Munich Re er et stort globalt gjenforsikringsselskap, så hendelsen kan få følger for forsikringsbransjen, også norske kunder og samarbeidspartnere.",
+      "sammendrag": "Forsikringsselskapet Munich Re oppdaget angrep mot flere konsernenheter og tok systemer ned globalt som forholdsregel. Selskapet har startet en kontrollert oppstart.",
+      "tekst": "Munich Re opplyser at selskapet i forrige uke oppdaget og håndterte cyberangrep rettet mot flere konsernenheter. Systemer ble tatt offline som en forholdsregel, og selskapet har satt i gang en «kontrollert restart» denne uken. Det er ikke oppgitt hvem som står bak eller om data er stjålet.",
+      "betydning": "Munich Re er en stor reassurandør, og driftsstans kan påvirke forsikringsmarkedet og leverandørkjeder. Norske forsikringsselskaper og kunder bør følge med på eventuelle konsekvenser.",
       "norge": false,
       "kilder": [
         {
@@ -91,14 +74,35 @@
       ]
     },
     {
+      "id": "2026-12-08-4",
+      "tittel": "Transnet Port Terminals erklærer force majeure etter dataangrep",
+      "kategori": "transport",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Den sørafrikanske havneoperatøren Transnet Port Terminals tok terminalsystemet NAVIS offline etter at skadevare ble oppdaget fredag. Selskapet har erklært force majeure.",
+      "tekst": "Transnet Port Terminals (TPT) opplyser at skadevare ble oppdaget fredag, og at driftssystemet NAVIS for containerterminaler ble tatt offline. Selskapet har erklært force majeure og jobber med å gjenopprette driften. Det er ikke oppgitt hvem som står bak angrepet.",
+      "betydning": "Forstyrrelser i store havner kan gi forsinkelser i globale forsyningskjeder, også for norske importører og eksportører som bruker sørafrikanske havner.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-5",
-      "tittel": "Nestlé undersøker hackerangrep etter datatyveripåstand",
+      "tittel": "Nestlé undersøker angrep – hackere hevder å ha stjålet data",
       "kategori": "handel",
       "alvorlighet": "hoy",
       "status": "ubekreftet",
-      "sammendrag": "To hackergrupper hevder å ha stjålet over 987 000 ansatt- og partnerposter fra Nestlé. Selskapet etterforsker en sikkerhetshendelse.",
-      "tekst": "Nestlé undersøker en hendelse etter at to hackergrupper har hevdet at de har brutt seg inn i selskapets systemer og stjålet bedriftsdata. Gruppene oppgir at de har tatt mer enn 987 000 poster om ansatte og partnere. Selskapet har bekreftet at det etterforsker, men påstandene om datatyveri er ikke verifisert.",
-      "betydning": "Nestlé har stor virksomhet i Norden. Norske ansatte og partnere kan i prinsippet være berørt, men det er ikke bekreftet.",
+      "sammendrag": "To hackergrupper hevder å ha stjålet over 987 000 ansatt- og partnerposter fra Nestlé. Selskapet etterforsker hendelsen.",
+      "tekst": "Nestlé undersøker en sikkerhetshendelse etter at to hackergrupper hevder å ha brutt seg inn i selskapets systemer og stjålet bedriftsdata. Gruppene oppgir å ha tatt over 987 000 poster om ansatte og partnere. Påstandene er ikke verifisert, og omfanget er uklart.",
+      "betydning": "Nestlé har stor tilstedeværelse i Norden og Norge, og ansatte og samarbeidspartnere kan bli utsatt for målrettet phishing hvis data er lekket.",
       "norge": false,
       "kilder": [
         {
@@ -113,34 +117,34 @@
     },
     {
       "id": "2026-12-08-6",
-      "tittel": "Transnet Port Terminals erklærer force majeure etter angrep",
-      "kategori": "transport",
+      "tittel": "DoorDash-lekkasje: 274 millioner e-postadresser i HIBP",
+      "kategori": "handel",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Den sørafrikanske havneoperatøren TPT tok terminalsystemet NAVIS offline etter at skadevare ble oppdaget fredag, og har erklært force majeure.",
-      "tekst": "Transnet Port Terminals opplyser at skadelig programvare ble funnet på fredag. Operatøren tok derfor det sentrale terminalstyringssystemet NAVIS offline. Selskapet har erklært force majeure og jobber med å gjenopprette driften i containerterminalene.",
-      "betydning": "Forstyrrelser i en stor sørafrikansk havn kan gi forsinkelser i globale logistikkjeder, også for norske importører og eksportører som bruker ruten.",
+      "sammendrag": "Have I Been Pwned har mottatt 274 millioner unike e-postadresser som angivelig stammer fra DoorDash-innbruddet. En angriper har publisert et utvalg på 6,9 millioner poster.",
+      "tekst": "Have I Been Pwned har mottatt 274 millioner unike e-postadresser som angivelig er hentet fra DoorDash-hacket som ble kjent forrige uke. En trusselaktør har publisert et utvalg på 6,9 millioner poster som påstås å være stjålet fra selskapet.",
+      "betydning": "Nordmenn som har brukt DoorDash eller dets tjenester, for eksempel Wolt, kan være berørt og bør være oppmerksomme på phishing. Slik tilknytning er ikke bekreftet i artiklene.",
       "norge": false,
       "kilder": [
         {
-          "navn": "The Record",
-          "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack"
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
         },
         {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
         }
       ]
     },
     {
       "id": "2026-12-08-7",
-      "tittel": "LG Energy Solution stanset global produksjon etter angrep",
+      "tittel": "LG Energy Solution stanset global produksjon etter dataangrep",
       "kategori": "industri",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Batteriprodusenten LG Energy Solution stanset produksjonen ved alle fabrikker globalt som forholdsregel etter et cyberangrep i helgen. Produksjonen er nå gjenopptatt.",
-      "tekst": "LG Energy Solution oppdaget et eksternt cyberangrep i helgen og tok systemer offline. Selskapet stanset produksjonen ved alle anlegg globalt. Selskapet leverer batterier til store bilprodusenter som Tesla og General Motors. Produksjonen er nå gjenopptatt.",
-      "betydning": "Hendelsen viser hvordan angrep på sentrale underleverandører kan forstyrre bilindustriens forsyningskjede, også i Europa.",
+      "sammendrag": "Batteriprodusenten LG Energy Solution tok systemer offline etter et eksternt dataangrep og stanset produksjon ved alle globale anlegg. Produksjonen er nå gjenopptatt.",
+      "tekst": "LG Energy Solution oppdaget et dataangrep i helgen og stanset som en forholdsregel produksjonen ved alle globale fabrikker. Selskapet tok systemer proaktivt offline og leverer blant annet til Tesla og General Motors. Produksjonen er siden gjenopptatt.",
+      "betydning": "Angrepet viser hvordan produksjonsstans hos en sentral batterileverandør kan ramme bilindustrien og leverandørkjeder, også i Norge og Norden.",
       "norge": false,
       "kilder": [
         {
@@ -155,22 +159,18 @@
     },
     {
       "id": "2026-12-08-8",
-      "tittel": "TeamViewer varsler kritisk sårbarhetskjede med CVSS 10,0",
+      "tittel": "Fortra tilbakekaller alle Cobalt Strike-lisensnøkler etter angrep",
       "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "TeamViewer har sluppet oppdateringer for alle støttede plattformer som lukker en sårbarhetskjede (CVE-2026-125690, CVSS 10,0) som kan gi kodekjøring over nettverk.",
-      "tekst": "TeamViewer ba mandag kundene om å patche umiddelbart. Sårbarhetskjeden kan gjøre det mulig for en angriper å kjøre kode på sårbare enheter over nettverk. Feilen har høyeste alvorlighetsgrad, 10,0. Det er ikke oppgitt at den utnyttes aktivt.",
-      "betydning": "TeamViewer er utbredt i norske virksomheter, og alle installasjoner bør oppdateres raskt.",
+      "sammendrag": "Fortra har tatt Cobalt Strikes nedlastingsserver offline og trukket tilbake alle lisensnøkler etter det selskapet kaller en «AI-drevet sikkerhetshendelse».",
+      "tekst": "Fortra har tatt nedlastingsserveren for Cobalt Strike ut av drift og tilbakekalt alle lisensnøkler. Selskapet beskriver bakgrunnen som en AI-drevet cybersikkerhetshendelse. Detaljer om omfang og angriper var ikke oppgitt i artikkelen.",
+      "betydning": "Norske sikkerhetsteam som bruker Cobalt Strike til red teaming må påregne at lisensene ikke virker til Fortra har ordnet opp.",
       "norge": false,
       "kilder": [
         {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-        },
-        {
           "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+          "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
         }
       ]
     }
