@@ -1,0 +1,91 @@
+# Bygger iPhone-appen med EAS og sender den til TestFlight.
+# Startes manuelt: Actions → «Bygg til TestFlight» → Run workflow.
+#
+# Krever disse GitHub-secretene (Settings → Secrets and variables → Actions):
+#   EXPO_TOKEN          tilgangstoken fra expo.dev
+#   EXPO_PROJECT_ID     prosjekt-ID fra expo.dev
+#   ASC_APP_ID          Apple ID for appen i App Store Connect (bare tall)
+#   ASC_KEY_ID          nøkkel-ID for App Store Connect API-nøkkelen
+#   ASC_ISSUER_ID       utsteder-ID (Issuer ID) fra samme side
+#   ASC_PRIVATE_KEY     hele innholdet i .p8-filen
+#   APPLE_TEAM_ID       team-ID fra developer.apple.com → Membership
+# Ingen av verdiene skrives til repoet eller loggen.
+name: Bygg til TestFlight
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bygg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: app
+    env:
+      EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+      EXPO_ASC_API_KEY_PATH: ${{ github.workspace }}/app/asc-api-key.p8
+      EXPO_ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      EXPO_ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      EXPO_APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      EXPO_APPLE_TEAM_TYPE: INDIVIDUAL
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - name: Sjekk at secretene finnes
+        env:
+          EXPO_PROJECT_ID: ${{ secrets.EXPO_PROJECT_ID }}
+          ASC_APP_ID: ${{ secrets.ASC_APP_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+        run: |
+          mangler=0
+          for navn in EXPO_TOKEN EXPO_PROJECT_ID ASC_APP_ID EXPO_ASC_KEY_ID EXPO_ASC_ISSUER_ID ASC_PRIVATE_KEY EXPO_APPLE_TEAM_ID; do
+            if [ -z "${!navn}" ]; then echo "Mangler secret for $navn"; mangler=1; fi
+          done
+          exit $mangler
+
+      - name: Installer pakker
+        run: npm ci
+
+      - name: Klargjør nøkkel og innstillinger
+        env:
+          EXPO_PROJECT_ID: ${{ secrets.EXPO_PROJECT_ID }}
+          ASC_APP_ID: ${{ secrets.ASC_APP_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+        run: |
+          printf '%s\n' "$ASC_PRIVATE_KEY" > asc-api-key.p8
+          chmod 600 asc-api-key.p8
+          node -e "
+            const fs = require('fs');
+            const app = JSON.parse(fs.readFileSync('app.json', 'utf8'));
+            app.expo.extra = { ...(app.expo.extra || {}), eas: { projectId: process.env.EXPO_PROJECT_ID } };
+            fs.writeFileSync('app.json', JSON.stringify(app, null, 2));
+            const eas = JSON.parse(fs.readFileSync('eas.json', 'utf8'));
+            eas.submit.production.ios = {
+              ascAppId: process.env.ASC_APP_ID,
+              appleTeamId: process.env.EXPO_APPLE_TEAM_ID,
+              ascApiKeyPath: './asc-api-key.p8',
+              ascApiKeyId: process.env.EXPO_ASC_KEY_ID,
+              ascApiKeyIssuerId: process.env.EXPO_ASC_ISSUER_ID,
+            };
+            fs.writeFileSync('eas.json', JSON.stringify(eas, null, 2));
+          "
+
+      - name: Bygg appen (tar 15–40 minutter)
+        run: npx --yes eas-cli@latest build --platform ios --profile production --non-interactive --wait
+
+      - name: Send til TestFlight
+        run: npx --yes eas-cli@latest submit --platform ios --profile production --latest --non-interactive --wait
+
+      - name: Slett nøkkelfilen
+        if: always()
+        run: rm -f asc-api-key.p8

@@ -8,6 +8,8 @@ iPhone-app som viser dagens cybersikkerhetshendelser som kort. Eier: Kenneth (Gi
 2. **Tidsplan** (`.github/workflows/daglig.yml`): kjører jobben ca. 06:30, 12:30 og 17:30 norsk tid og committer resultatet. Kan også startes manuelt (workflow_dispatch).
 3. **App** (`app/`, Expo SDK 58 / React Native, kun innebygde komponenter): all appkode ligger i `app/App.js`, som leser JSON fra `https://raw.githubusercontent.com/slaqkjb/Sikkerhetshendelser/main/`. Testes i Expo Snack / Expo Go ved å lime inn `app/App.js`. `app.json` har bundle-ID `no.slaqkjb.sikkerhetshendelser`, `eas.json` har profilene `preview` og `production`.
 
+4. **TestFlight-bygg** (`.github/workflows/testflight.yml`, startes manuelt): bygger appen med EAS og sender den til TestFlight. Alle konto-ID-er og nøkler ligger som GitHub-secrets (se toppen av filen) og settes inn i `app.json`/`eas.json` bare under kjøringen. Eieren har ikke administratorrettigheter på PC-en, så bygging skjer på GitHub, ikke lokalt.
+
 Innhentingsjobben bruker ingen npm-pakker og kjøres fra roten. `node_modules` finnes bare i `app/`.
 
 ## Dataformat (saker.json)
