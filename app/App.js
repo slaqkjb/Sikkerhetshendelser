@@ -1,5 +1,5 @@
 // Dagens sikkerhetshendelser – versjon 2 (ekte saker, arkiv, Norge-filter)
-// Lim inn som App.js i snack.expo.dev og åpne i Expo Go.
+// Expo-prosjekt i mappen app/. Kan fortsatt limes inn som App.js i snack.expo.dev.
 // Bruker bare innebygde React Native-komponenter – ingen ekstra pakker.
 
 import React, { useEffect, useMemo, useState } from 'react';
