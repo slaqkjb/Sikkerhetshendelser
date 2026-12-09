@@ -1,0 +1,66 @@
+# Midlertidig: sjekker kandidat-RSS-kilder. Fjernes etter bruk.
+name: Midlertidig kildesjekk
+on:
+  push:
+    branches: [claude/sweet-allen-yaxqcy]
+    paths: ['.github/workflows/kildesjekk.yml']
+permissions:
+  contents: read
+jobs:
+  sjekk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Sjekk kilder
+        run: |
+          cat > sjekk.js <<'JS'
+          const liste = `
+          NSM nyheter|https://nsm.no/rss
+          NSM aktuelt|https://nsm.no/aktuelt/rss
+          NSM rss xml|https://nsm.no/rss.xml
+          Datatilsynet|https://www.datatilsynet.no/rss/
+          Datatilsynet nyheter|https://www.datatilsynet.no/aktuelt/rss/
+          Kode24|https://www.kode24.no/rss
+          Computerworld NO|https://www.cw.no/rss
+          NRK siste|https://www.nrk.no/toppsaker.rss
+          E24|https://e24.no/rss2/
+          Version2 DK|https://www.version2.dk/rss
+          Computer Sweden|https://computersweden.se/feed/
+          CERT-SE|https://www.cert.se/feed.rss
+          CFCS DK|https://www.cfcs.dk/da/rss/
+          Dark Reading|https://www.darkreading.com/rss.xml
+          The Register sec|https://www.theregister.com/security/headlines.atom
+          Help Net Security|https://www.helpnetsecurity.com/feed/
+          DataBreaches.net|https://databreaches.net/feed/
+          NCSC UK|https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
+          CERT-EU|https://cert.europa.eu/publications/security-advisories-rss
+          Ransomware.live|https://www.ransomware.live/rss.xml
+          Cybernews|https://cybernews.com/feed/
+          Risky Business|https://risky.biz/feeds/risky-business-news/
+          SANS ISC|https://isc.sans.edu/rssfeed_full.xml
+          Schneier|https://www.schneier.com/feed/atom/
+          Microsoft MSRC|https://api.msrc.microsoft.com/update-guide/rss
+          NSM varsler|https://nsm.no/fagomrader/digital-sikkerhet/nasjonalt-cybersikkerhetssenter/varsler-fra-ncsc/rss
+          Digi.no sikkerhet|https://www.digi.no/emne/sikkerhet/rss
+          Tek.no|https://www.tek.no/rss
+          Politiet|https://www.politiet.no/rss/
+          Finanstilsynet|https://www.finanstilsynet.no/rss/nyheter/
+          `.trim().split('\n').map((l) => l.trim().split('|'));
+          (async () => {
+            for (const [navn, url] of liste) {
+              try {
+                const svar = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (DagensSikkerhetshendelser RSS-leser)' }, signal: AbortSignal.timeout(20000) });
+                const t = await svar.text();
+                const n = (t.match(/<(item|entry)[\s>]/gi) || []).length;
+                const d = (t.match(/<(pubDate|updated|published|dc:date)>([^<]+)/i) || [])[2] || '';
+                const titler = [...t.matchAll(/<title[^>]*>(?:<!\[CDATA\[)?([^<\]]+)/gi)].slice(1, 4).map((m) => m[1].trim()).join(' | ');
+                console.log(`RESULTAT|${navn}|${svar.status}|${n}|${d}|${titler.slice(0, 200)}`);
+              } catch (e) {
+                console.log(`RESULTAT|${navn}|FEIL ${e.message}|0||`);
+              }
+            }
+          })();
+          JS
+          node sjekk.js
