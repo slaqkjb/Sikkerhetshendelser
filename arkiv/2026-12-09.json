@@ -1,0 +1,182 @@
+{
+  "dato": "2026-12-09",
+  "oppdatert": "2026-12-09T01:58:56.779Z",
+  "saker": [
+    {
+      "id": "2026-12-09-1",
+      "tittel": "Aktivt utnyttet Exchange-sårbarhet uten patch",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Microsoft advarer om at angripere utnytter en kritisk, ennå ikke rettet sårbarhet i Exchange Server. CISA har pålagt amerikanske etater å redusere risikoen innen torsdag.",
+      "tekst": "Sårbarheten (CVE-2026-145693, CVSS 9.3) er en spoofing-feil i Exchange Server og angår Outlook Web Access. Angripere utnytter den til å lese eller sende e-post fra sårbare postkasser. Feilen ble ikke rettet i desember-oppdateringene fra Microsoft, som ellers omfattet over tusen sårbarheter og to utnyttede zero-days. CISA la feilen i katalogen over utnyttede sårbarheter og ga etatene frist til torsdag for å gjennomføre avbøtende tiltak.",
+      "betydning": "Norske virksomheter med Exchange Server tilgjengelig fra internett bør innføre Microsofts avbøtende tiltak straks og følge med på tegn til misbruk av postkasser.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-2",
+      "tittel": "HashiCorp stanser utgivelser etter angrep på automatiseringskontoer",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Angripere misbrukte to av HashiCorps bot-kontoer og stjal hemmeligheter, blant annet legitimasjon som kan brukes til å signere og levere utgivelser. Selskapet har begrenset nye utgivelser.",
+      "tekst": "Ifølge forskere ble HashiCorps egne automasjonskontoer brukt til å kjøre kode som stjal legitimasjon i selskapets repositorier. Angrepet skjedde sent i forrige uke. HashiCorp har begrenset nye programvareutgivelser og ber brukere om midlertidig å unngå automatiske oppgraderinger av Terraform, Vault og andre produkter.",
+      "betydning": "Norske virksomheter som bruker Terraform eller Vault i automatiserte pipelines bør sette automatiske oppgraderinger på pause og følge selskapets veiledning.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-3",
+      "tittel": "Fortra tilbakekaller alle Cobalt Strike-lisensnøkler etter AI-drevet hendelse",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Fortra har tatt nedlastingsserveren for Cobalt Strike ned og tilbakekalt alle lisensnøkler etter det selskapet beskriver som en «AI-drevet sikkerhetshendelse».",
+      "tekst": "Fortra tok forholdsregler i forrige uke og har nå tilbakekalt alle gjeldende lisensnøkler for Cobalt Strike. Undersøkelsen pågår. Selskapet mener at kundeinformasjon og nedlastingspakker for Cobalt Strike ikke er berørt.",
+      "betydning": "Virksomheter og sikkerhetsteam som bruker Cobalt Strike til testing må regne med at lisensene må fornyes. Hendelsen viser at leverandører av sikkerhetsverktøy også er mål.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-4",
+      "tittel": "Latitude.sh stenger virtuelle maskiner etter sikkerhetshendelse",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Skyleverandøren Latitude.sh har stengt kundenes tilgang til virtuelle maskiner og tatt administrasjonstjenestene offline mens de undersøker en sikkerhetshendelse.",
+      "tekst": "Alle kunder er bedt om å bytte root-passord, kontrollere SSH-nøkler, rotere lagrede hemmeligheter og følge med på mistenkelig aktivitet. Det australske morselskapet Megaport har varslet handelsstopp. Artikkelen oppgir ikke omfang eller angriper.",
+      "betydning": "Norske virksomheter som bruker Latitude.sh må følge leverandørens anbefalinger og rotere legitimasjon og nøkler.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-5",
+      "tittel": "KI-støttet angriper stjal rundt 9000 MFA-hemmeligheter fra Apereo CAS",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "En ukjent aktør brukte en LLM-støttet arbeidsflyt til å kompromittere tre organisasjoner som kjører Apereo CAS, og stjal autentiseringshemmeligheter.",
+      "tekst": "CrowdStrike beskriver et «menneskestyrt agentisk angrep» mellom 4. og 9. oktober 2026. Aktøren kompromitterte Apereo CAS-servere, en åpen kildekode-løsning for single sign-on, hos tre enheter. Rundt 9000 MFA-hemmeligheter ble stjålet. Hvert angrep var ifølge CrowdStrike raskere og teknisk mer avansert enn det forrige.",
+      "betydning": "Virksomheter som bruker Apereo CAS bør kontrollere serverne for kompromittering og rotere MFA-hemmeligheter og annen legitimasjon.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-6",
+      "tittel": "Datainnbrudd hos Australia Post rammer 5 millioner kunder og ansatte",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Australia Post bekrefter at data om 5 millioner kunder og 335 000 nåværende og tidligere ansatte er stjålet.",
+      "tekst": "Angripere stjal kundedata og data om ansatte. Ansattes opplysninger inkluderte lønn og navn på pensjonsfond, så de ble hardere rammet enn kundene. Selskapet har offentliggjort bruddet.",
+      "betydning": "Saken viser hvor sensitive personalopplysninger kan bli eksponert ved innbrudd i store virksomheter. Den angår ikke Norge direkte.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-7",
+      "tittel": "AGCO rammet av dataangrep: PTx-produksjon og ordrer forstyrret",
+      "kategori": "industri",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Landbruksmaskinprodusenten AGCO melder om et cyberangrep mot forretningsområdet PTx som har forstyrret produksjonen og forsinket kundeordrer.",
+      "tekst": "AGCO har meldt hendelsen til den amerikanske børstilsynet SEC. PTx, selskapets satsing på presisjonslandbruk og autonome systemer, har ifølge The Record vært nede siden november. Produksjonen er forstyrret og kundeordrer er forsinket.",
+      "betydning": "Hendelsen viser hvordan angrep på industrikonsern kan gi langvarige produksjonsstans og leveringsforsinkelser som rammer kunder og forhandlere.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+        },
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/agco-agriculture-company-ptx-hacked"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-8",
+      "tittel": "Nestlé undersøker påstått datatyveri fra to hackergrupper",
+      "kategori": "handel",
+      "alvorlighet": "middels",
+      "status": "ubekreftet",
+      "sammendrag": "Nestlé undersøker en mulig sikkerhetshendelse etter at to hackergrupper hevder å ha stjålet over 987 000 poster om ansatte og partnere.",
+      "tekst": "Gruppene hevder å ha brutt seg inn i selskapets systemer og stjålet bedriftsdata. Nestlé etterforsker saken. Påstandene om omfanget er ikke uavhengig bekreftet.",
+      "betydning": "Hvis påstandene stemmer, kan ansatte og forretningspartnere bli utsatt for målrettet phishing. Norske partnere og leverandører bør være oppmerksomme.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
+        }
+      ]
+    }
+  ]
+}
