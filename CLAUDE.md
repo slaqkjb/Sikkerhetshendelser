@@ -49,8 +49,8 @@ Fungerer: innhenting, arkiv, Norge-merking, appen i Expo Go med ekte saker. Appe
 
 ## Gjenstår
 
-- Apple Developer Program (innmeldt, venter på godkjenning), bygg med EAS og distribusjon via TestFlight, senere App Store.
+- Apple Developer Program er godkjent. Gjenstår: GitHub-secrets for TestFlight-bygget, første bygg med EAS og distribusjon via TestFlight, senere App Store.
 - Push-varsler (krever eget bygg, ikke Expo Go).
-- Flere norske kilder (Datatilsynet har ingen bekreftet RSS-adresse ennå).
+- Flere norske kilder. Datatilsynet, Kode24 og Computerworld har ingen RSS-strøm som virker (sjekket 9.12.2026). NRK og E24 virker, men gir mye støy. Ransomware.live er valgt bort fordi den bygger på angripernes egne påstander.
 - Vurdere privat repo for koden og eget offentlig repo kun for JSON-dataene.
 - Følge med på API-kostnad per kjøring.

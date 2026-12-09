@@ -17,11 +17,17 @@ const KILDER = [
   { navn: 'The Hacker News', url: 'https://feeds.feedburner.com/TheHackersNews' },
   { navn: 'CISA', url: 'https://www.cisa.gov/cybersecurity-advisories/all.xml' },
   { navn: 'Digi.no', url: 'https://www.digi.no/rss' },
+  { navn: 'NSM', url: 'https://nsm.no/fagomrader/digital-sikkerhet/nasjonalt-cybersikkerhetssenter/varsler-fra-ncsc/rss' },
+  { navn: 'CERT-SE', url: 'https://www.cert.se/feed.rss' },
+  { navn: 'Version2', url: 'https://www.version2.dk/rss' },
+  { navn: 'DataBreaches.net', url: 'https://databreaches.net/feed/' },
+  { navn: 'Dark Reading', url: 'https://www.darkreading.com/rss.xml' },
+  { navn: 'CERT-EU', url: 'https://cert.europa.eu/publications/security-advisories-rss' },
 ];
 
 const MODELL = process.env.MODELL || 'claude-sonnet-5-5';
 const TIMER_TILBAKE = 36; // hvor gamle artikler som tas med
-const MAKS_ARTIKLER = 120;
+const MAKS_ARTIKLER = 150;
 const MAKS_SAKER = 8;
 const UTFIL = 'saker.json';
 const ARKIV = 'arkiv';
