@@ -3,8 +3,12 @@ name: Hent dagens saker
 
 on:
   schedule:
-    # Tidene er i UTC. 05:30, 11:30 og 16:30 UTC = 06:30, 12:30 og 17:30 norsk vintertid.
-    - cron: '30 5,11,16 * * *'
+    # Kjører én gang om dagen, kl. 07:00 norsk tid. GitHub bruker UTC, så begge
+    # tidspunktene står her: 06:00 UTC er 07:00 om vinteren, 05:00 UTC er 07:00
+    # om sommeren. Steget «Sjekk tidspunkt» hopper over det som ikke passer.
+    # GitHub kan starte planlagte jobber noen minutter for sent.
+    - cron: '0 5 * * *'
+    - cron: '0 6 * * *'
   workflow_dispatch: # gir en «Run workflow»-knapp for manuell kjøring
 
 permissions:
@@ -14,18 +18,37 @@ jobs:
   hent:
     runs-on: ubuntu-latest
     steps:
+      - name: Sjekk tidspunkt
+        id: tid
+        env:
+          PLAN: ${{ github.event.schedule }}
+        run: |
+          # Manuell kjøring går alltid. Planlagt kjøring bare når UTC-tidspunktet er 07:00 i Norge.
+          if [ -z "$PLAN" ]; then echo "kjor=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$(TZ=Europe/Oslo date +%z)" = "+0200" ]; then riktig='0 5 * * *'; else riktig='0 6 * * *'; fi
+          if [ "$PLAN" = "$riktig" ]; then
+            echo "kjor=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Hopper over: '$PLAN' er ikke 07:00 norsk tid i dag."
+            echo "kjor=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v5
+        if: steps.tid.outputs.kjor == 'true'
 
       - uses: actions/setup-node@v5
+        if: steps.tid.outputs.kjor == 'true'
         with:
           node-version: 24
 
       - name: Hent og oppsummer saker
+        if: steps.tid.outputs.kjor == 'true'
         run: node hent-saker.js
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
       - name: Lagre saker og arkiv i repoet
+        if: steps.tid.outputs.kjor == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
