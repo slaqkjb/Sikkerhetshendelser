@@ -1,16 +1,16 @@
 {
   "dato": "2026-12-09",
-  "oppdatert": "2026-12-09T09:24:20.833Z",
+  "oppdatert": "2026-12-09T09:39:16.835Z",
   "saker": [
     {
       "id": "2026-12-09-1",
-      "tittel": "Exchange-sårbarhet utnyttes aktivt og er ikke rettet",
+      "tittel": "Exchange-sårbarhet utnyttes aktivt – ingen permanent patch ennå",
       "kategori": "teknologi",
       "alvorlighet": "kritisk",
       "status": "bekreftet",
-      "sammendrag": "Angripere utnytter en kritisk, ennå ikke rettet sårbarhet i Outlook Web Access på Exchange Server. CISA har lagt den til i katalogen over utnyttede sårbarheter og krever tiltak fra amerikanske etater.",
-      "tekst": "Sårbarheten (CVE-2026-145693, CVSS 9.3) er beskrevet som en spoofing-sårbarhet i Exchange Server. Angripere bruker den til å lese eller sende e-post fra sårbare postkasser. Microsofts desemberoppdateringer, som rettet over 1300 sårbarheter, inneholdt ikke noen rettelse for denne feilen. CISA la feilen i KEV-katalogen og ga amerikanske føderale etater frist til torsdag for å redusere risikoen.",
-      "betydning": "Norske virksomheter som driver egne Exchange-servere med OWA tilgjengelig fra internett bør følge Microsofts råd om avbøtende tiltak og se etter tegn på misbruk, siden det ikke finnes noen patch.",
+      "sammendrag": "Microsoft advarer om en kritisk sårbarhet (CVE-2026-145693) i Exchange Server som angripere allerede utnytter. Det finnes foreløpig bare en midlertidig avbøtende løsning.",
+      "tekst": "Sårbarheten CVE-2026-145693 (CVSS 9.3) er en spoofing-feil i Outlook Web Access i Exchange Server. Den kan gi vilkårlig JavaScript i brukerens nettleser, og angripere utnytter den til å lese eller sende e-post fra sårbare postkasser. Microsoft har ikke utgitt en permanent sikkerhetsoppdatering og sier at den kommer for Exchange Server Subscription Edition. Den var heller ikke del av desembers patch tuesday. CISA har lagt sårbarheten i KEV-katalogen og har pålagt amerikanske føderale etater å avbøte den innen torsdag. CERT-SE og CERT-EU har sendt ut egne varsler.",
+      "betydning": "Virksomheter med lokal Exchange-server bør umiddelbart sjekke at Microsofts avbøtende tiltak er innført, særlig på servere som er eksponert mot internett.",
       "norge": false,
       "kilder": [
         {
@@ -26,20 +26,28 @@
           "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
         },
         {
+          "navn": "CERT-SE",
+          "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-ms-exchange.html"
+        },
+        {
           "navn": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-023/"
         }
       ]
     },
     {
       "id": "2026-12-09-2",
-      "tittel": "NemesIIS: kritisk feil i ASP.NET gir uautentisert kodekjøring",
+      "tittel": "NemesIIS: kritisk ASP.NET-feil gir ekstern kodekjøring på IIS",
       "kategori": "teknologi",
-      "alvorlighet": "kritisk",
+      "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Microsoft har rettet en kritisk sårbarhet (CVE-2026-142748, CVSS 9.8) i klassisk ASP.NET på IIS. Én uautentisert HTTP-forespørsel kan gi kodekjøring.",
-      "tekst": "Feilen, kalt NemesIIS, rammer uoppdaterte IIS-servere med ASP.NET aktivert, og kan ramme applikasjoner som Exchange, RD Web Access og Citrix-portaler. Microsoft rettet den i den månedlige oppdateringen, og forskerne har publisert tekniske detaljer. Separat har forskere fra HWG Sababa og Equixly vist i laboratorium at en lekkasje i HTTP.sys (IIS2Bleed) kan avsløre ASP.NET-nøkler og gi kommandokjøring uten innlogging. Artiklene oppgir ikke at NemesIIS er utnyttet i angrep.",
-      "betydning": "Norske virksomheter med IIS-baserte webapplikasjoner eller portaler bør installere desemberoppdateringene raskt, siden tekniske detaljer nå er offentlige.",
+      "sammendrag": "Microsoft har rettet CVE-2026-142748 (CVSS 9.8), som lar en uautentisert angriper kjøre kode på IIS-servere med ASP.NET via én enkelt HTTP-forespørsel. Forskere har publisert tekniske detaljer.",
+      "tekst": "Sårbarheten, kalt NemesIIS, rammer klassisk ASP.NET på .NET Framework og ble rettet i desembers patch tuesday. Applikasjoner bygget på IIS og ASP.NET kan angripes uten innlogging, og BleepingComputer nevner blant annet Exchange, RD Web Access og Citrix-portaler som eksempler. Forskere har dessuten vist at en separat HTTP.sys-feil (iis2bleed, CVE-2026-145705) kan lekke minne og konfigurasjon. Det kan avsløre kryptografiske nøkler og gi kodekjøring uten innlogging. I artiklene står det ikke at feilene utnyttes aktivt, men CERT-EU omtaler dem som kritiske.",
+      "betydning": "Norske virksomheter som kjører IIS med ASP.NET bør prioritere desemberoppdateringen, siden tekniske detaljer allerede er offentlige.",
       "norge": false,
       "kilder": [
         {
@@ -53,52 +61,26 @@
         {
           "navn": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+        },
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
         }
       ]
     },
     {
       "id": "2026-12-09-3",
-      "tittel": "Over 10 000 norske webservere er fortsatt sårbare",
-      "kategori": "offentlig",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Tre uker etter at NSM ba alle oppdatere, er over 10 000 norske webservere fortsatt sårbare.",
-      "tekst": "Ifølge Digi.no følger få virksomheter rådet fra Nasjonal sikkerhetsmyndighet om å oppdatere. Over 10 000 norske webservere er fortsatt sårbare tre uker etter oppfordringen. Artikkelutdraget oppgir ikke hvilken sårbarhet det gjelder.",
-      "betydning": "Mange norske virksomheter har fortsatt åpne sårbarheter på servere som er tilgjengelige fra internett. Det gir angripere et enkelt angrepsmål.",
-      "norge": true,
-      "kilder": [
-        {
-          "navn": "Digi.no",
-          "url": "https://www.digi.no/sikkerhet/nsm-varslet-om-kritisk-sarbarhet-men-nesten-ingen-folger-radene/7192695"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-4",
-      "tittel": "Fortra trekker alle Cobalt Strike-lisensnøkler etter AI-drevet hendelse",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Fortra har trukket tilbake alle gjeldende lisensnøkler for Cobalt Strike etter det selskapet kaller en AI-drevet sikkerhetshendelse.",
-      "tekst": "Fortra innførte forebyggende tiltak i forrige uke og har nå trukket alle gjeldende lisensnøkler. Undersøkelsen pågår. Selskapet mener at kundeinformasjon og nedlastingspakker for Cobalt Strike ikke er berørt.",
-      "betydning": "Virksomheter som bruker Cobalt Strike i legitim sikkerhetstesting, for eksempel i red team-oppdrag, må regne med at eksisterende lisenser slutter å fungere.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-5",
       "tittel": "HashiCorp stanser utgivelser etter angrep på CI-automatisering",
       "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Angripere misbrukte to automasjonskontoer hos HashiCorp og stjal hemmeligheter, blant annet legitimasjon som kan brukes til å signere og levere programvare. Selskapet har begrenset nye utgivelser.",
-      "tekst": "Angrepet skjedde sent i forrige uke. Kontoene ble brukt til å kjøre kode som stjal legitimasjon i selskapets repositorier. HashiCorp har begrenset nye utgivelser og anbefaler brukere å pause automatiske oppgraderinger av Terraform, Vault og andre produkter. Selskapet har så langt ikke funnet bevis for at brukere er berørt.",
-      "betydning": "Norske virksomheter som bruker Terraform eller Vault i automatiserte pipelines bør midlertidig stanse automatiske oppgraderinger og følge HashiCorps veiledning.",
+      "sammendrag": "Angripere misbrukte to av HashiCorps automatiseringskontoer til å stjele hemmeligheter, blant annet legitimasjon som kan brukes til å signere og levere programvareutgivelser. Selskapet har begrenset nye utgivelser.",
+      "tekst": "Angrepet skjedde sent i forrige uke. Angripere brukte to bot-kontoer til å kjøre kode som stjeler legitimasjon i HashiCorps repositorier. De stjålne hemmelighetene omfatter legitimasjon som kan signere og levere utgivelser. HashiCorp har begrenset nye programvareutgivelser og ber brukere midlertidig unngå automatiske oppgraderinger av Terraform, Vault og andre produkter.",
+      "betydning": "Norske virksomheter som bruker Terraform eller Vault i automatiserte pipelines bør sette automatiske oppgraderinger på pause til HashiCorp gir nye anbefalinger.",
       "norge": false,
       "kilder": [
         {
@@ -112,14 +94,31 @@
       ]
     },
     {
-      "id": "2026-12-09-6",
-      "tittel": "Australia Post: data om 5 millioner kunder og 335 000 ansatte stjålet",
-      "kategori": "offentlig",
+      "id": "2026-12-09-4",
+      "tittel": "Skyleverandøren Latitude.sh stenger VM-er etter sikkerhetshendelse",
+      "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Australia Post har bekreftet et datainnbrudd der opplysninger om 5 millioner kunder og 335 000 nåværende og tidligere ansatte ble stjålet.",
-      "tekst": "Angripere stjal data om 5 millioner kunder og 335 000 nåværende og tidligere ansatte. For de ansatte omfattet det stjålne materialet lønnsopplysninger og navn på pensjonsfond. De ansatte er dermed rammet hardere enn kundene.",
-      "betydning": "Saken viser at ansattdata som lønn og pensjonsinformasjon kan være like utsatt som kundedata. Norske virksomheter bør vurdere hvordan slike data er beskyttet.",
+      "sammendrag": "Latitude.sh har stengt kundenes tilgang til virtuelle maskiner og tatt administrasjonstjenestene offline mens de etterforsker en sikkerhetshendelse. Alle kunder er bedt om å bytte passord og rotere hemmeligheter.",
+      "tekst": "Skyleverandøren har suspendert tilgangen til virtuelle maskiner og tatt ledelsestjenestene sine offline. Alle kunder er bedt om å endre root-passord, kontrollere SSH-nøkler, rotere lagrede hemmeligheter og følge med på mistenkelig aktivitet. Det australske morselskapet Megaport har også gjort et tiltak knyttet til handel som følge av hendelsen. Etterforskningen pågår, og omfanget er ikke kjent.",
+      "betydning": "Norske kunder av Latitude.sh bør følge selskapets råd om å rotere passord, nøkler og hemmeligheter.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-5",
+      "tittel": "Australia Post: datainnbrudd rammer 5 millioner kunder",
+      "kategori": "transport",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Australia Post bekrefter at angripere har stjålet data om 5 millioner kunder og 335 000 nåværende og tidligere ansatte. De ansatte er hardest rammet.",
+      "tekst": "Postselskapet har selv opplyst om innbruddet. Dataene til 5 millioner kunder og 335 000 nåværende og tidligere ansatte ble stjålet. For de ansatte omfatter informasjonen lønn og navn på pensjonsfond.",
+      "betydning": "Saken viser hvor sensitiv personalinformasjon kan være ved innbrudd, og er relevant for norske virksomheter som oppbevarer lønns- og pensjonsdata.",
       "norge": false,
       "kilder": [
         {
@@ -133,14 +132,14 @@
       ]
     },
     {
-      "id": "2026-12-09-7",
-      "tittel": "AGCO: Cyberangrep har stanset produksjon i PTx siden november",
+      "id": "2026-12-09-6",
+      "tittel": "AGCO rammet av dataangrep som har stanset produksjon",
       "kategori": "industri",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Landbruksmaskinprodusenten AGCO melder om et cyberangrep som har forstyrret produksjonen i PTx-virksomheten og forsinket kundeordrer.",
-      "tekst": "AGCO opplyste i en melding til SEC at angrepet rammer PTx, selskapets satsing på presisjonslandbruk og autonome systemer. The Record skriver at PTx har vært stengt siden november. Angrepet har forstyrret produksjonen og forsinket kundeordrer. Verken angriper eller omfanget av eventuell datatyveri er oppgitt i artiklene.",
-      "betydning": "Angrepet viser at produsenter og leverandører til landbruket er utsatt for driftsstans. Norske virksomheter med AGCO-utstyr eller -tjenester bør regne med mulige leveringsforsinkelser.",
+      "sammendrag": "Landbruksmaskinprodusenten AGCO melder at et dataangrep har forstyrret produksjonen og forsinket kundeordrer i selskapets PTx-virksomhet.",
+      "tekst": "AGCO har meldt hendelsen til det amerikanske finanstilsynet SEC. Angrepet rammer PTx, selskapets virksomhet for presisjonslandbruk og autonome systemer. Ifølge The Record har PTx vært nede siden november. Produksjonen er forstyrret, og kundeordrer er forsinket.",
+      "betydning": "Norske landbruksbedrifter og forhandlere som bruker AGCO-teknologi kan oppleve forsinkelser.",
       "norge": false,
       "kilder": [
         {
@@ -154,19 +153,40 @@
       ]
     },
     {
-      "id": "2026-12-09-8",
-      "tittel": "Latitude.sh stenger virtuelle maskiner etter sikkerhetshendelse",
-      "kategori": "teknologi",
+      "id": "2026-12-09-7",
+      "tittel": "LG Energy Solution gjenopptar produksjon etter dataangrep",
+      "kategori": "industri",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Skyleverandøren Latitude.sh har suspendert kundetilgang til virtuelle maskiner og tatt administrasjonstjenester ned mens selskapet undersøker en sikkerhetshendelse.",
-      "tekst": "Alle kunder er bedt om å bytte root-passord, kontrollere SSH-nøkler, rotere lagrede hemmeligheter og se etter mistenkelig aktivitet. Morselskapet Megaport i Australia har stanset handel. Omfanget og årsaken er ikke oppgitt i utdraget.",
-      "betydning": "Virksomheter som bruker Latitude.sh bør følge selskapets råd om å rotere legitimasjon og nøkler, og sjekke loggene for uvanlig aktivitet.",
+      "sammendrag": "Batteriprodusenten LG Energy Solution måtte stanse produksjonen globalt etter et eksternt dataangrep. Fabrikkene startes nå gradvis opp igjen.",
+      "tekst": "Selskapet tok systemer offline etter å ha oppdaget et «eksternt dataangrep». Produksjonen ble stanset ved fabrikker over hele verden. I en melding til tilsynsmyndighetene opplyser selskapet at det har sikret systemene og starter produksjonen igjen trinnvis, fabrikk for fabrikk. LG Energy Solution leverer batterier til bilprodusenter som Tesla og General Motors.",
+      "betydning": "Hendelsen viser hvordan angrep mot en enkelt produsent kan stanse forsyningskjeder for batterier og kjøretøy.",
       "norge": false,
       "kilder": [
         {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/08/battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-production/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-8",
+      "tittel": "Over 10 000 norske webservere er fortsatt sårbare",
+      "kategori": "offentlig",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Tre uker etter at NSM ba alle om å oppdatere, er over 10 000 norske webservere fortsatt sårbare, melder Digi.no.",
+      "tekst": "Nasjonal sikkerhetsmyndighet (NSM) ba virksomheter oppdatere for tre uker siden. Ifølge Digi.no har få fulgt rådet, og over 10 000 norske webservere er fortsatt sårbare. Utdraget fra artikkelen oppgir ikke hvilken sårbarhet det gjelder.",
+      "betydning": "Norske virksomheter bør sjekke NSMs siste varsler og kontrollere at eksponerte webservere er oppdatert.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/nsm-varslet-om-kritisk-sarbarhet-men-nesten-ingen-folger-radene/7192695"
         }
       ]
     }
