@@ -1,0 +1,270 @@
+{
+  "dato": "2026-12-10",
+  "oppdatert": "2026-12-10T21:59:35.973Z",
+  "saker": [
+    {
+      "id": "2026-12-10-1",
+      "tittel": "NemesIIS-sårbarhet i ASP.NET/IIS utnyttes massivt",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Den kritiske sårbarheten CVE-2026-142748 (CVSS 9.8) i ASP.NET og IIS ble utnyttet i brede angrep få timer etter at Microsoft ga ut oppdatering. Over 2 200 servere hos mer enn 2 000 organisasjoner er rammet.",
+      "tekst": "Microsoft ga ut en oppdatering for NemesIIS på tirsdag. Sårbarheten gir uautentisert fjernkjøring av kode via en spesiallaget HTTP-forespørsel mot IIS-servere med ASP.NET på .NET Framework. Angripere begynte å utnytte feilen i løpet av timer, og mer enn 2 200 servere hos over 2 000 organisasjoner er berørt mens angriperne diversifiserer nyttelastene. CISA og CERT-EU har utstedt varsler og oppfordrer til umiddelbar patching. Microsoft har også gitt ut en nødoppdatering for en annen IIS-sårbarhet som er utnyttet som zero-day.",
+      "betydning": "Norske virksomheter som kjører IIS med ASP.NET på .NET Framework bør patche umiddelbart og undersøke om serverne allerede er kompromittert.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+        },
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+        },
+        {
+          "navn": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+        },
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
+        },
+        {
+          "navn": "Version2",
+          "url": "https://www.version2.dk/artikel/microsoft-servere-ramt-af-alvorligt-sikkerhedshul-der-er-forlydender-om-de-foerste-angreb"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-2",
+      "tittel": "Utnyttede sårbarheter i Cisco, F5, Fortinet og Palo Alto",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Flere kritiske sårbarheter i nettverks- og sikkerhetsprodukter utnyttes aktivt: Cisco Secure Email Gateway, F5 BIG-IP APM, FortiManager/FortiAnalyzer og PAN-OS.",
+      "tekst": "Cisco opplyser at CVE-2026-131530 i AsyncOS for Secure Email Gateway utnyttes og kan gi root-tilgang uten autentisering. F5 melder at en kritisk BIG-IP APM-feil (CVE-2026-145717, CVSS 9.8) og en feil i AI Guardrails/AI Red Team utnyttes. Fortinet advarer om utnyttelse av CVE-2026-147577 (CVSS 9.6), en autentiseringsomgåelse i FortiManager og FortiAnalyzer. Palo Alto har meldt om utnyttelse av CVE-2026-0342 i SAML-funksjonen i PAN-OS, og CISA har lagt flere av disse til i KEV-katalogen.",
+      "betydning": "Dette er edge- og administrasjonssystemer som ofte er eksponert mot internett. Norske virksomheter bør raskt patche eller avbøte og lete etter tegn til kompromittering. CERT-SE har publisert varsler om F5- og Cisco-feilene.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+        },
+        {
+          "navn": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "navn": "CERT-SE",
+          "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
+        },
+        {
+          "navn": "CERT-SE",
+          "url": "https://www.cert.se/2026/12/sarbarhet-i-cisco-asyncos.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-3",
+      "tittel": "Nestlé bekrefter datainnbrudd",
+      "kategori": "handel",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Nestlé bekrefter at angripere har fått tilgang til data om ansatte, forbrukere og forretningspartnere. To hackergrupper hevdet å stå bak.",
+      "tekst": "Matvaregiganten har bekreftet et innbrudd i systemene sine, men ikke oppgitt detaljer om omfanget. Opplysninger om ansatte, forbrukere og forretningspartnere er berørt. Selskapet varsler berørte personer og myndigheter. To cyberkriminelle grupper hadde offentlig tatt ansvar for angrepet.",
+      "betydning": "Nestlé har store nordiske og norske aktiviteter, så norske ansatte, kunder og partnere kan være berørt. Omfanget er ikke avklart.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-4",
+      "tittel": "FBI-hacket rammet minst 100 000 personer, inkludert sikkerhetsklarerte",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "FBI har opplyst Kongressen at minst 100 000 personer fikk data kompromittert i et angrep fra ShinyHunters i september. Tallet antas å bli betydelig høyere.",
+      "tekst": "Angrepet rammet ikke bare nåværende og tidligere ansatte, men også sikkerhetsklareringsopplysninger om føderale dommere, kongressansatte og ansatte i Det hvite hus, ifølge en senior demokratisk kongressrepresentant. Utpressingsgruppen ShinyHunters står bak. Representanten Jamie Raskin har krevd svar fra FBI-direktør Patel og bedt ham møte i komiteen innen årets slutt.",
+      "betydning": "Saken viser hvor alvorlige følgene kan bli når utpressingsgrupper kommer seg inn i myndighetssystemer med sensitive personopplysninger.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+        },
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/"
+        },
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-5",
+      "tittel": "TurnTag: ny ICS-skadevare mot Rockwell-PLS-er i vannverk",
+      "kategori": "industri",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Dragos har dokumentert TurnTag, den tiende kjente ICS-skadevaren. Den endret verdier og alarm- og sikkerhetsinnstillinger i internett-eksponerte Rockwell-kontrollere.",
+      "tekst": "Skadevaren manipulerer Rockwell Automation CompactLogix- og ControlLogix-kontrollere. Den er brukt mot vann, avløp, olje og gass og produksjon, blant annet i det amerikanske vannsektoren. Kampanjen rammet over 2 000 industrielle kontrollere globalt, og hundrevis av PLS-er ble påvirket.",
+      "betydning": "Norske virksomheter med internett-eksponerte PLS-er bør fjerne direkte eksponering og kontrollere konfigurasjoner.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-6",
+      "tittel": "Angrep mot arbeidsledighetssystemer i minst 17 amerikanske delstater",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Minst 17 delstaters systemer for arbeidsledighetstrygd er angrepet, og sju har tatt portalene offline. Texas og Maryland har bekreftet hendelser.",
+      "tekst": "Angrepene har pågått over seks dager, og en tjenestemann beskriver dem som AI-assisterte. Texas Workforce Commission har bekreftet en cyberhendelse bak flere dagers utfall, og det er meldt om kapring av brukerkontoer. Det amerikanske arbeidsdepartementet har åpnet en kriminell etterforskning.",
+      "betydning": "Ingen direkte norsk rammede, men saken er et eksempel på AI-støttede angrep mot offentlige portaler.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+        },
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/09/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-reports-say/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-7",
+      "tittel": "HashiCorp stanser HCP Terraform etter datainnbrudd",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "IBM-eide HashiCorp har suspendert HCP Terraform-tjenestene etter at angripere fikk uautorisert tilgang til miljøet.",
+      "tekst": "HashiCorp opplyser at angripere fikk tilgang til skymiljøet for HCP Terraform, og tjenestene er suspendert mens selskapet etterforsker innbruddet, som ble kjent tidligere i uken. Separat meldes det om et angrep mot bare metal-leverandøren Latitude.sh som førte til hacking av kundeservere. Fortra har også bekreftet at Cobalt Strike-avbruddet var et angrep med AI-assistert komponent.",
+      "betydning": "Virksomheter som bruker Terraform til infrastruktur som kode bør rotere hemmeligheter og gå gjennom tilgangsnøkler og tilstandsfiler.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+        },
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-8",
+      "tittel": "Chaos-løsepengegjengen tatt ned i «Operation Checkmate»",
+      "kategori": "annet",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Tysk politi har tatt ned infrastrukturen til Chaos-gjengen, og fire mistenkte er pågrepet i Ukraina.",
+      "tekst": "Operasjonen ble kunngjort av tysk politi og påtalemyndighet tidligere i uken. Ukrainsk cyberpoliti pågrep fire mistenkte medlemmer. Etterforskerne mener gruppen tidligere opererte under navn som BlackSuit.",
+      "betydning": "Aksjonen svekker en aktiv løsepengegruppe, men tidligere offer kan fortsatt være utsatt for datalekkasjer.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/"
+        }
+      ]
+    }
+  ]
+}
