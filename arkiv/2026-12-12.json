@@ -1,0 +1,202 @@
+{
+  "dato": "2026-12-12",
+  "oppdatert": "2026-12-12T21:38:24.408Z",
+  "saker": [
+    {
+      "id": "2026-12-12-1",
+      "tittel": "NemesIIS i Microsoft IIS utnyttes mot tusenvis av servere",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Den kritiske ASP.NET-sårbarheten NemesIIS (CVE-2026-142748) er utnyttet i flere tusen angrep. Angriperne leter etter maskinnøkler og andre hemmeligheter som kan gi tilgang også etter patching.",
+      "tekst": "Microsoft ga ut oppdateringer 8. desember for NemesIIS, en kritisk sårbarhet for fjernkjøring av kode i ASP.NET på .NET Framework. Over 3 200 servere er rammet i angrep, ifølge The Hacker News. Microsoft opplyser at angriperne brukte AI-rammeverket ARTEX til å lete etter maskinnøkler og databasepassord på kompromitterte servere. Patching alene er derfor kanskje ikke nok. I tillegg er det observert skanning mot IIS2Bleed (CVE-2026-145705), en feil i HTTP.sys som kan lekke web.config. I Danmark har flere organisasjoner allerede fått inntrengere, og kommunene sliter med å patche raskt. NSM og CERT-SE har sendt ut varsler.",
+      "betydning": "Norske virksomheter med IIS/ASP.NET må patche raskt og i tillegg bytte maskinnøkler og andre hemmeligheter som kan ha blitt stjålet. Uten det kan angriperne beholde tilgangen etter oppdateringen.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        },
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+        },
+        {
+          "navn": "CERT-SE",
+          "url": "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-microsoft-iis.html"
+        },
+        {
+          "navn": "CERT-SE",
+          "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v50.html"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
+        },
+        {
+          "navn": "Version2",
+          "url": "https://www.version2.dk/artikel/kommunerne-kaemper-med-faa-lukket-alvorligt-microsoft-hul-kan-ikke-gaa-hurtigt-nok-med-faa-patchet"
+        },
+        {
+          "navn": "NSM",
+          "url": "https://nsm.no/fagomrader/digital-sikkerhet/digital-hendelseshandtering/varsler-fra-nsm/kritiske-sarbarheter-i-tre-systemer"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-2",
+      "tittel": "F5 BIG-IP APM og Cisco Secure Email Gateway utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Leverandørene melder at kritiske sårbarheter i F5 BIG-IP APM og Cisco Secure Email Gateway utnyttes i angrep. NSM og CERT-EU anbefaler rask oppdatering.",
+      "tekst": "F5 har publisert en sikkerhetsmelding om en kritisk feil i BIG-IP Access Policy Manager med VDI-profil. En uautentisert angriper kan kjøre vilkårlig kode, og F5 melder at feilen utnyttes. Cisco opplyser at en kodeinjeksjonsfeil i anti-spam-motoren i AsyncOS for Secure Email Gateway også utnyttes aktivt. En uautentisert angriper kan kjøre kommandoer med root-rettigheter ved å sende en spesiallaget e-post. NSM varsler om begge sårbarhetene, og CERT-EU anbefaler rask patching.",
+      "betydning": "Begge produktene står ofte mot internett i norske virksomheter. De bør oppdateres umiddelbart, og det bør undersøkes om utstyret allerede er kompromittert.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "NSM",
+          "url": "https://nsm.no/fagomrader/digital-sikkerhet/digital-hendelseshandtering/varsler-fra-nsm/kritiske-sarbarheter-i-tre-systemer"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-3",
+      "tittel": "PST etterforsker hackerangrep mot norske kjøleanlegg",
+      "kategori": "industri",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "PST etterforsker hackerangrep mot norske kjøleanlegg. Angrepene mistenkes å ha vært utført på vegne av en fremmed stat.",
+      "tekst": "Ifølge Digi.no har PST åpnet etterforskning av hackerangrep mot norske kjøleanlegg. Mistanken om at angrepene er utført på vegne av en fremmed stat er knyttet til hvordan saken er klassifisert. Artikkelen gir i utdraget ikke flere detaljer om omfang eller aktør.",
+      "betydning": "Statlig mistenkte angrep mot norsk driftsteknologi viser at industrielle styringssystemer er mål. Eiere av slike anlegg bør sjekke ekstern eksponering og logger.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/pst-etterforsker-hackerangrep-mot-norske-kjoleanlegg/7194010"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-4",
+      "tittel": "GitHub bekrefter at kundedata ble stjålet i maiangrepet",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "GitHub opplyser at rundt 4 300 interne repositorier ble kopiert i angrepet i mai. Noen av dem inneholdt kundeopplysninger.",
+      "tekst": "GitHub har publisert resultatene av en fullført gjennomgang av forsyningskjedeangrepet i mai. Tallet er oppjustert til omtrent 4 300 repositorier, rundt 500 flere enn først meldt. En tredjepartsgjennomgang fant navn, forretningskontakter og kontodetaljer i noen av dem. Opplysningene var levert av enkelte enterprise-kunder. De berørte kundene ble varslet torsdag.",
+      "betydning": "Norske virksomheter som bruker GitHub Enterprise bør sjekke om de er varslet. De bør vurdere risikoen for målrettet phishing mot kontaktpersoner og kontoer.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-5",
+      "tittel": "HashiCorp bekrefter innbrudd i HCP Terraform, tjenesten er nede",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Innbruddet i HCP Terraform rammet en «liten gruppe» kunder. Tjenesten har vært helt nede siden onsdag.",
+      "tekst": "IBM-eide HashiCorp bekreftet torsdag at innbruddet i den skybaserte tjenesten HCP Terraform påvirket noen kunder. Selskapet sier at de berørte er varslet direkte. Tjenesten har vært utilgjengelig siden onsdag, da selskapet meldte om uautorisert tilgang. Statussiden oppga fredag fortsatt full nedetid og ingen dato for gjenoppretting.",
+      "betydning": "Virksomheter som styrer infrastruktur med HCP Terraform kan ikke rulle ut endringer nå. De bør sjekke om de er varslet og vurdere å bytte hemmeligheter og tilgangsnøkler som er lagret i tjenesten.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-6",
+      "tittel": "Politiet tar ned Chaos-løsepengegruppen og pågriper fire",
+      "kategori": "annet",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Tyske og internasjonale myndigheter har beslaglagt Chaos-gruppens Tor-domener. Fire mistenkte medlemmer er pågrepet i Ukraina.",
+      "tekst": "Påtalemyndigheten i Oldenburg og Niedersachsens LKA opplyste 8. desember at de hadde fulgt gruppen siden BlackSuit-nedtakingen i juli 2025. De beslagla Chaos' nettsteder og bekrefter koblingen til BlackSuit. Fire mistenkte medlemmer ble pågrepet i Ukraina. Det er gruppens andre nedtaking på to år.",
+      "betydning": "Nedtakingen svekker en aktiv løsepengegruppe, men BlackSuit-koblingen viser at nettverket kan dukke opp igjen under nye navn. Norske virksomheter bør fortsatt regne med trusselen.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-7",
+      "tittel": "Maryland erklærer unntakstilstand etter angrep mot delstatsportaler",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Guvernør Wes Moore erklærte unntakstilstand etter cyberangrep som har tatt ned offentlige nettportaler i flere amerikanske delstater den siste uken.",
+      "tekst": "Maryland er første delstat som erklærer unntakstilstand. Bakgrunnen er angrep som har ført til nedstengte portaler hos myndigheter i flere delstater. Det amerikanske arbeidsdepartementet koordinerer med delstatene om utfall i arbeidsledighetssystemer, som først ble meldt torsdag. Utdragene i artiklene nevner ingen aktør.",
+      "betydning": "Saken viser hvor sårbare offentlige tjenester er når mange myndigheter rammes samtidig. Norske virksomheter kan se på beredskapsplaner for nedetid i viktige portaler.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/11/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/"
+        },
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-8",
+      "tittel": "Ryanair: 500 000 passasjerer rammet av datainnbrudd hos betalingsleverandør",
+      "kategori": "transport",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Et innbrudd hos betalingsleverandøren APEXX har eksponert personopplysninger om rundt 500 000 Ryanair-kunder.",
+      "tekst": "Ryanair opplyser at et datainnbrudd hos tredjepartsleverandøren APEXX rammet omtrent 500 000 kunder. De eksponerte opplysningene er navn, kontaktinformasjon og bookingreferanser. Flyselskapet sier at ingen betalingsinformasjon er involvert.",
+      "betydning": "Norske reisende som har booket hos Ryanair kan være rammet, og bookingdata kan brukes i målrettet phishing. Saken viser risikoen ved tredjepartsleverandører.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+        }
+      ]
+    }
+  ]
+}
