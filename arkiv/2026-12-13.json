@@ -1,0 +1,150 @@
+{
+  "dato": "2026-12-13",
+  "oppdatert": "2026-12-13T20:57:16.982Z",
+  "saker": [
+    {
+      "id": "2026-12-13-1",
+      "tittel": "Cisco Secure Email Gateway: kritisk sårbarhet utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Cisco melder aktiv utnyttelse av en kritisk kodeinjeksjon i Anti-Spam-motoren i AsyncOS for Secure Email Gateway. En uautentisert angriper kan kjøre kommandoer som root.",
+      "tekst": "Cisco publiserte 9. desember en sikkerhetsmelding om en kodeinjeksjonssårbarhet i Anti-Spam-motoren i AsyncOS for Cisco Secure Email Gateway. En uautentisert angriper utenfra kan sende en spesiallaget e-post og utføre vilkårlige kommandoer med root-rettigheter på operativsystemet. Cisco PSIRT melder at sårbarheten utnyttes aktivt. CERT-EU anbefaler på det sterkeste å oppdatere umiddelbart.",
+      "betydning": "Norske virksomheter som bruker Cisco Secure Email Gateway bør patche straks og undersøke om enhetene er kompromittert.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-2",
+      "tittel": "F5 BIG-IP APM: kritisk sårbarhet utnyttes i angrep",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "F5 melder at en kritisk sårbarhet i BIG-IP Access Policy Manager med VDI-profil utnyttes i det fri. Uautentiserte angripere kan kjøre vilkårlig kode.",
+      "tekst": "F5 publiserte 9. desember en sikkerhetsmelding og en varsling utenfor ordinær syklus om en kritisk sårbarhet i BIG-IP APM med konfigurert Virtual Desktop Infrastructure-profil. En uautentisert angriper kan utnytte feilen til å kjøre vilkårlig kode eksternt. F5 opplyser at sårbarheten utnyttes aktivt. CERT-EU anbefaler å installere F5s hotfix så snart som mulig.",
+      "betydning": "Virksomheter med BIG-IP APM eksponert mot internett bør prioritere hotfix og lete etter tegn til kompromittering.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-3",
+      "tittel": "NemesIIS i ASP.NET: angripere bruker AI-verktøyet ARTEX til å lete etter nøkler",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Microsoft opplyser at angripere utnytter NemesIIS-sårbarheten i klassisk ASP.NET og leter etter maskinnøkler og legitimasjon med rammeverket ARTEX AI. Det kan gi tilgang også etter patching.",
+      "tekst": "Microsoft ga 8. desember ut oppdateringer for NemesIIS (CVE-2026-142748), en kritisk sårbarhet for ekstern kodekjøring i ASP.NET på .NET Framework, og iis2bleed, en informasjonslekkasje i HTTP.sys som kan avsløre web.config. Ifølge Microsoft brukte angripere ARTEX AI til å søke etter maskinnøkler, databasepålogginger og andre hemmeligheter på servere de hadde tatt over. På én server kom første kommando omtrent ett sekund etter at angriperens kode var kompilert, og søket pågikk i 21 minutter. Det er uklart om noe ble hentet ut.",
+      "betydning": "Norske virksomheter med IIS-servere bør patche og vurdere å bytte maskinnøkler og hemmeligheter, siden stjålne nøkler kan gi tilgang etter oppdatering.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-4",
+      "tittel": "Microsoft Exchange OWA: zero-day uten permanent oppdatering",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Microsoft har publisert en sårbarhet i Exchange Server OWA (CVE-2026-145693) som lar JavaScript kjøres i brukerens nettleser. Permanent oppdatering finnes ikke ennå.",
+      "tekst": "Microsoft publiserte 6. desember en sikkerhetsmelding om en sårbarhet i Outlook Web Access i Exchange Server. Feilen kan føre til at vilkårlig JavaScript kjøres i brukerens nettlesersammenheng. Det finnes foreløpig ingen permanent oppdatering, og Microsoft sier den kommer for Exchange Server Subscription Edition. CERT-EU anbefaler å sjekke at Microsofts avbøtende tiltak er på plass på alle lokale servere.",
+      "betydning": "Virksomheter med lokal Exchange bør straks verifisere at avbøtende tiltak er aktivert.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-023/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-5",
+      "tittel": "HashiCorp bekrefter datainnbrudd i HCP Terraform",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "HashiCorp bekrefter at et innbrudd i den skybaserte tjenesten HCP Terraform rammet en liten gruppe kunder. Tjenesten har vært nede siden onsdag.",
+      "tekst": "IBM-eide HashiCorp opplyser at uautorisert tilgang til HCP Terraform påvirket et lite utvalg kunder, som er varslet direkte. Tjenesten har vært helt nede siden onsdag, da selskapet meldte om hendelsen. Statussiden viser fortsatt full driftsstans uten dato for gjenoppretting.",
+      "betydning": "Norske virksomheter som bruker HCP Terraform for infrastruktur som kode kan ha driftsstans og bør følge HashiCorps meldinger og vurdere å bytte hemmeligheter.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-6",
+      "tittel": "Principal Financial Group: angrepsrelatert driftsstans i ni dager",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Pensjonsleverandøren Principal Financial Group har hatt systemstans i ni dager etter mistenkelig aktivitet. Kunder er låst ute fra kontoene sine.",
+      "tekst": "Et av USAs største leverandører av 401(k)-pensjonsordninger har hatt et systemavbrudd som nå har vart i ni dager. Kundene har ikke fått tilgang til kontoene sine. Selskapet opplyser at det oppdaget mistenkelig aktivitet i systemene 2. desember.",
+      "betydning": "Viser hvordan et angrep på en finansleverandør kan gi langvarig driftsstans. Norske finansaktører bør ha beredskap for slike scenarioer.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/12/principal-financial-groups-attack-related-outage-has-blocked-customer-access-for-nine-days/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-7",
+      "tittel": "Datainnbrudd hos EVE Online-utvikler avslører spilleres identitet",
+      "kategori": "teknologi",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Fenris Creations, utvikleren av EVE Online, melder om datainnbrudd som lar en trusselaktør koble spillfigurer til virkelige identiteter.",
+      "tekst": "Den islandske spillutvikleren Fenris Creations opplyser at det har vært et datainnbrudd som rammer EVE Online-spillere. Eksponerte opplysninger omfatter e-postadresser, brukernavn, karakternavn, fulle navn og fødselsdatoer. Passord og betalingsopplysninger er ifølge meldingen ikke berørt.",
+      "betydning": "Norske spillere kan være rammet og bør være varsomme med phishing og utpressingsforsøk.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-8",
+      "tittel": "Ledger-feil kan avsløre private nøkler i åtte kryptoapper",
+      "kategori": "finans",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Ledger opplyser at en signeringsfeil kan la en angriper utlede privatnøkkelen etter mange signerte transaksjoner. Brukere bør oppdatere og flytte midler.",
+      "tekst": "Feilen gjelder Taproot-kontoer som sendte bitcoin med Ledger Bitcoin-appen eldre enn 2.6.0, samt sju andre apper på enhetene. Ledger har gitt ut oppdateringer og råder berørte brukere til å installere dem og deretter flytte midlene.",
+      "betydning": "Norske brukere av Ledger bør oppdatere appene og flytte midler fra berørte kontoer.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+        }
+      ]
+    }
+  ]
+}
