@@ -1,0 +1,202 @@
+{
+  "dato": "2026-12-15",
+  "oppdatert": "2026-12-15T00:40:01.818Z",
+  "saker": [
+    {
+      "id": "2026-12-15-1",
+      "tittel": "NemesIIS i Microsoft IIS utnyttes mot myndigheter og av løsepengegrupper",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Den kritiske NemesIIS-sårbarheten i ASP.NET/IIS utnyttes aktivt. Amerikanske myndighetsorganer er rammet, og angripere har brukt feilen til å installere løsepengevirus.",
+      "tekst": "Microsoft ga ut rettelse 8. desember for CVE-2026-142748 (NemesIIS), en kritisk sårbarhet for fjernkjøring av kode i ASP.NET på .NET Framework. Unit 42 melder at en angriper har brukt feilen til å installere løsepengeviruset Sorry. Ifølge data Reuters har gått gjennom er NASA, Energidepartementet, patentmyndigheten og nesten 80 andre amerikanske føderale, delstatlige og lokale organer rammet av AI-drevne angrep. En kinesiskspråklig aktør skal ha brukt rammeverket Artex til å plante webshells. Etherscan opplyser også at noen av serverne deres ble kompromittert via NemesIIS og den relaterte lekkasjesårbarheten IIS2Bleed (CVE-2026-145705).",
+      "betydning": "Norske virksomheter med IIS- og ASP.NET-servere eksponert mot internett bør patche umiddelbart og lete etter webshells, siden både statlige aktører og løsepengegrupper utnytter feilen.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
+        },
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/"
+        },
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-2",
+      "tittel": "Akira-løsepengegruppen slått ned i internasjonal operasjon",
+      "kategori": "annet",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Politi i tolv land har tatt ned infrastrukturen til Akira i «Operation Dystopia». Over 300 servere og domener er beslaglagt eller forstyrret, og en mistenkt er arrestert i Romania.",
+      "tekst": "Operasjonen ble gjennomført 9. desember. Over 300 servere og domener ble beslaglagt eller forstyrret, og mer enn 3 millioner euro i kryptovaluta og kontanter ble beslaglagt. En 25 år gammel ukrainsk statsborger ble arrestert i Romania. Nederlandsk politi tok ned den skjulte vertstjenesten m00nservice, som brukte nederlandsk infrastruktur. Akira har siden 2023 rammet hundrevis av ofre og presset ut hundrevis av millioner dollar. Digi.no skriver at gruppen blant annet skal ha stått bak angrepet mot Tietoevry.",
+      "betydning": "Nedtakingen svekker en av de mest aktive løsepengegruppene, som også har rammet nordiske virksomheter. Risikoen er likevel ikke borte, siden aktører ofte etablerer seg på nytt.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/akira-ransomware-takedown"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+        },
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/14/international-operation-dystopia-hits-moonservice-ransomware-group-akiras-hosting-provider/"
+        },
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/stor-internasjonal-aksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/7194625"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-3",
+      "tittel": "Forskningsrådet rammet av sikkerhetshendelse – søkesystem stengt",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Forskningsrådet har stengt søkesystemet sitt etter det de kaller en sikkerhetshendelse mandag ettermiddag, og har satt krisestab.",
+      "tekst": "Forskningsrådet omtaler selv hendelsen som en «sikkerhetshendelse». Søkesystemet ble stengt mandag ettermiddag, og organisasjonen har etablert krisestab. Artikkelen oppgir ikke omfang, angrepstype eller hvem som står bak.",
+      "betydning": "Søkere om forskningsmidler kan bli forsinket mens systemet er nede. Omfanget og eventuell datalekkasje er foreløpig ukjent.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/forskningsradet-utsatt-for-sikkerhetshendelse-har-satt-krisestab/7194555"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-4",
+      "tittel": "Cisco, F5 og Mitel: kritiske feil utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Leverandørene melder aktiv utnyttelse av kritiske sårbarheter i Cisco Secure Email Gateway, F5 BIG-IP APM og Mitel MiCollab/MiVB SVI.",
+      "tekst": "Cisco melder aktiv utnyttelse av en kodeinjeksjon i anti-spam-motoren i AsyncOS for Secure Email Gateway. En uautentisert angriper kan kjøre kommandoer som root via en spesiallaget e-post. F5 melder at en kritisk feil i BIG-IP Access Policy Manager med VDI-profil lar uautentiserte angripere kjøre vilkårlig kode, og at den utnyttes. Mitel har oppdatert et herdingsskript for MiCollab og MiVB SVI, som utnyttes aktivt før rettelser er klare. CERT-EU anbefaler å patche med en gang.",
+      "betydning": "Norske virksomheter som bruker disse produktene mot internett bør innføre rettelser eller avbøtende tiltak raskt og sjekke om systemene allerede er kompromittert.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-5",
+      "tittel": "Forsyningskjedeangrep mot Mailbird, Popup Maker og Zotero MCP",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Tre programvareleveranser er kapret: Mailbird-installatører, Popup Makers varslingsfeed for WordPress og Python-pakken zotero-mcp-server.",
+      "tekst": "Mailbird opplyser at noen offisielle Windows-installatører og oppdateringer for Mailbird Next ble endret og inneholdt skadevare som kan gi angriperen tilgang. Ekte og manipulerte pakker hadde samme versjonsnummer, 4.38.2. Angripere misbrukte også den offisielle varslingsfeeden til WordPress-utvidelsen Popup Maker til å distribuere ondsinnet JavaScript. Pakken zotero-mcp-server ble kapret for å levere en skadevare-loader til Windows og macOS.",
+      "betydning": "Selv programvare fra offisielle kilder kan være kompromittert. Virksomheter bør kontrollere om Mailbird 4.38.2, Popup Maker eller zotero-mcp-server er i bruk og følge leverandørenes veiledning.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-6",
+      "tittel": "Kritisk Vite-feil utnyttet til å stjele nøkler til KI-kodeverktøy",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "CVE-2026-140097 i Vite (CVSS 9.1) ble utnyttet før CVE-en ble publisert. Angriperne installerer en bakdør som stjeler legitimasjon til KI-kodeverktøy.",
+      "tekst": "Sårbarheten gir uautentiserte angripere fjernkjøring av kode. Den er utnyttet aktivt, og enkelte angrep skjedde før CVE-en var offentlig. Implantatet stjeler legitimasjon og tokens knyttet til verktøy som Claude Code, Codex, Google Antigravity og Gemini CLI. Feilen er rettet i nyere versjoner.",
+      "betydning": "Utviklingsmiljøer som kjører Vite bør oppdatere og rotere tokens og nøkler, særlig dem som brukes av KI-assistenter.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-7",
+      "tittel": "Fem europeiske flyselskaper melder om kundelekkasjer",
+      "kategori": "transport",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Fem europeiske flyselskaper har varslet om brudd på kundedata. Et innbrudd hos betalingsleverandøren APEXX Global rammet over 575 000 kunder hos tre av dem.",
+      "tekst": "Flyselskapene har offentliggjort datainnbrudd som berører kundene deres. Alene innbruddet hos APEXX Global har rammet mer enn 575 000 kunder hos tre av selskapene. Artikkelen i utvalget gir ikke flere detaljer om hvilke data som er lekket.",
+      "betydning": "Reisende bør være oppmerksomme på phishing som utnytter lekkede kundeopplysninger. Virksomheter bør vurdere risikoen ved betalingsleverandører og andre underleverandører.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-8",
+      "tittel": "Avant: persondata om nær 11 millioner eksponert via leverandørtilgang",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Den amerikanske fintech-bedriften Avant bekrefter et datainnbrudd som har eksponert persondata om nesten 11 millioner mennesker, blant annet personnumre og bankopplysninger.",
+      "tekst": "En uautorisert tredjepart fikk tilgang til data hos Avant ved hjelp av en leverandørs påloggingsinformasjon. Dataene omfatter amerikanske personnumre, identitetsnumre og bankopplysninger. Innbruddet er ifølge DataBreaches.net gjort krav på av aktøren n0n.",
+      "betydning": "Saken viser risikoen ved leverandørers påloggingsdata. Norske virksomheter bør kreve sterk autentisering og tilgangskontroll fra underleverandører.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/"
+        }
+      ]
+    }
+  ]
+}
