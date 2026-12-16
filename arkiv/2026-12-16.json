@@ -1,0 +1,194 @@
+{
+  "dato": "2026-12-16",
+  "oppdatert": "2026-12-16T01:56:46.879Z",
+  "saker": [
+    {
+      "id": "2026-12-16-1",
+      "tittel": "NemesIIS-orm sprer seg til sårbare IIS-servere, også i Norge",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "En selvspredende orm utnytter den kritiske ASP.NET-sårbarheten NemesIIS (CVE-2026-142748) til å ta over Microsoft IIS-servere. Masseutnyttelse pågår, og rundt 500 norske Windows-servere skal stå åpne for angrep.",
+      "tekst": "Microsoft ga ut oppdatering for NemesIIS (CVE-2026-142748, CVSS 9,8) 8. desember. Sårbarheten gir uautentisert fjernkjøring av kode. ESET beskriver en orm kalt «NemesIIS Autohunt» som selv leter etter og angriper sårbare servere. Dark Reading melder at amerikanske myndighetsorganer er rammet av angrep som drives av rammeverket Artex. Digi.no skriver at Næringslivets sikkerhetsråd frykter en travel jul, og at 500 norske servere er sårbare. CERT-EU har utgitt egen varsling om sårbarheten.",
+      "betydning": "Norske virksomheter med internettvendte IIS/ASP.NET-servere bør patche umiddelbart og sjekke om de allerede er kompromittert. Ormen gjør at utnyttelsen går raskere.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+        },
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
+        },
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/nemesiis-500-norske-windows-servere-star-vidapne-for-angrep/7194885"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-2",
+      "tittel": "Trend Micro rammet av datainnbrudd via NemesIIS-sårbarheten",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Sikkerhetsselskapet Trend Micro opplyser at angripere utnyttet NemesIIS-sårbarheten og stjal kundeinformasjon, blant annet innloggingsdata til partnerportalen.",
+      "tekst": "Trend Micro varsler om et datainnbrudd etter at trusselaktører utnyttet den bredt angrepne IIS-sårbarheten NemesIIS. Ifølge BleepingComputer ble kundeinformasjon stjålet, deriblant påloggingsdata til partnerportalen. Artikkelen oppgir ikke hvor mange som er rammet.",
+      "betydning": "Norske kunder og partnere av Trend Micro bør vurdere å bytte passord og følge selskapets veiledning. Saken viser at også sikkerhetsleverandører rammes av den pågående NemesIIS-kampanjen.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-3",
+      "tittel": "Akira-løsepengegruppen nedkjempet i internasjonal politiaksjon",
+      "kategori": "annet",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Politi i flere land har tatt over 300 servere og domener tilhørende Akira og pågrepet en mistenkt i Romania. Gruppen skal ha stått bak angrepet mot Tietoevry.",
+      "tekst": "Aksjonen «Dystopia» ble gjennomført 9. desember 2026. Etterforskerne beslagla eller forstyrret over 300 servere og domener og beslagla kryptovaluta og kontanter for over 3 millioner euro. En 25 år gammel ukrainsk statsborger ble arrestert i Romania i forbindelse med drift av en tjeneste for såkalt «bulletproof hosting». Akira er ansvarlig for hundrevis av ofre og store summer i løsepenger. Digi.no melder at politi i tolv land deltok, og at gruppen skal ha stått bak løsepengeangrepet mot Tietoevry.",
+      "betydning": "Aksjonen svekker en gruppe som har rammet nordiske virksomheter, men Akira kan gjenoppstå. Virksomheter bør ikke slakke på beredskapen.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+        },
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/stor-internasjonal-aksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/7194625"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-4",
+      "tittel": "Forskningsrådet: data om 28 000 personer ikke slettet som planlagt",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Forskningsrådet melder om en alvorlig hendelse som har rammet 28 000 personer. Dataene skulle vært slettet i september.",
+      "tekst": "Ifølge Digi.no er 28 000 personer rammet av en hendelse hos Forskningsrådet, der data som skulle vært slettet i september fortsatt fantes. Administrerende direktør Mari Sundli Tveit sier at Forskningsrådet tar hendelsen på det aller største alvor. Oppsummeringen gir ikke flere opplysninger om hva som er eksponert eller hvordan.",
+      "betydning": "Saken viser risikoen ved manglende sletterutiner for personopplysninger. Offentlige virksomheter bør kontrollere at sletting faktisk gjennomføres.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/data-fra-forskningsradet-pa-avveie/7194769"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-5",
+      "tittel": "Tilgrepet oppdateringsløsning for DEUTZ SerDia leverte infostealer",
+      "kategori": "industri",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Angripere kompromitterte hostingen bak oppdateringene til dieselmotorprogrammet SerDia og spredte passordstjelende skadevare til hundrevis av organisasjoner.",
+      "tekst": "Angrepet traff oppdateringsinfrastrukturen til SerDia, programvare som brukes til å diagnostisere DEUTZ-motorer. Trusselaktøren brukte et agentbasert angrepsrammeverk som ligner Artex. Skadevaren ble ifølge Dark Reading endret og distribuert på nytt syv ganger på under to timer. Hundrevis av organisasjoner er berørt.",
+      "betydning": "Norske verksted og industribedrifter som bruker SerDia, bør sjekke om programvaren er oppdatert i perioden og bytte påloggingsdata på berørte maskiner.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-6",
+      "tittel": "Redsys-betalingsløsning hacket – opptil 500 000 kort kan være eksponert",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Den spanske betalingsformidleren Redsys bekrefter innbrudd i deler av nettbetalingsløsningen. Spanske medier melder at data om rundt 500 000 betalingskort kan være berørt.",
+      "tekst": "Redsys, som eies av spanske finansinstitusjoner, sier på X at selskapet oppdaget og stanset en hendelse som rammet en liten del av løsningen. Angrepet skjedde under Cyber Monday. Tallet på 500 000 kort kommer fra spanske medier og er ikke bekreftet av selskapet.",
+      "betydning": "Nordmenn som har handlet hos spanske nettbutikker, kan være berørt og bør følge med på kortbruk. Norske banker kan måtte sperre kort.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+        },
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-7",
+      "tittel": "Cisco- og F5-sårbarheter utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Cisco og F5 melder at kritiske sårbarheter i Secure Email Gateway og BIG-IP APM allerede utnyttes. Begge gir uautentisert kjøring av kode.",
+      "tekst": "Cisco publiserte 9. desember en advarsel om kodeinjeksjon i anti-spam-motoren i AsyncOS for Secure Email Gateway. En uautentisert angriper kan kjøre kommandoer som root via en spesiallaget e-post. Samme dag publiserte F5 en kritisk sårbarhet i BIG-IP Access Policy Manager med VDI-profil, også uautentisert kodekjøring. Begge leverandørene melder om utnyttelse i det fri. CERT-EU anbefaler rask oppdatering.",
+      "betydning": "Norske virksomheter som har disse produktene eksponert mot internett, bør patche eller bruke leverandørenes tiltak omgående og lete etter tegn på kompromittering.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-8",
+      "tittel": "Woolworths mister 180 millioner i salg etter dataangrep",
+      "kategori": "handel",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Dataangrep tvang Australias største dagligvarekjede Woolworths til å stenge nettbutikken. Selskapet melder om 180 millioner dollar i tapt salg, og det ble tomme hyller i butikker.",
+      "tekst": "Angrepet stoppet nettbutikken og påvirket vareforsyningen, slik at det ble tomme hyller. Saken fikk oppmerksomhet i Australia og New Zealand. Woolworths opplyser at salgstapet etter angrepene er 180 millioner dollar.",
+      "betydning": "Saken viser at angrep på IT-systemer kan gi fysiske driftsstans i dagligvarekjeder. Norske handelsaktører bør ha planer for manuell drift.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+        }
+      ]
+    }
+  ]
+}
