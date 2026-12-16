@@ -1,18 +1,38 @@
 {
   "dato": "2026-12-16",
-  "oppdatert": "2026-12-16T01:56:46.879Z",
+  "oppdatert": "2026-12-16T16:44:37.544Z",
   "saker": [
     {
       "id": "2026-12-16-1",
-      "tittel": "NemesIIS-orm sprer seg til sårbare IIS-servere, også i Norge",
+      "tittel": "NemesIIS-ormen sprer seg mellom IIS-servere – Trend Micro rammet",
       "kategori": "teknologi",
       "alvorlighet": "kritisk",
       "status": "bekreftet",
-      "sammendrag": "En selvspredende orm utnytter den kritiske ASP.NET-sårbarheten NemesIIS (CVE-2026-142748) til å ta over Microsoft IIS-servere. Masseutnyttelse pågår, og rundt 500 norske Windows-servere skal stå åpne for angrep.",
-      "tekst": "Microsoft ga ut oppdatering for NemesIIS (CVE-2026-142748, CVSS 9,8) 8. desember. Sårbarheten gir uautentisert fjernkjøring av kode. ESET beskriver en orm kalt «NemesIIS Autohunt» som selv leter etter og angriper sårbare servere. Dark Reading melder at amerikanske myndighetsorganer er rammet av angrep som drives av rammeverket Artex. Digi.no skriver at Næringslivets sikkerhetsråd frykter en travel jul, og at 500 norske servere er sårbare. CERT-EU har utgitt egen varsling om sårbarheten.",
-      "betydning": "Norske virksomheter med internettvendte IIS/ASP.NET-servere bør patche umiddelbart og sjekke om de allerede er kompromittert. Ormen gjør at utnyttelsen går raskere.",
+      "sammendrag": "Den kritiske sårbarheten NemesIIS (CVE-2026-142748) i Microsoft IIS/ASP.NET utnyttes bredt, og en selvspredende orm automatiserer angrepene. Trend Micro har bekreftet at partnerportalen ble hacket.",
+      "tekst": "Microsoft ga ut rettelse for CVE-2026-142748 (CVSS 9.8) 8. desember. Sårbarheten gir uautentisert fjernkjøring av kode. Microsoft og ESET bekrefter at en orm, kalt NemesIIS Autohunt, finner og angriper sårbare servere automatisk. Trend Micro opplyser at angripere stjal brukernavn, passord og kontaktopplysninger fra partnerportalen via en IIS-server. CERT-SE har publisert veiledning om tre aktivt utnyttede Microsoft-sårbarheter, og Digi.no melder om rundt 500 norske Windows-servere som står åpne for angrep.",
+      "betydning": "Norske virksomheter med IIS/ASP.NET eksponert mot internett bør patche umiddelbart og lete etter tegn på kompromittering. Næringslivets sikkerhetsråd frykter at masseutnyttelsen gir en travel førjulstid.",
       "norge": true,
       "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/16/japanese-cybersecurity-giant-trend-micro-breached-through-nemesiis-vulnerability/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
+        },
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/trend-micro-nemesiis-breach"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+        },
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/nemesiis-autohunt"
+        },
         {
           "navn": "Dark Reading",
           "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers"
@@ -26,12 +46,12 @@
           "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
         },
         {
-          "navn": "Dark Reading",
-          "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
-        },
-        {
           "navn": "Digi.no",
           "url": "https://www.digi.no/sikkerhet/nemesiis-500-norske-windows-servere-star-vidapne-for-angrep/7194885"
+        },
+        {
+          "navn": "CERT-SE",
+          "url": "https://www.cert.se/2026/12/vagledning-for-att-hantera-aktuella-sarbarheter-i-Microsoft-produkter.html"
         },
         {
           "navn": "CERT-EU",
@@ -41,59 +61,13 @@
     },
     {
       "id": "2026-12-16-2",
-      "tittel": "Trend Micro rammet av datainnbrudd via NemesIIS-sårbarheten",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Sikkerhetsselskapet Trend Micro opplyser at angripere utnyttet NemesIIS-sårbarheten og stjal kundeinformasjon, blant annet innloggingsdata til partnerportalen.",
-      "tekst": "Trend Micro varsler om et datainnbrudd etter at trusselaktører utnyttet den bredt angrepne IIS-sårbarheten NemesIIS. Ifølge BleepingComputer ble kundeinformasjon stjålet, deriblant påloggingsdata til partnerportalen. Artikkelen oppgir ikke hvor mange som er rammet.",
-      "betydning": "Norske kunder og partnere av Trend Micro bør vurdere å bytte passord og følge selskapets veiledning. Saken viser at også sikkerhetsleverandører rammes av den pågående NemesIIS-kampanjen.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-3",
-      "tittel": "Akira-løsepengegruppen nedkjempet i internasjonal politiaksjon",
-      "kategori": "annet",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Politi i flere land har tatt over 300 servere og domener tilhørende Akira og pågrepet en mistenkt i Romania. Gruppen skal ha stått bak angrepet mot Tietoevry.",
-      "tekst": "Aksjonen «Dystopia» ble gjennomført 9. desember 2026. Etterforskerne beslagla eller forstyrret over 300 servere og domener og beslagla kryptovaluta og kontanter for over 3 millioner euro. En 25 år gammel ukrainsk statsborger ble arrestert i Romania i forbindelse med drift av en tjeneste for såkalt «bulletproof hosting». Akira er ansvarlig for hundrevis av ofre og store summer i løsepenger. Digi.no melder at politi i tolv land deltok, og at gruppen skal ha stått bak løsepengeangrepet mot Tietoevry.",
-      "betydning": "Aksjonen svekker en gruppe som har rammet nordiske virksomheter, men Akira kan gjenoppstå. Virksomheter bør ikke slakke på beredskapen.",
-      "norge": true,
-      "kilder": [
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
-        },
-        {
-          "navn": "Digi.no",
-          "url": "https://www.digi.no/sikkerhet/stor-internasjonal-aksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/7194625"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-4",
-      "tittel": "Forskningsrådet: data om 28 000 personer ikke slettet som planlagt",
+      "tittel": "Forskningsrådet: 28 000 rammet av hendelse med data som skulle vært slettet",
       "kategori": "offentlig",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Forskningsrådet melder om en alvorlig hendelse som har rammet 28 000 personer. Dataene skulle vært slettet i september.",
-      "tekst": "Ifølge Digi.no er 28 000 personer rammet av en hendelse hos Forskningsrådet, der data som skulle vært slettet i september fortsatt fantes. Administrerende direktør Mari Sundli Tveit sier at Forskningsrådet tar hendelsen på det aller største alvor. Oppsummeringen gir ikke flere opplysninger om hva som er eksponert eller hvordan.",
-      "betydning": "Saken viser risikoen ved manglende sletterutiner for personopplysninger. Offentlige virksomheter bør kontrollere at sletting faktisk gjennomføres.",
+      "sammendrag": "Opplysninger om 28 000 personer er rammet i en hendelse hos Forskningsrådet. Dataene skulle ha vært slettet i september.",
+      "tekst": "Digi.no melder at 28 000 personer er rammet i en hendelse hos Norges forskningsråd. Opplysningene skulle ha vært slettet i september. Administrerende direktør Mari Sundli Tveit sier at Forskningsrådet tar saken på det aller største alvor og kaller den svært alvorlig.",
+      "betydning": "Saken viser risikoen ved å beholde personopplysninger lenger enn nødvendig. Virksomheter bør ha kontroll på sletterutiner.",
       "norge": true,
       "kilder": [
         {
@@ -103,90 +77,144 @@
       ]
     },
     {
-      "id": "2026-12-16-5",
-      "tittel": "Tilgrepet oppdateringsløsning for DEUTZ SerDia leverte infostealer",
-      "kategori": "industri",
+      "id": "2026-12-16-3",
+      "tittel": "Danske myndigheter rydder opp etter CPR-tyveri som rammet 8,8 millioner",
+      "kategori": "offentlig",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Angripere kompromitterte hostingen bak oppdateringene til dieselmotorprogrammet SerDia og spredte passordstjelende skadevare til hundrevis av organisasjoner.",
-      "tekst": "Angrepet traff oppdateringsinfrastrukturen til SerDia, programvare som brukes til å diagnostisere DEUTZ-motorer. Trusselaktøren brukte et agentbasert angrepsrammeverk som ligner Artex. Skadevaren ble ifølge Dark Reading endret og distribuert på nytt syv ganger på under to timer. Hundrevis av organisasjoner er berørt.",
-      "betydning": "Norske verksted og industribedrifter som bruker SerDia, bør sjekke om programvaren er oppdatert i perioden og bytte påloggingsdata på berørte maskiner.",
+      "sammendrag": "8,8 millioner danske cpr-numre ble kompromittert i høst. Et notat viser hva myndighetene bak kulissene har fått beskjed om å gjøre.",
+      "tekst": "Version2 skriver at 8,8 millioner cpr-numre ble kompromittert tidligere i høst. Et notat beskriver nå hvilke oppryddingstiltak danske myndigheter har fått beskjed om å gjennomføre.",
+      "betydning": "Saken er et av de største datainnbruddene i Norden og viser hvilke oppfølgingstiltak som kreves etter en storlekkasje av personnumre. Nordiske virksomheter som håndterer danske personnumre bør følge med.",
       "norge": false,
       "kilder": [
         {
-          "navn": "Dark Reading",
-          "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-        },
+          "navn": "Version2",
+          "url": "https://www.version2.dk/artikel/efter-gigantisk-cpr-tyveri-her-skal-danske-myndigheder-rydde-op"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-4",
+      "tittel": "Kritiske VMware vCenter- og OnlyOffice-feil utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "CISA har lagt til sårbarheter i VMware vCenter og ONLYOFFICE Workspace i katalogen over utnyttede sårbarheter. Løsepengegrupper utnytter også en autentiseringsfeil i VMware Tools.",
+      "tekst": "CISA la 9. desember til CVE-2026-123903 (CVSS 9.8) i vCenter Server og en kritisk feil i ONLYOFFICE Workspace i KEV-katalogen. Begge gir uautentisert tilgang og kjøring av kommandoer. SecurityWeek skriver at en trusselaktør klonet offentlig PoC-kode og begynte å utnytte vCenter-feilen 29. november, fem dager etter offentliggjøring, i et AI-assistert angrep. OnlyOffice-feilen ble utnyttet som zero-day. CISA advarer også om at løsepengegrupper nå utnytter en autentiseringsfeil i VMware Tools.",
+      "betydning": "Virtualiseringsplattformer er attraktive mål for løsepengegrupper. Norske virksomheter bør patche vCenter, OnlyOffice og VMware Tools raskt.",
+      "norge": false,
+      "kilder": [
         {
           "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
         },
         {
           "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+        },
+        {
+          "navn": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-5",
+      "tittel": "SAP NetWeaver-feil med maksimal alvorlighet utnyttes i angrep",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Angripere utnytter CVE-2026-120017 (CVSS 10.0) i SAP NetWeaver AS ABAP og ABAP Platform. Feilen ble rettet forrige måned.",
+      "tekst": "Onapsis melder at den manglende autentiseringen i SAP NetWeaver AS ABAP og ABAP Platform utnyttes aktivt. Feilen lar uautentiserte angripere ta full kontroll over sårbare systemer. Angrepene retter seg mot privilegerte kontoer. SAP ga ut rettelse i november.",
+      "betydning": "Norske virksomheter som kjører SAP NetWeaver ABAP bør bekrefte at oppdateringen er installert og undersøke om privilegerte kontoer er misbrukt.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
         }
       ]
     },
     {
       "id": "2026-12-16-6",
-      "tittel": "Redsys-betalingsløsning hacket – opptil 500 000 kort kan være eksponert",
-      "kategori": "finans",
+      "tittel": "Skotsk helseforetak bøtelagt etter løsepengeangrep som rammet pasientdata",
+      "kategori": "helse",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Den spanske betalingsformidleren Redsys bekrefter innbrudd i deler av nettbetalingsløsningen. Spanske medier melder at data om rundt 500 000 betalingskort kan være berørt.",
-      "tekst": "Redsys, som eies av spanske finansinstitusjoner, sier på X at selskapet oppdaget og stanset en hendelse som rammet en liten del av løsningen. Angrepet skjedde under Cyber Monday. Tallet på 500 000 kort kommer fra spanske medier og er ikke bekreftet av selskapet.",
-      "betydning": "Nordmenn som har handlet hos spanske nettbutikker, kan være berørt og bør følge med på kortbruk. Norske banker kan måtte sperre kort.",
+      "sammendrag": "Britisk personvernmyndighet har ilagt et skotsk helseforetak bot etter et løsepengeangrep i 2024. Foretaket var varslet to ganger i forkant.",
+      "tekst": "En løsepengegruppe brøt seg inn i helseforetakets nettverk i 2024 og stjal opplysninger om flere hundre tusen personer. Det gjaldt blant annet psykiske helsejournaler for barn, genetiske testresultater og seksuell helse, og dataene dekket to tiår. Information Commission (tidligere ICO) fant at foretaket var advart to ganger før angrepet.",
+      "betydning": "Saken viser at tilsynsmyndigheter legger vekt på uløste varsler. Også norske helseaktører bør følge opp kjente svakheter.",
       "norge": false,
       "kilder": [
         {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/16/uk-scottish-health-board-warned-twice-before-hackers-stole-two-decades-of-patient-data/"
         },
         {
-          "navn": "DataBreaches.net",
-          "url": "https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards/"
+          "navn": "The Record",
+          "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware"
         }
       ]
     },
     {
       "id": "2026-12-16-7",
-      "tittel": "Cisco- og F5-sårbarheter utnyttes aktivt",
-      "kategori": "teknologi",
-      "alvorlighet": "kritisk",
+      "tittel": "Forsyningskjedeangrep mot DEUTZ SerDia ga infostealer hos hundrevis",
+      "kategori": "industri",
+      "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Cisco og F5 melder at kritiske sårbarheter i Secure Email Gateway og BIG-IP APM allerede utnyttes. Begge gir uautentisert kjøring av kode.",
-      "tekst": "Cisco publiserte 9. desember en advarsel om kodeinjeksjon i anti-spam-motoren i AsyncOS for Secure Email Gateway. En uautentisert angriper kan kjøre kommandoer som root via en spesiallaget e-post. Samme dag publiserte F5 en kritisk sårbarhet i BIG-IP Access Policy Manager med VDI-profil, også uautentisert kodekjøring. Begge leverandørene melder om utnyttelse i det fri. CERT-EU anbefaler rask oppdatering.",
-      "betydning": "Norske virksomheter som har disse produktene eksponert mot internett, bør patche eller bruke leverandørenes tiltak omgående og lete etter tegn på kompromittering.",
+      "sammendrag": "Oppdateringsinfrastrukturen til SerDia, diagnoseprogramvare for DEUTZ-motorer, ble kompromittert og spredte informasjonstyvende skadevare.",
+      "tekst": "Hundrevis av organisasjoner er rammet av et forsyningskjedeangrep mot oppdateringene til SerDia. Angriperne brukte et offensivt rammeverk til å revidere og distribuere den passordstjelende skadevaren sju ganger på under to timer. Kilder omtaler angrepet som AI-drevet.",
+      "betydning": "Verksteder og industrivirksomheter som bruker motordiagnostikk fra DEUTZ bør sjekke om de har installert kompromitterte oppdateringer, og bytte eventuelt eksponerte legitimasjoner.",
       "norge": false,
       "kilder": [
         {
-          "navn": "CERT-EU",
-          "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
         },
         {
-          "navn": "CERT-EU",
-          "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
         }
       ]
     },
     {
       "id": "2026-12-16-8",
-      "tittel": "Woolworths mister 180 millioner i salg etter dataangrep",
-      "kategori": "handel",
+      "tittel": "Amerikanske forsikringsselskaper rammet av angrepsbølge",
+      "kategori": "finans",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Dataangrep tvang Australias største dagligvarekjede Woolworths til å stenge nettbutikken. Selskapet melder om 180 millioner dollar i tapt salg, og det ble tomme hyller i butikker.",
-      "tekst": "Angrepet stoppet nettbutikken og påvirket vareforsyningen, slik at det ble tomme hyller. Saken fikk oppmerksomhet i Australia og New Zealand. Woolworths opplyser at salgstapet etter angrepene er 180 millioner dollar.",
-      "betydning": "Saken viser at angrep på IT-systemer kan gi fysiske driftsstans i dagligvarekjeder. Norske handelsaktører bør ha planer for manuell drift.",
+      "sammendrag": "MetLife, Athene og Allstate har meldt om angrep. MetLife tok systemer offline etter innbrudd i portaler for gruppeytelser.",
+      "tekst": "MetLife bekreftet tirsdag innbrudd i sine amerikanske portaler for gruppeytelser og tok systemer ut av drift. Athene melder om dataeksponering. Allstate sier at driftsforstyrrelser siden midten av november skyldes AI-drevne dataangrep.",
+      "betydning": "Bølgen viser at finanssektoren er under press fra raske, AI-støttede angrep. Norske forsikringsselskaper og deres leverandører bør vurdere egen eksponering.",
       "norge": false,
       "kilder": [
         {
           "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+          "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
         },
         {
           "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+          "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
         }
       ]
     }
