@@ -1,16 +1,41 @@
 {
-  "dato": "2026-12-17",
-  "oppdatert": "2026-12-17T12:27:35.024Z",
+  "dato": "2026-12-18",
+  "oppdatert": "2026-12-18T12:01:24.121Z",
   "saker": [
     {
-      "id": "2026-12-17-1",
-      "tittel": "Ecit-kunders regnskapsdata tilbys for salg på kriminelt forum",
+      "id": "2026-12-18-1",
+      "tittel": "Kritisk Cisco ASA/FTD-sårbarhet (CVSS 10) utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Sårbarheten CVE-2026-131524 i VPN-webserveren i Cisco ASA og FTD lar angripere kjøre kode med rotrettigheter. Den er lagt i CISAs KEV-katalog og utnyttes ifølge opplysninger siden minst november.",
+      "tekst": "Cisco har publisert informasjon om CVE-2026-131524, som har CVSS 10.0 og gjelder VPN-webserveren i Secure Firewall ASA og Threat Defense (FTD). Sårbarheten gjør at eksterne angripere kan kjøre kode med rotrettigheter på brannmurene. En sikkerhetsoppdatering kom allerede i september, og det finnes opplysninger om at feilen er utnyttet aktivt siden minst november. CISA har lagt sårbarheten til i KEV-katalogen, og svenske CERT-SE sendte ut et blixtmeddelande om saken.",
+      "betydning": "Norske virksomheter som bruker Cisco ASA eller FTD med VPN eksponert mot internett bør oppdatere umiddelbart. De bør også undersøke om brannmurene kan ha vært kompromittert før oppdateringen ble installert.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "CERT-SE",
+          "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
+        },
+        {
+          "navn": "CERT-SE",
+          "url": "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-2",
+      "tittel": "Ecit-kunders regnskapsdata ligger ute for salg på kriminelt forum",
       "kategori": "finans",
       "alvorlighet": "hoy",
       "status": "ubekreftet",
-      "sammendrag": "En aktør hevder å ha 71 GB norske regnskapsdata knyttet til Ecit-kunder og tilbyr dem for 3000 dollar på et russiskspråklig forum.",
-      "tekst": "En aktør på et russiskspråklig forum for kriminelle hevder å sitte på 71 gigabyte med norske regnskapsdata. Dataene tilbys for 3000 dollar. Dataene knyttes til kundene til regnskapsselskapet Ecit. Artikkelen gir ikke grunnlag for å si hva som er verifisert, og påstanden står foreløpig uten bekreftelse.",
-      "betydning": "Regnskapsdata kan inneholde sensitiv informasjon om virksomheter og enkeltpersoner. Ecit-kunder bør følge med på informasjon fra selskapet og vurdere hvilke opplysninger som kan være berørt.",
+      "sammendrag": "En aktør hevder å ha 71 GB norske regnskapsdata knyttet til Ecit-kunder. Dataene tilbys for 3000 dollar på et russiskspråklig forum.",
+      "tekst": "Digi.no melder at en aktør på et russiskspråklig forum for kriminelle tilbyr det vedkommende hevder er 71 gigabyte med norske regnskapsdata. Dataene knyttes til kunder av Ecit, og prisen er satt til 3000 dollar. Artikkelen gir ingen bekreftelse av at dataene er ekte, og den sier ikke hvordan de er skaffet.",
+      "betydning": "Regnskapsdata kan inneholde sensitiv økonomisk informasjon om virksomheter og enkeltpersoner. Ecit-kunder bør følge med på informasjon fra leverandøren og vurdere om de må varsle Datatilsynet.",
       "norge": true,
       "kilder": [
         {
@@ -20,125 +45,14 @@
       ]
     },
     {
-      "id": "2026-12-17-2",
-      "tittel": "Kritisk Cisco ASA/FTD-sårbarhet (CVSS 10.0) utnyttes aktivt",
-      "kategori": "teknologi",
-      "alvorlighet": "kritisk",
-      "status": "bekreftet",
-      "sammendrag": "CVE-2026-131524 i VPN-webserveren i Ciscos ASA- og FTD-brannmurer lar uautentiserte angripere kjøre kode som root. Sårbarheten utnyttes i angrep.",
-      "tekst": "Cisco varslet 16. desember om CVE-2026-131524, som har CVSS 10.0. Feilen sitter i VPN-webserveren, som kjører når fjerntilgang via VPN er slått på. En ekstern angriper uten innlogging kan kjøre kode som root eller få enheten til å krasje. Cisco bekrefter at sårbarheten utnyttes, og CISA har lagt den i KEV-katalogen. NSM, CERT-SE og CERT-EU har sendt ut egne varsler.",
-      "betydning": "Norske virksomheter med ASA- eller FTD-brannmurer med VPN for fjerntilgang bør patche raskt og sjekke for tegn på kompromittering. NSM har publisert eget varsel om saken.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
-        },
-        {
-          "navn": "CERT-SE",
-          "url": "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html"
-        },
-        {
-          "navn": "NSM",
-          "url": "https://nsm.no/fagomrader/digital-sikkerhet/digital-hendelseshandtering/varsler-fra-nsm/kritisk-sarbarhet-i-cisco-vpn-for-asa-og-ftd"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-        },
-        {
-          "navn": "CERT-EU",
-          "url": "https://cert.europa.eu/publications/security-advisories/2026-028/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-3",
-      "tittel": "NemesIIS-sårbarhet gir løsepengeangrep og innbrudd hos Trend Micro og DOJ",
-      "kategori": "teknologi",
-      "alvorlighet": "kritisk",
-      "status": "bekreftet",
-      "sammendrag": "Den kritiske IIS/ASP.NET-sårbarheten NemesIIS utnyttes av løsepengegrupper. Trend Micro og det amerikanske justisdepartementet er blant de rammede, og også IIS2Bleed i HTTP.sys utnyttes nå.",
-      "tekst": "Microsoft ga ut rettelser for NemesIIS (CVE-2026-142748) 8. desember. Forskere har sett grupper som installerer løsepengevirus i løpet av ett minutt etter første innbrudd. Trend Micro bekrefter at angripere stjal brukernavn, passord og kontaktdetaljer fra partnerportalen via en IIS-server. Det amerikanske justisdepartementet undersøker et innbrudd i et system for nødvarsling. Ifølge BleepingComputer var NemesIIS en del av angrepet, og The Hacker News skriver at AI-verktøy ble brukt. Microsoft melder også at IIS2Bleed (CVE-2026-145705) i HTTP.sys utnyttes, en feil som lar uautentiserte angripere lese minne fra en privilegert prosess.",
-      "betydning": "Norske virksomheter som kjører IIS og .NET Framework bør bekrefte at desemberoppdateringene er installert. De bør også lete etter tegn på kompromittering. CERT-SE har publisert veiledning om sårbarhetene.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "The Record",
-          "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
-        },
-        {
-          "navn": "DataBreaches.net",
-          "url": "https://databreaches.net/2026/12/16/japanese-cybersecurity-giant-trend-micro-breached-through-nemesiis-vulnerability/"
-        },
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
-        },
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
-        },
-        {
-          "navn": "CERT-SE",
-          "url": "https://www.cert.se/2026/12/vagledning-for-att-hantera-aktuella-sarbarheter-i-Microsoft-produkter.html"
-        },
-        {
-          "navn": "CERT-EU",
-          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-4",
-      "tittel": "Kritisk FortiWeb-feil utnyttes til å opprette admin-bakdører",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Angripere utnytter CVE-2026-142383 (CVSS 9.8) i Fortinet FortiWeb til å omgå autentisering og opprette skjulte administratorkontoer.",
-      "tekst": "Sårbarheten er en path traversal-feil i FortiWebs GUI som lar eksterne, uautentiserte angripere utføre forespørsler som administrator. Angripere oppretter administratorkontoer, stjeler enhetskonfigurasjoner, TLS-nøkler og lagrede legitimasjonsdata, og får tilgang til interne applikasjoner. Ifølge The Hacker News kan bakdørene bli liggende igjen selv etter at patchen er installert. Patcher er tilgjengelige.",
-      "betydning": "Virksomheter med FortiWeb bør patche og i tillegg gå gjennom administratorkontoer, konfigurasjon og nøkler. Å installere patchen alene fjerner ikke nødvendigvis en bakdør som allerede er plantet.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-        },
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-5",
-      "tittel": "Finsk etterretning: Russland forsøker å kapre ministres Signal-kontoer",
+      "id": "2026-12-18-3",
+      "tittel": "Russisk etterretning forsøkte å ta over finske ministres Signal-kontoer",
       "kategori": "offentlig",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Russiske spesialtjenester har forsøkt å hacke og ta over Signal-kontoene til medlemmer av den finske regjeringen, ifølge finsk etterretning.",
-      "tekst": "Finsk etterretning opplyser at russiske spesialtjenester har forsøkt å ta over kontoene til finske regjeringsmedlemmer på meldingsappen Signal. Etterretningen advarer mot å føre hemmelige samtaler på Signal.",
-      "betydning": "Saken viser at statlige aktører går etter kommunikasjonsapper som brukes av politisk ledelse. Norske myndighetspersoner og virksomheter bør ta hensyn til dette ved håndtering av sensitiv kommunikasjon.",
+      "sammendrag": "Ifølge finsk etterretning har russiske spesialtjenester forsøkt å hacke og overta Signal-kontoene til medlemmer av den finske regjeringen.",
+      "tekst": "Finsk etterretning opplyser at russiske spesialtjenester har forsøkt å hacke og ta over kontoene til finske regjeringsmedlemmer på meldingsappen Signal. Artikkelen oppgir ikke om noen av forsøkene lyktes. Digi.no bruker saken til å advare mot å ha hemmelige samtaler på Signal.",
+      "betydning": "Saken viser at statlige aktører går etter kontoer i meldingsapper hos politikere og myndighetspersoner i Norden. Norske myndigheter og virksomheter bør ta hensyn til dette når de velger kanaler for sensitiv kommunikasjon.",
       "norge": false,
       "kilder": [
         {
@@ -148,65 +62,155 @@
       ]
     },
     {
-      "id": "2026-12-17-6",
-      "tittel": "Abbott: datainnbrudd rammer reelt 14,5 millioner mennesker",
+      "id": "2026-12-18-4",
+      "tittel": "1Password-innbrudd startet med falsk jobbintervju",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Angripere infiserte en utviklers private PC via et falskt jobbintervju og stjal kundekontodata i et innbrudd i november. 1Password har ikke funnet bevis for at krypterte hvelv ble åpnet.",
+      "tekst": "1Password har publisert to rapporter om innbruddet i november. Angriperen infiserte først en utviklers private datamaskin med skadevare under et falskt jobbintervju. Med et stjålet utvikler-token ble ukontrollert kode sendt til en av produksjonstjenestene, og kundekontoregistre ble lastet ned før tjenesten ble rullet tilbake. Selskapet har ikke funnet bevis for at krypterte hvelv eller nøklene som beskytter dem ble åpnet eller lastet ned.",
+      "betydning": "Norske virksomheter som bruker 1Password bør følge selskapets informasjon om hvilke kontodata som er berørt. Saken viser også risikoen ved at utviklere bruker private enheter og tokens med bred tilgang.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-5",
+      "tittel": "Redis hacket: utviklingssystemer kompromittert og kundebackuper eksponert",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Redis bekrefter at angripere fikk tilgang til utviklings- og utgivelsesinfrastrukturen. Kundedatabasebackuper er eksponert.",
+      "tekst": "Redis har opplyst om en sikkerhetshendelse der en trusselaktør fikk uautorisert tilgang til selskapets utviklings- og utgivelsesinfrastruktur. Aktøren kompromitterte legitimasjon og brukte den til å skyve skadelige arbeidsflyter til interne og offentlige kodelagre. Kundedata er eksponert, blant annet backuper av kundedatabaser. Artiklene oppgir ikke hvor mange kunder som er rammet.",
+      "betydning": "Redis brukes mye i norsk programvare og skytjenester. Virksomheter som er kunder eller bruker Redis' offentlige kodelagre bør følge selskapets varsler og sjekke om de er berørt.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-6",
+      "tittel": "Flere kritiske sårbarheter utnyttes: Barracuda ESG, PingAM, Drupal og SonicWall",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Angripere utnytter kritiske feil i Barracuda ESG, Ping Identity PingAM og Drupal JSON:API. SonicWall melder om mistenkte angrep mot en kritisk SMA 1000-sårbarhet.",
+      "tekst": "Barracuda opplyser at CVE-2026-151754 er utnyttet mot et begrenset antall ESG-enheter. Angripere fikk rottilgang, slettet logger og la igjen vedvarende filer, og dette er den tredje utnyttede ESG-sårbarheten siden november. CISA har lagt sårbarheter i PingAM, Barracuda ESG og Drupal Core til i KEV-katalogen. Drupal-teamet melder at en kritisk feil i JSON:API-modulen utnyttes og kan gi tilgang til begrenset data. SonicWall har rettet en kritisk omgåelse av autentisering i SMA 1000 (CVE-2026-152654, CVSS 9.8) som antas å være forsøkt utnyttet.",
+      "betydning": "Norske virksomheter med disse produktene eksponert mot internett bør installere oppdateringene umiddelbart. De bør også lete etter tegn på kompromittering, siden flere av feilene er utnyttet før eller samtidig med at rettelsene kom.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+        },
+        {
+          "navn": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-7",
+      "tittel": "Justisdepartementets varslingssystem i USA hacket via NemesIIS-sårbarhet",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "ubekreftet",
+      "sammendrag": "Hackere skal ha brutt seg inn i et DOJ-system for nødvarsler og kopiert backuper av åtte databaser. Departementet har tatt systemet ut av drift.",
+      "tekst": "Ifølge forskere og personer med kjennskap til saken brøt angripere seg inn i et system som det amerikanske justisdepartementet bruker til å sende nødvarsler til føderalt ansatte. De skal ha utnyttet NemesIIS-sårbarheten og kopiert backuper av åtte databaser. Filene antas å inneholde ansattes telefonnumre og tekstmeldinger, og angrepet skal ha brukt AI-assisterte verktøy. Departementet har tatt systemet offline og sier det allerede var i ferd med å bli faset ut. Separat beskriver ThreatLocker hvordan NemesIIS-angrep har eskalert fra rekognosering til løsepengevirus.",
+      "betydning": "Saken viser at sårbare IIS-servere kan utnyttes til både datatyveri og løsepengeangrep. Norske virksomheter med IIS bør sjekke at de er oppdatert, blant annet mot IIS2Bleed-feilen som Microsoft melder er utnyttet.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-8",
+      "tittel": "Abbott: datainnbrudd rammer rundt 14,5 millioner personer",
       "kategori": "helse",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Abbott varsler berørte etter dataangrepet mot kreftdiagnostikkvirksomheten, tidligere Exact Sciences. Antallet rammede skal være 14,5 millioner.",
-      "tekst": "Abbott har begynt å varsle personer som er berørt av dataangrepet mot virksomheten Cancer Diagnostics, tidligere Exact Sciences. Ifølge SecurityWeek rammer innbruddet 14,5 millioner mennesker. Det fremgår ikke av oppsummeringen hvilke typer data som er berørt.",
-      "betydning": "Saken er et av de største helsedatainnbruddene i det siste. Norske virksomheter med lignende leverandører og helsedata bør følge saken.",
+      "sammendrag": "Abbott varsler personer berørt av et dataangrep mot kreftdiagnostikkvirksomheten, tidligere Exact Sciences. Rundt 14,5 millioner skal være rammet.",
+      "tekst": "Abbott har begynt å varsle personer som er rammet av cyberangrepet mot Cancer Diagnostics-virksomheten, som tidligere het Exact Sciences. Ifølge SecurityWeek er rundt 14,5 millioner mennesker berørt. Dark Reading skriver at selskapet håndterer hendelser i to ulike divisjoner, og at det også er en Class 1-tilbakekalling av medisinsk utstyr.",
+      "betydning": "Helse- og diagnostikkdata er svært sensitive, og saken viser risikoen ved oppkjøp og store datamengder hos helseaktører. Norske virksomheter som samarbeider med Abbott bør vurdere om de er berørt.",
       "norge": false,
       "kilder": [
         {
           "navn": "SecurityWeek",
           "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-7",
-      "tittel": "Bølge av angrep mot amerikanske forsikringsselskaper",
-      "kategori": "finans",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "MetLife, Athene og Allstate har denne uken meldt om innbrudd eller driftsforstyrrelser. Allstate skylder på AI-drevne cyberangrep.",
-      "tekst": "Tre store amerikanske forsikringsselskaper har avslørt innbrudd denne uken. MetLife og Athene melder om eksponering av data. Allstate sier at tjenesteforstyrrelser siden midten av november skyldes «AI-drevne cyberangrep». Dark Reading peker på at forsikringsselskaper er attraktive mål på grunn av store mengder sensitive data og komplekse avhengigheter.",
-      "betydning": "Finansnæringen i Norge kan stå overfor tilsvarende angrepsmønstre. Saken understreker behovet for å kontrollere eksponering og avhengigheter til tredjeparter.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
         },
         {
           "navn": "Dark Reading",
-          "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-8",
-      "tittel": "Kritisk SAP NetWeaver-feil (CVSS 10.0) utnyttes i angrep",
-      "kategori": "industri",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "CVE-2026-120017 i SAP NetWeaver AS ABAP er en manglende autentisering som nå utnyttes. Onapsis melder at privilegerte kontoer er mål.",
-      "tekst": "Sårbarheten har CVSS 10.0 og kan gi uautentiserte angripere full kontroll over sårbare systemer. SAP ga ut en rettelse forrige måned. Ifølge Onapsis utnytter trusselaktører nå feilen i angrep, blant annet mot privilegerte kontoer.",
-      "betydning": "Mange større norske virksomheter bruker SAP til kjerneprosesser. De som ikke har installert rettelsen fra november, bør gjøre det umiddelbart.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
         }
       ]
     }
