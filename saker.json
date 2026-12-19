@@ -1,77 +1,47 @@
 {
-  "dato": "2026-12-18",
-  "oppdatert": "2026-12-18T12:01:24.121Z",
+  "dato": "2026-12-19",
+  "oppdatert": "2026-12-19T11:32:28.857Z",
   "saker": [
     {
-      "id": "2026-12-18-1",
-      "tittel": "Kritisk Cisco ASA/FTD-sårbarhet (CVSS 10) utnyttes aktivt",
-      "kategori": "teknologi",
+      "id": "2026-12-19-1",
+      "tittel": "Orlen og Tauron rammet av cyberangrep i Polen",
+      "kategori": "energi",
       "alvorlighet": "kritisk",
       "status": "bekreftet",
-      "sammendrag": "Sårbarheten CVE-2026-131524 i VPN-webserveren i Cisco ASA og FTD lar angripere kjøre kode med rotrettigheter. Den er lagt i CISAs KEV-katalog og utnyttes ifølge opplysninger siden minst november.",
-      "tekst": "Cisco har publisert informasjon om CVE-2026-131524, som har CVSS 10.0 og gjelder VPN-webserveren i Secure Firewall ASA og Threat Defense (FTD). Sårbarheten gjør at eksterne angripere kan kjøre kode med rotrettigheter på brannmurene. En sikkerhetsoppdatering kom allerede i september, og det finnes opplysninger om at feilen er utnyttet aktivt siden minst november. CISA har lagt sårbarheten til i KEV-katalogen, og svenske CERT-SE sendte ut et blixtmeddelande om saken.",
-      "betydning": "Norske virksomheter som bruker Cisco ASA eller FTD med VPN eksponert mot internett bør oppdatere umiddelbart. De bør også undersøke om brannmurene kan ha vært kompromittert før oppdateringen ble installert.",
+      "sammendrag": "De to polske energiselskapene Orlen og Tauron er utsatt for cyberangrep som har forstyrret driften. Salget på bensinstasjoner er rammet, og data kan være stjålet.",
+      "tekst": "Orlen, som driver tusenvis av bensinstasjoner i Europa, har meldt om et omfattende angrep som har forstyrret driften, blant annet salget på stasjonene. Tauron, en stor polsk energileverandør, opplyser at selskapet undersøker et datainnbrudd. Begge selskapene har varslet om mulige driftsforstyrrelser og mulig datatyveri. Artiklene nevner ingen bakenforliggende aktør. Myndigheter advarer om at slike angrep mot kritisk infrastruktur vil bli vanligere.",
+      "betydning": "Angrepene viser at energi- og drivstoffsektoren i Europa er utsatt. Norske energiselskaper bør vurdere egen beredskap og hvor avhengige de er av driftssystemer som kan stoppe.",
       "norge": false,
       "kilder": [
         {
-          "navn": "CERT-SE",
-          "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
         },
         {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
         },
         {
-          "navn": "CERT-SE",
-          "url": "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html"
+          "navn": "The Record",
+          "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
         }
       ]
     },
     {
-      "id": "2026-12-18-2",
-      "tittel": "Ecit-kunders regnskapsdata ligger ute for salg på kriminelt forum",
-      "kategori": "finans",
-      "alvorlighet": "hoy",
-      "status": "ubekreftet",
-      "sammendrag": "En aktør hevder å ha 71 GB norske regnskapsdata knyttet til Ecit-kunder. Dataene tilbys for 3000 dollar på et russiskspråklig forum.",
-      "tekst": "Digi.no melder at en aktør på et russiskspråklig forum for kriminelle tilbyr det vedkommende hevder er 71 gigabyte med norske regnskapsdata. Dataene knyttes til kunder av Ecit, og prisen er satt til 3000 dollar. Artikkelen gir ingen bekreftelse av at dataene er ekte, og den sier ikke hvordan de er skaffet.",
-      "betydning": "Regnskapsdata kan inneholde sensitiv økonomisk informasjon om virksomheter og enkeltpersoner. Ecit-kunder bør følge med på informasjon fra leverandøren og vurdere om de må varsle Datatilsynet.",
-      "norge": true,
-      "kilder": [
-        {
-          "navn": "Digi.no",
-          "url": "https://www.digi.no/sikkerhet/ecit-kunders-regnskapsdata-lagt-ut-for-salg/7195253"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-3",
-      "tittel": "Russisk etterretning forsøkte å ta over finske ministres Signal-kontoer",
-      "kategori": "offentlig",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Ifølge finsk etterretning har russiske spesialtjenester forsøkt å hacke og overta Signal-kontoene til medlemmer av den finske regjeringen.",
-      "tekst": "Finsk etterretning opplyser at russiske spesialtjenester har forsøkt å hacke og ta over kontoene til finske regjeringsmedlemmer på meldingsappen Signal. Artikkelen oppgir ikke om noen av forsøkene lyktes. Digi.no bruker saken til å advare mot å ha hemmelige samtaler på Signal.",
-      "betydning": "Saken viser at statlige aktører går etter kontoer i meldingsapper hos politikere og myndighetspersoner i Norden. Norske myndigheter og virksomheter bør ta hensyn til dette når de velger kanaler for sensitiv kommunikasjon.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "Digi.no",
-          "url": "https://www.digi.no/sikkerhet/finsk-etterretning-ikke-ha-hemmelige-samtaler-pa-signal/7195610"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-4",
-      "tittel": "1Password-innbrudd startet med falsk jobbintervju",
+      "id": "2026-12-19-2",
+      "tittel": "1Password-innbrudd startet med falskt jobbintervju",
       "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Angripere infiserte en utviklers private PC via et falskt jobbintervju og stjal kundekontodata i et innbrudd i november. 1Password har ikke funnet bevis for at krypterte hvelv ble åpnet.",
-      "tekst": "1Password har publisert to rapporter om innbruddet i november. Angriperen infiserte først en utviklers private datamaskin med skadevare under et falskt jobbintervju. Med et stjålet utvikler-token ble ukontrollert kode sendt til en av produksjonstjenestene, og kundekontoregistre ble lastet ned før tjenesten ble rullet tilbake. Selskapet har ikke funnet bevis for at krypterte hvelv eller nøklene som beskytter dem ble åpnet eller lastet ned.",
-      "betydning": "Norske virksomheter som bruker 1Password bør følge selskapets informasjon om hvilke kontodata som er berørt. Saken viser også risikoen ved at utviklere bruker private enheter og tokens med bred tilgang.",
+      "sammendrag": "Angripere infiserte en 1Password-utvikler via et falskt jobbintervju. De stjal kundekontodata og skjøv uautorisert kode til en produksjonstjeneste.",
+      "tekst": "1Password har selv offentliggjort to rapporter om innbruddet i november. Angriperen infiserte utviklerens private PC med skadevare under et falskt jobbintervju og stjal et GitHub CLI OAuth-token. Tokenet ble brukt til å laste ned kundekontoopplysninger og til å skyve ugjennomgått kode til en av produksjonstjenestene. Tjenesten ble deretter rullet tilbake. Selskapet har ikke funnet tegn til at krypterte hvelv eller nøklene som beskytter dem, er åpnet eller lastet ned.",
+      "betydning": "Norske virksomheter som bruker 1Password, bør følge selskapets varsler. Saken viser at utviklere som blir lokket med falske jobbtilbud, kan gi angripere tilgang til selskapets systemer.",
       "norge": false,
       "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+        },
         {
           "navn": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
@@ -83,48 +53,69 @@
       ]
     },
     {
-      "id": "2026-12-18-5",
-      "tittel": "Redis hacket: utviklingssystemer kompromittert og kundebackuper eksponert",
-      "kategori": "teknologi",
+      "id": "2026-12-19-3",
+      "tittel": "Quest Diagnostics: helsedata om 2,45 millioner pasienter eksponert",
+      "kategori": "helse",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Redis bekrefter at angripere fikk tilgang til utviklings- og utgivelsesinfrastrukturen. Kundedatabasebackuper er eksponert.",
-      "tekst": "Redis har opplyst om en sikkerhetshendelse der en trusselaktør fikk uautorisert tilgang til selskapets utviklings- og utgivelsesinfrastruktur. Aktøren kompromitterte legitimasjon og brukte den til å skyve skadelige arbeidsflyter til interne og offentlige kodelagre. Kundedata er eksponert, blant annet backuper av kundedatabaser. Artiklene oppgir ikke hvor mange kunder som er rammet.",
-      "betydning": "Redis brukes mye i norsk programvare og skytjenester. Virksomheter som er kunder eller bruker Redis' offentlige kodelagre bør følge selskapets varsler og sjekke om de er berørt.",
+      "sammendrag": "Laboratoriekjempen Quest Diagnostics bekrefter at et datainnbrudd som ble kjent i oktober, rammet omtrent 2,45 millioner personer. Både personopplysninger og medisinske opplysninger er eksponert.",
+      "tekst": "Quest Diagnostics har bekreftet omfanget av datainnbruddet som ble offentliggjort i oktober. Rundt 2,45 millioner personer har fått personlige og medisinske opplysninger eksponert. Artikkelen oppgir ikke hvem som står bak.",
+      "betydning": "Saken viser hvilken risiko som ligger i store samlinger av helsedata hos laboratorie- og helseaktører. Norske helseaktører med tilsvarende data bør gjennomgå sikringen.",
       "norge": false,
       "kilder": [
         {
           "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-        },
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
         }
       ]
     },
     {
-      "id": "2026-12-18-6",
-      "tittel": "Flere kritiske sårbarheter utnyttes: Barracuda ESG, PingAM, Drupal og SonicWall",
-      "kategori": "teknologi",
-      "alvorlighet": "kritisk",
+      "id": "2026-12-19-4",
+      "tittel": "Deloitte: lønnsdata om nær 390 000 ansatte stjålet",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Angripere utnytter kritiske feil i Barracuda ESG, Ping Identity PingAM og Drupal JSON:API. SonicWall melder om mistenkte angrep mot en kritisk SMA 1000-sårbarhet.",
-      "tekst": "Barracuda opplyser at CVE-2026-151754 er utnyttet mot et begrenset antall ESG-enheter. Angripere fikk rottilgang, slettet logger og la igjen vedvarende filer, og dette er den tredje utnyttede ESG-sårbarheten siden november. CISA har lagt sårbarheter i PingAM, Barracuda ESG og Drupal Core til i KEV-katalogen. Drupal-teamet melder at en kritisk feil i JSON:API-modulen utnyttes og kan gi tilgang til begrenset data. SonicWall har rettet en kritisk omgåelse av autentisering i SMA 1000 (CVE-2026-152654, CVSS 9.8) som antas å være forsøkt utnyttet.",
-      "betydning": "Norske virksomheter med disse produktene eksponert mot internett bør installere oppdateringene umiddelbart. De bør også lete etter tegn på kompromittering, siden flere av feilene er utnyttet før eller samtidig med at rettelsene kom.",
+      "sammendrag": "Deloitte opplyser at angripere stjal lønnsdata om nesten 390 000 ansatte under et innbrudd i september.",
+      "tekst": "Revisjons- og rådgivningsselskapet Deloitte har offentliggjort at lønnsdata om nesten 390 000 ansatte ble stjålet i et innbrudd i september. Selskapet meldte om saken tidligere denne uken. Artiklene oppgir ikke hvem som står bak angrepet.",
+      "betydning": "Norske virksomheter som bruker store rådgivere og leverandører, bør vurdere hvilke personopplysninger som ligger hos dem. Lønnsdata gir et godt grunnlag for målrettet svindel.",
       "norge": false,
       "kilder": [
         {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+        },
+        {
           "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+          "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-5",
+      "tittel": "Kantenheter fra Cisco, Barracuda, SonicWall og Mitel utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Flere kritiske sårbarheter i nettverks- og kommunikasjonsutstyr utnyttes i angrep. Det gjelder Cisco ASA/FTD, Barracuda ESG, SonicWall SMA 1000 og Mitel MiCollab/MiVoice.",
+      "tekst": "Cisco-sårbarheten CVE-2026-131524 i VPN-webserveren i ASA og FTD har CVSS 10,0. Rettelsen kom i september, og ifølge CERT-SE utnyttes den aktivt fra minst november. Barracuda har rettet en ny sårbarhet i Email Security Gateway som ble utnyttet som zero-day. Den gir root-tilgang, og angriperne slettet logger og la igjen vedvarende filer. Dette er den tredje utnyttede ESG-sårbarheten siden november. SonicWall har rettet en kritisk autentiseringsomgåelse i SMA 1000 (CVSS 9,8), og Mitel har bekreftet at åtte sårbarheter i MiCollab og MiVoice utnyttes. CISA har lagt flere av sårbarhetene til i KEV-katalogen.",
+      "betydning": "Norske virksomheter med slikt utstyr eksponert mot internett bør patche straks og lete etter tegn til kompromittering. Det gjelder særlig Cisco-enheter, der rettelsen har vært tilgjengelig siden september.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
         },
         {
           "navn": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
         },
         {
+          "navn": "CERT-SE",
+          "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
+        },
+        {
           "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+          "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
         },
         {
           "navn": "BleepingComputer",
@@ -132,85 +123,70 @@
         },
         {
           "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
-        },
-        {
-          "navn": "SecurityWeek",
           "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
         },
         {
           "navn": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
         },
         {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
           "navn": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
         }
       ]
     },
     {
-      "id": "2026-12-18-7",
-      "tittel": "Justisdepartementets varslingssystem i USA hacket via NemesIIS-sårbarhet",
+      "id": "2026-12-19-6",
+      "tittel": "HMRC refset for å ha skjult hackerangrep mot 8,5 millioner",
       "kategori": "offentlig",
       "alvorlighet": "hoy",
-      "status": "ubekreftet",
-      "sammendrag": "Hackere skal ha brutt seg inn i et DOJ-system for nødvarsler og kopiert backuper av åtte databaser. Departementet har tatt systemet ut av drift.",
-      "tekst": "Ifølge forskere og personer med kjennskap til saken brøt angripere seg inn i et system som det amerikanske justisdepartementet bruker til å sende nødvarsler til føderalt ansatte. De skal ha utnyttet NemesIIS-sårbarheten og kopiert backuper av åtte databaser. Filene antas å inneholde ansattes telefonnumre og tekstmeldinger, og angrepet skal ha brukt AI-assisterte verktøy. Departementet har tatt systemet offline og sier det allerede var i ferd med å bli faset ut. Separat beskriver ThreatLocker hvordan NemesIIS-angrep har eskalert fra rekognosering til løsepengevirus.",
-      "betydning": "Saken viser at sårbare IIS-servere kan utnyttes til både datatyveri og løsepengeangrep. Norske virksomheter med IIS bør sjekke at de er oppdatert, blant annet mot IIS2Bleed-feilen som Microsoft melder er utnyttet.",
+      "status": "bekreftet",
+      "sammendrag": "Britisk datatilsyn har gitt skattemyndigheten HMRC en reprimande. HMRC ble hacket og varslet aldri 8,5 millioner personer om at dataene deres var stjålet.",
+      "tekst": "Information Commission, Storbritannias personvernmyndighet, ga HMRC en reprimande på fredag. HMRC unnlot å tette sårbarheten CVE-2017-10271 i Oracle WebLogic. Sårbarheten ble kjent i 2017 og beskrives som lett å utnytte. 8,5 millioner personer ble aldri informert om at dataene deres var stjålet.",
+      "betydning": "Saken viser at tilsynsmyndigheter reagerer på manglende patching og manglende varsling. Norske virksomheter har varslingsplikt til Datatilsynet og de berørte etter GDPR.",
       "norge": false,
       "kilder": [
         {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
-        },
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+          "navn": "The Record",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
         }
       ]
     },
     {
-      "id": "2026-12-18-8",
-      "tittel": "Abbott: datainnbrudd rammer rundt 14,5 millioner personer",
-      "kategori": "helse",
-      "alvorlighet": "hoy",
+      "id": "2026-12-19-7",
+      "tittel": "AT&T betaler 59 millioner dollar etter to datainnbrudd",
+      "kategori": "annet",
+      "alvorlighet": "middels",
       "status": "bekreftet",
-      "sammendrag": "Abbott varsler personer berørt av et dataangrep mot kreftdiagnostikkvirksomheten, tidligere Exact Sciences. Rundt 14,5 millioner skal være rammet.",
-      "tekst": "Abbott har begynt å varsle personer som er rammet av cyberangrepet mot Cancer Diagnostics-virksomheten, som tidligere het Exact Sciences. Ifølge SecurityWeek er rundt 14,5 millioner mennesker berørt. Dark Reading skriver at selskapet håndterer hendelser i to ulike divisjoner, og at det også er en Class 1-tilbakekalling av medisinsk utstyr.",
-      "betydning": "Helse- og diagnostikkdata er svært sensitive, og saken viser risikoen ved oppkjøp og store datamengder hos helseaktører. Norske virksomheter som samarbeider med Abbott bør vurdere om de er berørt.",
+      "sammendrag": "AT&T har gått med på et forlik på 59 millioner dollar med 43 delstatsadvokater. Bakgrunnen er to store innbrudd der blant annet 39 millioner personnumre og samtalelogger ble stjålet.",
+      "tekst": "Telekomselskapet AT&T ble enige om forliket torsdag. Delstatene, med Illinois, Maryland, New York og Texas i spissen, hevdet at selskapet ikke beskyttet kundenes personopplysninger godt nok i to store innbrudd. Ifølge saken ble 39 millioner Social Security-numre og samtalelogger stjålet.",
+      "betydning": "Saken viser at manglende sikring av kundedata kan gi store økonomiske konsekvenser. Det kan også norske teleselskaper og andre virksomheter som behandler mye persondata merke.",
       "norge": false,
       "kilder": [
         {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
-        },
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-8",
+      "tittel": "Woolworths: nettbutikken stengt til 2027 etter cyberangrep",
+      "kategori": "handel",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Woolworths bekrefter at nettbutikkene i Australia og New Zealand ikke åpner igjen før i det nye året. Årsaken er to cyberangrep i desember, og salgstapet er anslått til 180 millioner australske dollar.",
+      "tekst": "Supermarkedkonsernet Woolworths har bekreftet at netthandelen ikke gjenopprettes før i det nye året. To cyberangrep i desember tvang selskapet til å ta nettsteder og apper ned. Angrepene forstyrret også systemene som plukker og leverer varer. Salgstapet er oppgitt til 180 millioner australske dollar.",
+      "betydning": "Saken viser hvor lenge et angrep kan holde netthandel nede og hva det koster. Norske dagligvare- og handelsaktører bør ha planer for å drive videre uten digitale kanaler.",
+      "norge": false,
+      "kilder": [
         {
-          "navn": "Dark Reading",
-          "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/"
         }
       ]
     }

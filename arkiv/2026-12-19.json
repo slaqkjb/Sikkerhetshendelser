@@ -1,0 +1,194 @@
+{
+  "dato": "2026-12-19",
+  "oppdatert": "2026-12-19T11:32:28.857Z",
+  "saker": [
+    {
+      "id": "2026-12-19-1",
+      "tittel": "Orlen og Tauron rammet av cyberangrep i Polen",
+      "kategori": "energi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "De to polske energiselskapene Orlen og Tauron er utsatt for cyberangrep som har forstyrret driften. Salget på bensinstasjoner er rammet, og data kan være stjålet.",
+      "tekst": "Orlen, som driver tusenvis av bensinstasjoner i Europa, har meldt om et omfattende angrep som har forstyrret driften, blant annet salget på stasjonene. Tauron, en stor polsk energileverandør, opplyser at selskapet undersøker et datainnbrudd. Begge selskapene har varslet om mulige driftsforstyrrelser og mulig datatyveri. Artiklene nevner ingen bakenforliggende aktør. Myndigheter advarer om at slike angrep mot kritisk infrastruktur vil bli vanligere.",
+      "betydning": "Angrepene viser at energi- og drivstoffsektoren i Europa er utsatt. Norske energiselskaper bør vurdere egen beredskap og hvor avhengige de er av driftssystemer som kan stoppe.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+        },
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-2",
+      "tittel": "1Password-innbrudd startet med falskt jobbintervju",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Angripere infiserte en 1Password-utvikler via et falskt jobbintervju. De stjal kundekontodata og skjøv uautorisert kode til en produksjonstjeneste.",
+      "tekst": "1Password har selv offentliggjort to rapporter om innbruddet i november. Angriperen infiserte utviklerens private PC med skadevare under et falskt jobbintervju og stjal et GitHub CLI OAuth-token. Tokenet ble brukt til å laste ned kundekontoopplysninger og til å skyve ugjennomgått kode til en av produksjonstjenestene. Tjenesten ble deretter rullet tilbake. Selskapet har ikke funnet tegn til at krypterte hvelv eller nøklene som beskytter dem, er åpnet eller lastet ned.",
+      "betydning": "Norske virksomheter som bruker 1Password, bør følge selskapets varsler. Saken viser at utviklere som blir lokket med falske jobbtilbud, kan gi angripere tilgang til selskapets systemer.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-3",
+      "tittel": "Quest Diagnostics: helsedata om 2,45 millioner pasienter eksponert",
+      "kategori": "helse",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Laboratoriekjempen Quest Diagnostics bekrefter at et datainnbrudd som ble kjent i oktober, rammet omtrent 2,45 millioner personer. Både personopplysninger og medisinske opplysninger er eksponert.",
+      "tekst": "Quest Diagnostics har bekreftet omfanget av datainnbruddet som ble offentliggjort i oktober. Rundt 2,45 millioner personer har fått personlige og medisinske opplysninger eksponert. Artikkelen oppgir ikke hvem som står bak.",
+      "betydning": "Saken viser hvilken risiko som ligger i store samlinger av helsedata hos laboratorie- og helseaktører. Norske helseaktører med tilsvarende data bør gjennomgå sikringen.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-4",
+      "tittel": "Deloitte: lønnsdata om nær 390 000 ansatte stjålet",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Deloitte opplyser at angripere stjal lønnsdata om nesten 390 000 ansatte under et innbrudd i september.",
+      "tekst": "Revisjons- og rådgivningsselskapet Deloitte har offentliggjort at lønnsdata om nesten 390 000 ansatte ble stjålet i et innbrudd i september. Selskapet meldte om saken tidligere denne uken. Artiklene oppgir ikke hvem som står bak angrepet.",
+      "betydning": "Norske virksomheter som bruker store rådgivere og leverandører, bør vurdere hvilke personopplysninger som ligger hos dem. Lønnsdata gir et godt grunnlag for målrettet svindel.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-5",
+      "tittel": "Kantenheter fra Cisco, Barracuda, SonicWall og Mitel utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Flere kritiske sårbarheter i nettverks- og kommunikasjonsutstyr utnyttes i angrep. Det gjelder Cisco ASA/FTD, Barracuda ESG, SonicWall SMA 1000 og Mitel MiCollab/MiVoice.",
+      "tekst": "Cisco-sårbarheten CVE-2026-131524 i VPN-webserveren i ASA og FTD har CVSS 10,0. Rettelsen kom i september, og ifølge CERT-SE utnyttes den aktivt fra minst november. Barracuda har rettet en ny sårbarhet i Email Security Gateway som ble utnyttet som zero-day. Den gir root-tilgang, og angriperne slettet logger og la igjen vedvarende filer. Dette er den tredje utnyttede ESG-sårbarheten siden november. SonicWall har rettet en kritisk autentiseringsomgåelse i SMA 1000 (CVSS 9,8), og Mitel har bekreftet at åtte sårbarheter i MiCollab og MiVoice utnyttes. CISA har lagt flere av sårbarhetene til i KEV-katalogen.",
+      "betydning": "Norske virksomheter med slikt utstyr eksponert mot internett bør patche straks og lete etter tegn til kompromittering. Det gjelder særlig Cisco-enheter, der rettelsen har vært tilgjengelig siden september.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "Dark Reading",
+          "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+        },
+        {
+          "navn": "CERT-SE",
+          "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+          "navn": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-6",
+      "tittel": "HMRC refset for å ha skjult hackerangrep mot 8,5 millioner",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Britisk datatilsyn har gitt skattemyndigheten HMRC en reprimande. HMRC ble hacket og varslet aldri 8,5 millioner personer om at dataene deres var stjålet.",
+      "tekst": "Information Commission, Storbritannias personvernmyndighet, ga HMRC en reprimande på fredag. HMRC unnlot å tette sårbarheten CVE-2017-10271 i Oracle WebLogic. Sårbarheten ble kjent i 2017 og beskrives som lett å utnytte. 8,5 millioner personer ble aldri informert om at dataene deres var stjålet.",
+      "betydning": "Saken viser at tilsynsmyndigheter reagerer på manglende patching og manglende varsling. Norske virksomheter har varslingsplikt til Datatilsynet og de berørte etter GDPR.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-7",
+      "tittel": "AT&T betaler 59 millioner dollar etter to datainnbrudd",
+      "kategori": "annet",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "AT&T har gått med på et forlik på 59 millioner dollar med 43 delstatsadvokater. Bakgrunnen er to store innbrudd der blant annet 39 millioner personnumre og samtalelogger ble stjålet.",
+      "tekst": "Telekomselskapet AT&T ble enige om forliket torsdag. Delstatene, med Illinois, Maryland, New York og Texas i spissen, hevdet at selskapet ikke beskyttet kundenes personopplysninger godt nok i to store innbrudd. Ifølge saken ble 39 millioner Social Security-numre og samtalelogger stjålet.",
+      "betydning": "Saken viser at manglende sikring av kundedata kan gi store økonomiske konsekvenser. Det kan også norske teleselskaper og andre virksomheter som behandler mye persondata merke.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-8",
+      "tittel": "Woolworths: nettbutikken stengt til 2027 etter cyberangrep",
+      "kategori": "handel",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Woolworths bekrefter at nettbutikkene i Australia og New Zealand ikke åpner igjen før i det nye året. Årsaken er to cyberangrep i desember, og salgstapet er anslått til 180 millioner australske dollar.",
+      "tekst": "Supermarkedkonsernet Woolworths har bekreftet at netthandelen ikke gjenopprettes før i det nye året. To cyberangrep i desember tvang selskapet til å ta nettsteder og apper ned. Angrepene forstyrret også systemene som plukker og leverer varer. Salgstapet er oppgitt til 180 millioner australske dollar.",
+      "betydning": "Saken viser hvor lenge et angrep kan holde netthandel nede og hva det koster. Norske dagligvare- og handelsaktører bør ha planer for å drive videre uten digitale kanaler.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/"
+        }
+      ]
+    }
+  ]
+}
