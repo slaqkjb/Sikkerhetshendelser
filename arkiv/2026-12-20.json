@@ -1,0 +1,146 @@
+{
+  "dato": "2026-12-20",
+  "oppdatert": "2026-12-20T11:41:35.913Z",
+  "saker": [
+    {
+      "id": "2026-12-20-1",
+      "tittel": "Alberta: opptil 350 000 kan være rammet av dataangrep",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Provinsen Alberta anslår at rundt 350 000 personer kan være berørt av det nylige dataangrepet mot offentlige systemer. Tallet kan endre seg når lekkede data gjennomgås.",
+      "tekst": "Alberta-regjeringen opplyste i en pressemelding lørdag at omtrent 350 000 personer kan være berørt av dataangrepet mot provinsens systemer. Tallet kan svinge fordi myndighetene fortsatt gjennomgår de lekkede dataene og fjerner duplikater. Opplysningene som er eksponert kan omfatte navn, fødselsdatoer, adresser og helseopplysninger.",
+      "betydning": "Saken viser risikoen ved lekkasjer av helse- og personopplysninger hos offentlige aktører. Norske virksomheter og myndigheter med tilsvarende registre bør vurdere egen beredskap.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-2",
+      "tittel": "Deloitte: lønnsdata for nær 390 000 ansatte stjålet",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Deloitte bekrefter at angripere stjal lønnsdata om nesten 390 000 ansatte i et innbrudd i september. Varselbrev gikk ut til de berørte på fredag.",
+      "tekst": "Deloitte opplyser at angripere stjal lønnsdata om nesten 390 000 ansatte. Selskapet oppdaget innbruddet 21. september og sendte varselbrev til de berørte på fredag. Saken er omtalt av BleepingComputer via DataBreaches.net.",
+      "betydning": "Store rådgivnings- og revisjonshus har ofte norske ansatte og kunder. Virksomheter som bruker slike leverandører bør følge med på om de er berørt.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-3",
+      "tittel": "Konami: kontodata fra opptil 2,24 millioner kontoer eksponert",
+      "kategori": "handel",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Konami bekrefter at hackere fikk tilgang til systemer med kontodata tilbake til 2003 i nettbutikken Konami Style. Opptil 2,24 millioner kontoer kan være berørt.",
+      "tekst": "Det japanske spillselskapet Konami har opplyst at hackere fikk tilgang til systemer som lagrer kontodata for nettbutikken Konami Style. Dataene går tilbake til 2003. Opptil 2,24 millioner kontoer kan være berørt.",
+      "betydning": "Norske kunder som har handlet i nettbutikken, kan være berørt. De bør bytte passord, og passordet bør ikke brukes på andre tjenester.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-4",
+      "tittel": "Mitel MiCollab: åtte utnyttede sårbarheter lagt til i CISA KEV",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Mitel har beskrevet åtte sårbarheter i MiCollab som utnyttes aktivt. CISA har lagt alle til i KEV-katalogen og krever utbedring innen tre dager.",
+      "tekst": "Mitel har gjort rede for åtte sårbarheter i MiCollab som utnyttes i angrep. CISA har føyd alle åtte til katalogen over utnyttede sårbarheter (KEV). Sivile føderale etater i USA er pålagt å patche innen tre dager.",
+      "betydning": "Norske virksomheter som kjører MiCollab, bør patche umiddelbart og undersøke om systemene allerede er kompromittert.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-5",
+      "tittel": "Acronis-plugin for cPanel: to sårbarheter utnyttes i angrep",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "To alvorlige sårbarheter i Acronis Backup-pluginen for cPanel og WHM er utnyttet i avgrensede, målrettede angrep. CISA har lagt dem til i KEV-katalogen.",
+      "tekst": "Acronis advarer om at to lokale rettighetsutvidelser i Backup-pluginen for cPanel og WHM er brukt i begrensede, målrettede angrep. Sårbarhetene gjelder Linux-webhotellservere. CISA la begge til i KEV-katalogen fredag etter rapporter om aktiv utnyttelse.",
+      "betydning": "Norske webhoteller og virksomheter som bruker cPanel/WHM med Acronis-pluginen, bør installere oppdateringer og se etter tegn på kompromittering.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-6",
+      "tittel": "Ny ICS-skadevare «Turntag» brukt mot amerikanske vannverk",
+      "kategori": "energi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Dragos har oppdaget Turntag, den tiende kjente skadevaren laget for industrielle kontrollsystemer. Den er brukt i angrep mot amerikanske vannverk knyttet til Iran.",
+      "tekst": "Sikkerhetsselskapet Dragos har identifisert og navngitt en ny skadevare for industrielle kontrollsystemer, Turntag. Det er den tiende kjente varianten av slik skadevare. Den er brukt i angrep knyttet til Iran mot vannsystemer i USA.",
+      "betydning": "Angrepene viser at operasjonell teknologi i kritisk infrastruktur er et mål. Norske vann- og energiaktører bør gjennomgå sikring av OT-systemer.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-7",
+      "tittel": "Falske rettelser i GitHub-saker for Codex og Claude Code sprer skadevare",
+      "kategori": "teknologi",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Angripere svarer på feilrapporter i GitHub med skreddersydde falske rettelser. Brukerne lures til å kjøre en PowerShell-kommando som installerer skadevare.",
+      "tekst": "Trusselaktører legger igjen kommentarer på GitHub-saker med falske løsninger som får brukere til å kjøre en PowerShell-kommando. Kommandoen installerer skadevare. Kommentarene er funnet i repoene til OpenAI Codex og Anthropic Claude Code, i tillegg til flere titalls andre prosjekter.",
+      "betydning": "Norske utviklere og utviklingsmiljøer bør ikke kjøre kommandoer fra uverifiserte kommentarer. Slike angrep kan gi tilgang til utviklermaskiner og kildekode.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-8",
+      "tittel": "Evolve Bank betaler 1,1 millioner dollar etter datainnbrudd",
+      "kategori": "finans",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "New Yorks justisminister har fått 1,1 millioner dollar og krav om sikkerhetstiltak fra Evolve Bank etter innbruddet i november 2023. Over 900 000 newyorkere ble rammet.",
+      "tekst": "Justisminister Letitia James i New York har inngått forlik med Evolve Bank & Trust om 1,1 millioner dollar. Saken gjelder et datainnbrudd i november 2023 som rammet mer enn 900 000 newyorkere. Banken samarbeidet med fintech-selskaper om produkter og tjenester til deres kunder. Forliket inkluderer krav om forbedret cybersikkerhet.",
+      "betydning": "Saken viser at tilsynsmyndigheter stiller krav til banker som er leverandør for fintech-selskaper. Norske finansvirksomheter med lignende partnerskap bør være oppmerksomme.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/"
+        }
+      ]
+    }
+  ]
+}
