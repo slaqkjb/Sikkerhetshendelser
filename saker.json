@@ -1,67 +1,130 @@
 {
-  "dato": "2026-12-20",
-  "oppdatert": "2026-12-20T11:41:35.913Z",
+  "dato": "2026-12-21",
+  "oppdatert": "2026-12-21T14:20:04.585Z",
   "saker": [
     {
-      "id": "2026-12-20-1",
-      "tittel": "Alberta: opptil 350 000 kan være rammet av dataangrep",
-      "kategori": "offentlig",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Provinsen Alberta anslår at rundt 350 000 personer kan være berørt av det nylige dataangrepet mot offentlige systemer. Tallet kan endre seg når lekkede data gjennomgås.",
-      "tekst": "Alberta-regjeringen opplyste i en pressemelding lørdag at omtrent 350 000 personer kan være berørt av dataangrepet mot provinsens systemer. Tallet kan svinge fordi myndighetene fortsatt gjennomgår de lekkede dataene og fjerner duplikater. Opplysningene som er eksponert kan omfatte navn, fødselsdatoer, adresser og helseopplysninger.",
-      "betydning": "Saken viser risikoen ved lekkasjer av helse- og personopplysninger hos offentlige aktører. Norske virksomheter og myndigheter med tilsvarende registre bør vurdere egen beredskap.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "DataBreaches.net",
-          "url": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-2",
-      "tittel": "Deloitte: lønnsdata for nær 390 000 ansatte stjålet",
-      "kategori": "finans",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Deloitte bekrefter at angripere stjal lønnsdata om nesten 390 000 ansatte i et innbrudd i september. Varselbrev gikk ut til de berørte på fredag.",
-      "tekst": "Deloitte opplyser at angripere stjal lønnsdata om nesten 390 000 ansatte. Selskapet oppdaget innbruddet 21. september og sendte varselbrev til de berørte på fredag. Saken er omtalt av BleepingComputer via DataBreaches.net.",
-      "betydning": "Store rådgivnings- og revisjonshus har ofte norske ansatte og kunder. Virksomheter som bruker slike leverandører bør følge med på om de er berørt.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "DataBreaches.net",
-          "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-3",
-      "tittel": "Konami: kontodata fra opptil 2,24 millioner kontoer eksponert",
+      "id": "2026-12-21-1",
+      "tittel": "Ikea-kunder i Norge rammet av datainnbrudd hos tjenesteleverandør",
       "kategori": "handel",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Konami bekrefter at hackere fikk tilgang til systemer med kontodata tilbake til 2003 i nettbutikken Konami Style. Opptil 2,24 millioner kontoer kan være berørt.",
-      "tekst": "Det japanske spillselskapet Konami har opplyst at hackere fikk tilgang til systemer som lagrer kontodata for nettbutikken Konami Style. Dataene går tilbake til 2003. Opptil 2,24 millioner kontoer kan være berørt.",
-      "betydning": "Norske kunder som har handlet i nettbutikken, kan være berørt. De bør bytte passord, og passordet bør ikke brukes på andre tjenester.",
+      "sammendrag": "Norske Ikea-kunder er blant de rammede etter et datainbrudd hos en av møbelkjedens tjenesteleverandører. Ikea har ikke oversikt over hvor mange som er berørt.",
+      "tekst": "Digi.no melder om en datalekkasje hos en tjenesteleverandør til Ikea. Norske kunder er blant dem som er rammet. Selskapet har foreløpig ikke oversikt over hvor mange som er berørt.",
+      "betydning": "Norske Ikea-kunder kan ha fått personopplysninger eksponert. Virksomheter bør huske at leverandørkjeden er en vanlig angrepsvei, og følge opp tredjepartsleverandører.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/7196619"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-2",
+      "tittel": "Trøndelag fylkeskommune rammet av cyberangrep",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Trøndelag fylkeskommune er rammet av et cyberangrep. Saken har utløst debatt om hvor godt offentlig sektor sikrer seg.",
+      "tekst": "Ifølge en kommentar i Digi.no er Trøndelag fylkeskommune den siste offentlige virksomheten som er rammet av cyberangrep. Artikkelen gir ingen detaljer om omfang eller aktør. I en annen sak ber Torgeir Micaelsen (Ap) alle norske kommuner ruste opp den digitale sikkerheten. Kommuneforeningen svarer på kritikken.",
+      "betydning": "Angrepet viser at norske kommuner og fylkeskommuner er sårbare, og at politikere forventer at sikkerhet prioriteres.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/debatt/cyberangrep-mot-offentlig-sektor-er-ikke-et-it-problem/7196480"
+        },
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/digitalisering-og-offentlig-it/mener-micaelsen-kaster-dem-under-bussen-it-avdelingene-holdes-som-gissel/7194790"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-3",
+      "tittel": "NSM: Høy fare for digitale angrep mot norske bedrifter i julen",
+      "kategori": "offentlig",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Nasjonal sikkerhetsmyndighet vurderer faren for digitale angrep i julen som høy. NSM ber virksomheter ta usikrede systemer av nett.",
+      "tekst": "NSM advarer norske virksomheter om økt risiko for digitale angrep over julehelgen. Virksomheter oppfordres til å ta usikrede systemer av nett.",
+      "betydning": "Norske virksomheter bør gå gjennom eksponerte systemer og sørge for beredskap og overvåking også i høytiden.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/nsm-advarer-om-digitale-angrep-i-julen-ta-systemet-av-nett/7196760"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-4",
+      "tittel": "Quest Diagnostics: 2,45 millioner rammet av datainnbrudd",
+      "kategori": "helse",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Hackere fikk tilgang til personopplysninger og helseforsikringsdata i laboratoriets system Quanum Lab Services Manager. 2,45 millioner personer er rammet.",
+      "tekst": "Quest Diagnostics melder at angripere fikk tilgang til systemet Quanum Lab Services Manager. Personopplysninger og helseforsikringsopplysninger ble eksponert for 2,45 millioner personer.",
+      "betydning": "Helse- og forsikringsdata egner seg godt for svindel og identitetstyveri. Norske helseaktører bør sikre tilsvarende laboratorie- og administrasjonssystemer.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-5",
+      "tittel": "Eurostar melder datainnbrudd via tredjepartsleverandør",
+      "kategori": "transport",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Eurostar opplyser at kunders person- og reiseopplysninger kan være kompromittert etter en hendelse hos en programvareleverandør. Antall berørte er ikke oppgitt.",
+      "tekst": "Jernbaneoperatøren Eurostar har varslet om et datainnbrudd knyttet til en tredjeparts programvareleverandør. Hackere stjal opplysninger om et ikke oppgitt antall kunder. Det gjelder person- og reiseinformasjon.",
+      "betydning": "Nordmenn som reiser med Eurostar kan være berørt, og saken viser risikoen ved leverandørkjeder.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-6",
+      "tittel": "Kritisk Keycloak-sårbarhet skal være utnyttet til kontoovertakelse",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "En kritisk autentiseringsfeil i Keycloak skal utnyttes aktivt til å overta kontoer, også administratorkontoer, uten passord eller MFA. CERT-EU anbefaler rask oppdatering.",
+      "tekst": "Red Hat publiserte 15. desember en rådgivning om en kritisk omgåelse av autentisering i Keycloak-installasjoner med ekstern identity brokering. Angripere kan utgi seg for å være lokale brukere, inkludert realm-administratorer. BleepingComputer melder at feilen etter sigende utnyttes i angrep.",
+      "betydning": "Norske virksomheter som bruker Keycloak for innlogging bør oppdatere umiddelbart og undersøke om administratorkontoer er misbrukt.",
       "norge": false,
       "kilder": [
         {
           "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+          "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-029/"
         }
       ]
     },
     {
-      "id": "2026-12-20-4",
-      "tittel": "Mitel MiCollab: åtte utnyttede sårbarheter lagt til i CISA KEV",
+      "id": "2026-12-21-7",
+      "tittel": "Åtte utnyttede MiCollab-sårbarheter lagt til i CISAs KEV-katalog",
       "kategori": "teknologi",
-      "alvorlighet": "kritisk",
+      "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Mitel har beskrevet åtte sårbarheter i MiCollab som utnyttes aktivt. CISA har lagt alle til i KEV-katalogen og krever utbedring innen tre dager.",
-      "tekst": "Mitel har gjort rede for åtte sårbarheter i MiCollab som utnyttes i angrep. CISA har føyd alle åtte til katalogen over utnyttede sårbarheter (KEV). Sivile føderale etater i USA er pålagt å patche innen tre dager.",
-      "betydning": "Norske virksomheter som kjører MiCollab, bør patche umiddelbart og undersøke om systemene allerede er kompromittert.",
+      "sammendrag": "Mitel har beskrevet åtte sårbarheter i MiCollab som utnyttes. CISA har lagt alle til i KEV-katalogen og krever patching innen tre dager.",
+      "tekst": "CISA har lagt åtte sårbarheter i Mitel MiCollab til i katalogen over utnyttede sårbarheter. Amerikanske sivile etater skal patche innen tre dager.",
+      "betydning": "Norske virksomheter som bruker MiCollab bør patche raskt og sjekke om systemene er kompromittert.",
       "norge": false,
       "kilder": [
         {
@@ -71,74 +134,19 @@
       ]
     },
     {
-      "id": "2026-12-20-5",
-      "tittel": "Acronis-plugin for cPanel: to sårbarheter utnyttes i angrep",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "To alvorlige sårbarheter i Acronis Backup-pluginen for cPanel og WHM er utnyttet i avgrensede, målrettede angrep. CISA har lagt dem til i KEV-katalogen.",
-      "tekst": "Acronis advarer om at to lokale rettighetsutvidelser i Backup-pluginen for cPanel og WHM er brukt i begrensede, målrettede angrep. Sårbarhetene gjelder Linux-webhotellservere. CISA la begge til i KEV-katalogen fredag etter rapporter om aktiv utnyttelse.",
-      "betydning": "Norske webhoteller og virksomheter som bruker cPanel/WHM med Acronis-pluginen, bør installere oppdateringer og se etter tegn på kompromittering.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-6",
-      "tittel": "Ny ICS-skadevare «Turntag» brukt mot amerikanske vannverk",
-      "kategori": "energi",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Dragos har oppdaget Turntag, den tiende kjente skadevaren laget for industrielle kontrollsystemer. Den er brukt i angrep mot amerikanske vannverk knyttet til Iran.",
-      "tekst": "Sikkerhetsselskapet Dragos har identifisert og navngitt en ny skadevare for industrielle kontrollsystemer, Turntag. Det er den tiende kjente varianten av slik skadevare. Den er brukt i angrep knyttet til Iran mot vannsystemer i USA.",
-      "betydning": "Angrepene viser at operasjonell teknologi i kritisk infrastruktur er et mål. Norske vann- og energiaktører bør gjennomgå sikring av OT-systemer.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "DataBreaches.net",
-          "url": "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-7",
-      "tittel": "Falske rettelser i GitHub-saker for Codex og Claude Code sprer skadevare",
-      "kategori": "teknologi",
+      "id": "2026-12-21-8",
+      "tittel": "Nestlé-lekkasje eksponerte over én million kontoer",
+      "kategori": "handel",
       "alvorlighet": "middels",
       "status": "bekreftet",
-      "sammendrag": "Angripere svarer på feilrapporter i GitHub med skreddersydde falske rettelser. Brukerne lures til å kjøre en PowerShell-kommando som installerer skadevare.",
-      "tekst": "Trusselaktører legger igjen kommentarer på GitHub-saker med falske løsninger som får brukere til å kjøre en PowerShell-kommando. Kommandoen installerer skadevare. Kommentarene er funnet i repoene til OpenAI Codex og Anthropic Claude Code, i tillegg til flere titalls andre prosjekter.",
-      "betydning": "Norske utviklere og utviklingsmiljøer bør ikke kjøre kommandoer fra uverifiserte kommentarer. Slike angrep kan gi tilgang til utviklermaskiner og kildekode.",
+      "sammendrag": "Have I Been Pwned melder at angripere stjal e-postadresser og andre personopplysninger fra mer enn én million Nestlé-kontoer.",
+      "tekst": "Ifølge Have I Been Pwned brøt angripere seg inn i systemene til Nestlé. De stjal e-postadresser og andre personopplysninger fra over én million kontoer.",
+      "betydning": "Berørte kan utsettes for phishing og svindel. Norske brukere av Nestlé-tjenester bør være oppmerksomme.",
       "norge": false,
       "kilder": [
         {
           "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-8",
-      "tittel": "Evolve Bank betaler 1,1 millioner dollar etter datainnbrudd",
-      "kategori": "finans",
-      "alvorlighet": "middels",
-      "status": "bekreftet",
-      "sammendrag": "New Yorks justisminister har fått 1,1 millioner dollar og krav om sikkerhetstiltak fra Evolve Bank etter innbruddet i november 2023. Over 900 000 newyorkere ble rammet.",
-      "tekst": "Justisminister Letitia James i New York har inngått forlik med Evolve Bank & Trust om 1,1 millioner dollar. Saken gjelder et datainnbrudd i november 2023 som rammet mer enn 900 000 newyorkere. Banken samarbeidet med fintech-selskaper om produkter og tjenester til deres kunder. Forliket inkluderer krav om forbedret cybersikkerhet.",
-      "betydning": "Saken viser at tilsynsmyndigheter stiller krav til banker som er leverandør for fintech-selskaper. Norske finansvirksomheter med lignende partnerskap bør være oppmerksomme.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "DataBreaches.net",
-          "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/"
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
         }
       ]
     }

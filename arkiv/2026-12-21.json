@@ -1,0 +1,154 @@
+{
+  "dato": "2026-12-21",
+  "oppdatert": "2026-12-21T14:20:04.585Z",
+  "saker": [
+    {
+      "id": "2026-12-21-1",
+      "tittel": "Ikea-kunder i Norge rammet av datainnbrudd hos tjenesteleverandør",
+      "kategori": "handel",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Norske Ikea-kunder er blant de rammede etter et datainbrudd hos en av møbelkjedens tjenesteleverandører. Ikea har ikke oversikt over hvor mange som er berørt.",
+      "tekst": "Digi.no melder om en datalekkasje hos en tjenesteleverandør til Ikea. Norske kunder er blant dem som er rammet. Selskapet har foreløpig ikke oversikt over hvor mange som er berørt.",
+      "betydning": "Norske Ikea-kunder kan ha fått personopplysninger eksponert. Virksomheter bør huske at leverandørkjeden er en vanlig angrepsvei, og følge opp tredjepartsleverandører.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/7196619"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-2",
+      "tittel": "Trøndelag fylkeskommune rammet av cyberangrep",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Trøndelag fylkeskommune er rammet av et cyberangrep. Saken har utløst debatt om hvor godt offentlig sektor sikrer seg.",
+      "tekst": "Ifølge en kommentar i Digi.no er Trøndelag fylkeskommune den siste offentlige virksomheten som er rammet av cyberangrep. Artikkelen gir ingen detaljer om omfang eller aktør. I en annen sak ber Torgeir Micaelsen (Ap) alle norske kommuner ruste opp den digitale sikkerheten. Kommuneforeningen svarer på kritikken.",
+      "betydning": "Angrepet viser at norske kommuner og fylkeskommuner er sårbare, og at politikere forventer at sikkerhet prioriteres.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/debatt/cyberangrep-mot-offentlig-sektor-er-ikke-et-it-problem/7196480"
+        },
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/digitalisering-og-offentlig-it/mener-micaelsen-kaster-dem-under-bussen-it-avdelingene-holdes-som-gissel/7194790"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-3",
+      "tittel": "NSM: Høy fare for digitale angrep mot norske bedrifter i julen",
+      "kategori": "offentlig",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Nasjonal sikkerhetsmyndighet vurderer faren for digitale angrep i julen som høy. NSM ber virksomheter ta usikrede systemer av nett.",
+      "tekst": "NSM advarer norske virksomheter om økt risiko for digitale angrep over julehelgen. Virksomheter oppfordres til å ta usikrede systemer av nett.",
+      "betydning": "Norske virksomheter bør gå gjennom eksponerte systemer og sørge for beredskap og overvåking også i høytiden.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/nsm-advarer-om-digitale-angrep-i-julen-ta-systemet-av-nett/7196760"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-4",
+      "tittel": "Quest Diagnostics: 2,45 millioner rammet av datainnbrudd",
+      "kategori": "helse",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Hackere fikk tilgang til personopplysninger og helseforsikringsdata i laboratoriets system Quanum Lab Services Manager. 2,45 millioner personer er rammet.",
+      "tekst": "Quest Diagnostics melder at angripere fikk tilgang til systemet Quanum Lab Services Manager. Personopplysninger og helseforsikringsopplysninger ble eksponert for 2,45 millioner personer.",
+      "betydning": "Helse- og forsikringsdata egner seg godt for svindel og identitetstyveri. Norske helseaktører bør sikre tilsvarende laboratorie- og administrasjonssystemer.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-5",
+      "tittel": "Eurostar melder datainnbrudd via tredjepartsleverandør",
+      "kategori": "transport",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Eurostar opplyser at kunders person- og reiseopplysninger kan være kompromittert etter en hendelse hos en programvareleverandør. Antall berørte er ikke oppgitt.",
+      "tekst": "Jernbaneoperatøren Eurostar har varslet om et datainnbrudd knyttet til en tredjeparts programvareleverandør. Hackere stjal opplysninger om et ikke oppgitt antall kunder. Det gjelder person- og reiseinformasjon.",
+      "betydning": "Nordmenn som reiser med Eurostar kan være berørt, og saken viser risikoen ved leverandørkjeder.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-6",
+      "tittel": "Kritisk Keycloak-sårbarhet skal være utnyttet til kontoovertakelse",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "En kritisk autentiseringsfeil i Keycloak skal utnyttes aktivt til å overta kontoer, også administratorkontoer, uten passord eller MFA. CERT-EU anbefaler rask oppdatering.",
+      "tekst": "Red Hat publiserte 15. desember en rådgivning om en kritisk omgåelse av autentisering i Keycloak-installasjoner med ekstern identity brokering. Angripere kan utgi seg for å være lokale brukere, inkludert realm-administratorer. BleepingComputer melder at feilen etter sigende utnyttes i angrep.",
+      "betydning": "Norske virksomheter som bruker Keycloak for innlogging bør oppdatere umiddelbart og undersøke om administratorkontoer er misbrukt.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+        },
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-029/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-7",
+      "tittel": "Åtte utnyttede MiCollab-sårbarheter lagt til i CISAs KEV-katalog",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Mitel har beskrevet åtte sårbarheter i MiCollab som utnyttes. CISA har lagt alle til i KEV-katalogen og krever patching innen tre dager.",
+      "tekst": "CISA har lagt åtte sårbarheter i Mitel MiCollab til i katalogen over utnyttede sårbarheter. Amerikanske sivile etater skal patche innen tre dager.",
+      "betydning": "Norske virksomheter som bruker MiCollab bør patche raskt og sjekke om systemene er kompromittert.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-8",
+      "tittel": "Nestlé-lekkasje eksponerte over én million kontoer",
+      "kategori": "handel",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Have I Been Pwned melder at angripere stjal e-postadresser og andre personopplysninger fra mer enn én million Nestlé-kontoer.",
+      "tekst": "Ifølge Have I Been Pwned brøt angripere seg inn i systemene til Nestlé. De stjal e-postadresser og andre personopplysninger fra over én million kontoer.",
+      "betydning": "Berørte kan utsettes for phishing og svindel. Norske brukere av Nestlé-tjenester bør være oppmerksomme.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+        }
+      ]
+    }
+  ]
+}
