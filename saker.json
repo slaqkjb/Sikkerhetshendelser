@@ -1,16 +1,16 @@
 {
-  "dato": "2026-12-21",
-  "oppdatert": "2026-12-21T14:20:04.585Z",
+  "dato": "2026-12-22",
+  "oppdatert": "2026-12-22T13:32:45.917Z",
   "saker": [
     {
-      "id": "2026-12-21-1",
-      "tittel": "Ikea-kunder i Norge rammet av datainnbrudd hos tjenesteleverandør",
+      "id": "2026-12-22-1",
+      "tittel": "Ikea rammet av datainnbrudd hos tjenesteleverandør – nordmenn berørt",
       "kategori": "handel",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Norske Ikea-kunder er blant de rammede etter et datainbrudd hos en av møbelkjedens tjenesteleverandører. Ikea har ikke oversikt over hvor mange som er berørt.",
-      "tekst": "Digi.no melder om en datalekkasje hos en tjenesteleverandør til Ikea. Norske kunder er blant dem som er rammet. Selskapet har foreløpig ikke oversikt over hvor mange som er berørt.",
-      "betydning": "Norske Ikea-kunder kan ha fått personopplysninger eksponert. Virksomheter bør huske at leverandørkjeden er en vanlig angrepsvei, og følge opp tredjepartsleverandører.",
+      "sammendrag": "Norske Ikea-kunder er blant de rammede i et datainbrudd hos en av Ikeas tjenesteleverandører. Selskapet har ikke oversikt over hvor mange som er berørt.",
+      "tekst": "Digi.no melder om en datalekkasje hos en tjenesteleverandør for Ikea. Norske kunder er blant dem som er rammet. Ikea har foreløpig ikke oversikt over hvor mange som er berørt. Artikkelen oppgir ikke hvilke opplysninger som er lekket eller hvem leverandøren er.",
+      "betydning": "Norske virksomheter som bruker eksterne leverandører bør kartlegge hvilke persondata leverandørene håndterer, og ha rutiner for varsling ved innbrudd hos dem.",
       "norge": true,
       "kilder": [
         {
@@ -20,54 +20,115 @@
       ]
     },
     {
-      "id": "2026-12-21-2",
-      "tittel": "Trøndelag fylkeskommune rammet av cyberangrep",
-      "kategori": "offentlig",
-      "alvorlighet": "hoy",
+      "id": "2026-12-22-2",
+      "tittel": "Ivanti stenger sky-ITSM etter AI-assistert angrep med stjålne legitimasjoner",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
       "status": "bekreftet",
-      "sammendrag": "Trøndelag fylkeskommune er rammet av et cyberangrep. Saken har utløst debatt om hvor godt offentlig sektor sikrer seg.",
-      "tekst": "Ifølge en kommentar i Digi.no er Trøndelag fylkeskommune den siste offentlige virksomheten som er rammet av cyberangrep. Artikkelen gir ingen detaljer om omfang eller aktør. I en annen sak ber Torgeir Micaelsen (Ap) alle norske kommuner ruste opp den digitale sikkerheten. Kommuneforeningen svarer på kritikken.",
-      "betydning": "Angrepet viser at norske kommuner og fylkeskommuner er sårbare, og at politikere forventer at sikkerhet prioriteres.",
-      "norge": true,
+      "sammendrag": "Ivanti har tatt alle sine ITSM-skymiljøer ut av drift etter et AI-assistert angrep. Angriperen fikk tak i legitimasjon som kunder hadde delt med plattformen, og brukte dem mot kundemiljøer.",
+      "tekst": "Ivanti stengte mandag alle ITSM-skymiljøer. Angrepet rammet først datasenterregionen Washington (WAZ). Ifølge Ivanti fikk angriperen tilgang til en database med legitimasjon som kunder hadde delt med plattformen. Legitimasjonen er brukt mot et begrenset antall kundemiljøer, og minst ett angrep lyktes. Microsoft sporer aktiviteten som Storm-3429. Ifølge Microsoft har kampanjen siden 19. desember rettet seg mot Ivantis tjenesteprinsipaler og applikasjonsintegrasjoner i Entra ID-tenanter, og den mistenkes å være AI-assistert.",
+      "betydning": "Norske virksomheter som bruker Ivantis sky-ITSM bør rotere legitimasjon og hemmeligheter som er delt med tjenesten, og se etter uvanlig aktivitet i Microsoft 365 og Entra ID.",
+      "norge": false,
       "kilder": [
         {
-          "navn": "Digi.no",
-          "url": "https://www.digi.no/debatt/cyberangrep-mot-offentlig-sektor-er-ikke-et-it-problem/7196480"
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
         },
         {
-          "navn": "Digi.no",
-          "url": "https://www.digi.no/digitalisering-og-offentlig-it/mener-micaelsen-kaster-dem-under-bussen-it-avdelingene-holdes-som-gissel/7194790"
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
         }
       ]
     },
     {
-      "id": "2026-12-21-3",
-      "tittel": "NSM: Høy fare for digitale angrep mot norske bedrifter i julen",
-      "kategori": "offentlig",
-      "alvorlighet": "middels",
+      "id": "2026-12-22-3",
+      "tittel": "Apple retter iOS-nulldagsfeil brukt i svært målrettede angrep",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Nasjonal sikkerhetsmyndighet vurderer faren for digitale angrep i julen som høy. NSM ber virksomheter ta usikrede systemer av nett.",
-      "tekst": "NSM advarer norske virksomheter om økt risiko for digitale angrep over julehelgen. Virksomheter oppfordres til å ta usikrede systemer av nett.",
-      "betydning": "Norske virksomheter bør gå gjennom eksponerte systemer og sørge for beredskap og overvåking også i høytiden.",
-      "norge": true,
+      "sammendrag": "Apple har rettet CVE-2026-145459 i MobileBackup. Feilen er utnyttet i «ekstremt sofistikerte» målrettede angrep mot iOS-enheter.",
+      "tekst": "Apple ga mandag ut nye versjoner av iOS og iPadOS som retter en sårbarhet i MobileBackup, CVSS 7.0. Feilen kan gi vilkårlig kodekjøring når en spesiallaget SQLite-database behandles. Apple sier at den kan ha vært utnyttet i svært avanserte, målrettede angrep. Ifølge SecurityWeek bidro OpenAIs modell GPT-6.2 Cyber i undersøkelsen av feilen.",
+      "betydning": "Norske brukere og virksomheter bør oppdatere iPhone og iPad raskt. Det gjelder særlig personer som kan være mål for avansert overvåking.",
+      "norge": false,
       "kilder": [
         {
-          "navn": "Digi.no",
-          "url": "https://www.digi.no/sikkerhet/nsm-advarer-om-digitale-angrep-i-julen-ta-systemet-av-nett/7196760"
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
         }
       ]
     },
     {
-      "id": "2026-12-21-4",
-      "tittel": "Quest Diagnostics: 2,45 millioner rammet av datainnbrudd",
+      "id": "2026-12-22-4",
+      "tittel": "USA offentliggjør tiltale mot to ShinyHunters-medlemmer",
+      "kategori": "annet",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Det amerikanske justisdepartementet har avslørt identiteten til to franske menn som er tiltalt for ShinyHunters-virksomhet og drift av BreachForums. Samtidig er en mistenkt i Nederland anklaget for planlagt drap på to personer.",
+      "tekst": "Tiltalen mot Adel Zohair El Mainy (23) og Rafael Lenoir (27) ble returnert i desember 2025 og er nå offentliggjort. De er allerede under straffeforfølgelse i Frankrike. De anklages for deltakelse i ShinyHunters, som skal ha hacket mer enn 60 selskaper, og for å ha etablert BreachForums v2 i 2023. I en rettssak i Rotterdam ble en annen mistenkt, som omtales som gruppens påståtte leder, anklaget for å ha planlagt drap på to personer. Den ene var Googles trusseletterforsker Austin Larsen.",
+      "betydning": "ShinyHunters har stått bak datatyveri og utpressing mot mange selskaper. Saken er relevant for norske virksomheter som vurderer trusselbildet fra denne typen grupper.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+        },
+        {
+          "navn": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+        },
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/21/doj-unseals-indictment-of-shinyhunters-and-trihash/"
+        },
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-5",
+      "tittel": "Quest Diagnostics: data om 2,45 millioner stjålet",
       "kategori": "helse",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Hackere fikk tilgang til personopplysninger og helseforsikringsdata i laboratoriets system Quanum Lab Services Manager. 2,45 millioner personer er rammet.",
-      "tekst": "Quest Diagnostics melder at angripere fikk tilgang til systemet Quanum Lab Services Manager. Personopplysninger og helseforsikringsopplysninger ble eksponert for 2,45 millioner personer.",
-      "betydning": "Helse- og forsikringsdata egner seg godt for svindel og identitetstyveri. Norske helseaktører bør sikre tilsvarende laboratorie- og administrasjonssystemer.",
+      "sammendrag": "Quest Diagnostics opplyser at personopplysninger og helseforsikringsdata om rundt 2,45 millioner personer ble stjålet i et angrep på et system for håndtering av laboratoriesvar.",
+      "tekst": "Selskapet har meldt til den amerikanske børstilsynet SEC at nær 2,5 millioner personer fikk sensitive data stjålet. Angriperne fikk tilgang til systemet Quanum Lab Services Manager, som brukes til å håndtere medisinske prøvesvar. Dataene omfatter personopplysninger og helseforsikringsdetaljer.",
+      "betydning": "Saken viser risikoen ved sentrale systemer for helsedata hos leverandører. Norske helseforetak bør se på sikkerheten rundt tilsvarende løsninger.",
       "norge": false,
       "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/quest-cyberattack-data-sec"
+        },
         {
           "navn": "SecurityWeek",
           "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
@@ -75,35 +136,35 @@
       ]
     },
     {
-      "id": "2026-12-21-5",
-      "tittel": "Eurostar melder datainnbrudd via tredjepartsleverandør",
-      "kategori": "transport",
-      "alvorlighet": "hoy",
+      "id": "2026-12-22-6",
+      "tittel": "Nestlé-lekkasje: over én million kontoer eksponert",
+      "kategori": "handel",
+      "alvorlighet": "middels",
       "status": "bekreftet",
-      "sammendrag": "Eurostar opplyser at kunders person- og reiseopplysninger kan være kompromittert etter en hendelse hos en programvareleverandør. Antall berørte er ikke oppgitt.",
-      "tekst": "Jernbaneoperatøren Eurostar har varslet om et datainnbrudd knyttet til en tredjeparts programvareleverandør. Hackere stjal opplysninger om et ikke oppgitt antall kunder. Det gjelder person- og reiseinformasjon.",
-      "betydning": "Nordmenn som reiser med Eurostar kan være berørt, og saken viser risikoen ved leverandørkjeder.",
+      "sammendrag": "En kopi av Nestlés Entra ID-katalog er lekket. Den inneholder e-postadresser og navn på ansatte og gjester, til sammen over én million kontoer.",
+      "tekst": "Varslingstjenesten Have I Been Pwned sier at angripere brøt seg inn i Nestlés systemer og stjal e-postadresser og andre personopplysninger fra mer enn én million kontoer. Den lekkede kopien av Entra ID-katalogen omfatter både ansatte og gjester.",
+      "betydning": "Slike kataloger kan brukes til målrettet phishing mot ansatte og samarbeidspartnere. Norske virksomheter med forbindelser til Nestlé bør være på vakt.",
       "norge": false,
       "kilder": [
         {
-          "navn": "The Record",
-          "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
         },
         {
           "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
         }
       ]
     },
     {
-      "id": "2026-12-21-6",
-      "tittel": "Kritisk Keycloak-sårbarhet skal være utnyttet til kontoovertakelse",
+      "id": "2026-12-22-7",
+      "tittel": "Kritisk Keycloak-feil utnyttes angivelig til kontoovertakelse",
       "kategori": "teknologi",
       "alvorlighet": "kritisk",
-      "status": "bekreftet",
-      "sammendrag": "En kritisk autentiseringsfeil i Keycloak skal utnyttes aktivt til å overta kontoer, også administratorkontoer, uten passord eller MFA. CERT-EU anbefaler rask oppdatering.",
-      "tekst": "Red Hat publiserte 15. desember en rådgivning om en kritisk omgåelse av autentisering i Keycloak-installasjoner med ekstern identity brokering. Angripere kan utgi seg for å være lokale brukere, inkludert realm-administratorer. BleepingComputer melder at feilen etter sigende utnyttes i angrep.",
-      "betydning": "Norske virksomheter som bruker Keycloak for innlogging bør oppdatere umiddelbart og undersøke om administratorkontoer er misbrukt.",
+      "status": "ubekreftet",
+      "sammendrag": "En kritisk feil i Keycloak lar angripere omgå autentisering og overta kontoer, også administratorkontoer. Utnyttelse er rapportert, men ikke bekreftet i artiklene.",
+      "tekst": "Red Hat publiserte 15. desember en rådgivning om en kritisk autentiseringsfeil i Keycloak-installasjoner med ekstern identitetsmegling. Angripere kan utgi seg for å være lokale brukere, inkludert realm-administratorer. BleepingComputer melder at feilen angivelig utnyttes i angrep uten passord eller MFA. CERT-EU anbefaler at berørte installasjoner oppdateres snarest.",
+      "betydning": "Norske virksomheter som bruker Keycloak til innlogging, særlig med ekstern identitetsmegling, bør oppdatere raskt og kontrollere administratorkontoer for uvanlig aktivitet.",
       "norge": false,
       "kilder": [
         {
@@ -117,36 +178,19 @@
       ]
     },
     {
-      "id": "2026-12-21-7",
-      "tittel": "Åtte utnyttede MiCollab-sårbarheter lagt til i CISAs KEV-katalog",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Mitel har beskrevet åtte sårbarheter i MiCollab som utnyttes. CISA har lagt alle til i KEV-katalogen og krever patching innen tre dager.",
-      "tekst": "CISA har lagt åtte sårbarheter i Mitel MiCollab til i katalogen over utnyttede sårbarheter. Amerikanske sivile etater skal patche innen tre dager.",
-      "betydning": "Norske virksomheter som bruker MiCollab bør patche raskt og sjekke om systemene er kompromittert.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-8",
-      "tittel": "Nestlé-lekkasje eksponerte over én million kontoer",
+      "id": "2026-12-22-8",
+      "tittel": "Yazio-databrudd rammer over 26 millioner brukere",
       "kategori": "handel",
       "alvorlighet": "middels",
       "status": "bekreftet",
-      "sammendrag": "Have I Been Pwned melder at angripere stjal e-postadresser og andre personopplysninger fra mer enn én million Nestlé-kontoer.",
-      "tekst": "Ifølge Have I Been Pwned brøt angripere seg inn i systemene til Nestlé. De stjal e-postadresser og andre personopplysninger fra over én million kontoer.",
-      "betydning": "Berørte kan utsettes for phishing og svindel. Norske brukere av Nestlé-tjenester bør være oppmerksomme.",
+      "sammendrag": "Kaloriappen Yazio har hatt et databrudd i et internt analysemiljø. Personopplysningene til mer enn 26 millioner brukere er eksponert.",
+      "tekst": "Yazio opplyser at det har skjedd et innbrudd i et internt dataanalysemiljø. Personopplysninger om over 26 millioner brukere (26,5 millioner) er eksponert. Artikkelen i utvalget oppgir ikke hvilke typer data som er berørt eller hvem som står bak.",
+      "betydning": "Brukere av appen i Norge kan være berørt. Virksomheter bør være oppmerksomme på økt phishing-risiko mot ansatte som er brukere.",
       "norge": false,
       "kilder": [
         {
           "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+          "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
         }
       ]
     }
