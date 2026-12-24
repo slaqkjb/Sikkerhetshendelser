@@ -1,16 +1,33 @@
 {
-  "dato": "2026-12-23",
-  "oppdatert": "2026-12-23T13:10:10.483Z",
+  "dato": "2026-12-24",
+  "oppdatert": "2026-12-24T13:17:47.029Z",
   "saker": [
     {
-      "id": "2026-12-23-1",
-      "tittel": "Salling Group hacket: opptil 175 000 ansattes data eksponert",
+      "id": "2026-12-24-1",
+      "tittel": "Én million Coop-kunder rammet av datainnbrudd hos underleverandør",
       "kategori": "handel",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Hackere har fått tilgang til sensitive personopplysninger om opptil 175 000 nåværende og tidligere ansatte i Danmarks største dagligvarekonsern, Salling Group.",
-      "tekst": "Salling Group opplyser selv at uvedkommende har fått tilgang til sensitive personopplysninger. Det gjelder opptil 175 000 nåværende og tidligere ansatte. Artikkelen oppgir ikke hvilke typer opplysninger som er berørt, hvordan angriperne kom seg inn eller hvem som står bak.",
-      "betydning": "Hendelsen rammer et av Nordens store handelskonsern og er et eksempel på at ansattdata er et mål. Norske virksomheter med danske datterselskaper eller samarbeidspartnere bør følge med på varsler fra Salling.",
+      "sammendrag": "En underleverandør av Coop er utsatt for et datainnbrudd. Coop har varslet én million berørte kunder om at hackere kan ha fått tilgang til opplysninger.",
+      "tekst": "Coop opplyser at en av underleverandørene deres har vært utsatt for et datainnbrudd. Selskapet har informert én million kunder om at uvedkommende kan ha fått tilgang til opplysninger om dem. Artikkelen oppgir ikke hvilken leverandør det gjelder, og heller ikke hvilke typer opplysninger som er berørt.",
+      "betydning": "Saken viser hvor sårbare norske virksomheter er for innbrudd hos underleverandører. Virksomheter bør gå gjennom hvilke data leverandørene deres har tilgang til, og hvordan hendelser varsles.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/en-million-coop-kunder-rammet-av-dataangrep/7197886"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-2",
+      "tittel": "Salling Group hacket – opptil 175 000 ansatte berørt",
+      "kategori": "handel",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Hackere har fått tilgang til sensitive personopplysninger om opptil 175 000 nåværende og tidligere ansatte i det danske dagligvarekonsernet Salling Group.",
+      "tekst": "Salling Group, Danmarks største dagligvarekonsern, opplyser at hackere har fått tilgang til sensitive personopplysninger om opptil 175 000 nåværende og tidligere ansatte. Artikkelen gir ikke nærmere opplysninger om angrepsmetode eller aktør.",
+      "betydning": "Hendelsen rammer en stor nordisk aktør i detaljhandelen. Norske virksomheter med danske datterselskaper eller ansatte i Danmark bør følge med på hvilke opplysninger som er berørt.",
       "norge": false,
       "kilder": [
         {
@@ -20,14 +37,35 @@
       ]
     },
     {
-      "id": "2026-12-23-2",
-      "tittel": "Ivanti stenger ITSM-skytjenester etter AI-drevet angrep – Microsoft-miljøer kompromittert",
+      "id": "2026-12-24-3",
+      "tittel": "Nkom og NSM varsler økt cybertrussel i julen",
+      "kategori": "offentlig",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Nkom har registrert en vesentlig økning i cyberangrep den siste uken og skjerper beredskapen. NSM ber virksomheter ta usikre systemer av nett i julen.",
+      "tekst": "Nasjonal kommunikasjonsmyndighet (Nkom) melder om en vesentlig økning i cyberangrep den siste uken og skjerper cyberberedskapen. Nasjonal sikkerhetsmyndighet (NSM) har bedt virksomheter om å ta usikre systemer av nett over julen. Digi.no påpeker at rådet forutsetter ting mange virksomheter ikke har på plass.",
+      "betydning": "Norske virksomheter bør vurdere hvilke eksponerte systemer som kan tas av nett, og sørge for at beredskapen fungerer også i høytiden.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/nkom-skjerper-cyberberedskapen/7197767"
+        },
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/debatt/lettere-sagt-enn-gjort-a-ta-systemer-av-nett/7197677"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-4",
+      "tittel": "Ivanti stenger ITSM-skytjenester etter AI-drevet angrep",
       "kategori": "teknologi",
       "alvorlighet": "kritisk",
       "status": "bekreftet",
-      "sammendrag": "Ivanti stengte alle ITSM-skymiljøer etter et AI-assistert angrep. Stjålne legitimasjoner fra Ivanti er brukt mot kunders Microsoft Entra ID-miljøer, og også ClickDimensions har tatt plattformen offline.",
-      "tekst": "Ivanti stengte mandag alle ITSM-skymiljøer etter et AI-drevet angrep som først rammet datasenterregionen Washington. Angrepet ble oppdaget torsdag og spredte seg senere til andre miljøer, selv om Ivanti først hadde innført blant annet utestengelser og tilgangsbegrensninger. Microsoft sporer kampanjen som Storm-3429 og skriver at aktiviteten mot Ivantis tjenestekontoer og applikasjonsintegrasjoner i Entra ID-tenanter har pågått siden 19. desember. Angriperne opprettet egne hemmeligheter (secrets) for andre applikasjoner og logget inn med dem, slik at det ikke er nok å bytte de stjålne legitimasjonene. Markedsføringsplattformen Click (tidligere ClickDimensions) har tatt tjenesten offline etter misbruk av kunders applikasjonshemmeligheter i 18 tenanter.",
-      "betydning": "Norske virksomheter som bruker Ivanti ITSM eller integrasjoner mot Entra ID bør sjekke for uautoriserte app-hemmeligheter og nye innlogginger, og rotere alle berørte legitimasjoner. Det er ikke nok å erstatte bare de stjålne.",
+      "sammendrag": "Ivanti stengte alle ITSM-skymiljøer etter et AI-drevet angrep. Microsoft sier angripere brukte stjålne legitimasjoner til å logge inn i kunders Microsoft-miljøer.",
+      "tekst": "Ivanti stengte mandag alle ITSM-skymiljøer etter et AI-drevet angrep som først rammet dataregionen Washington og ble oppdaget torsdag. Angrepet spredte seg til andre miljøer, selv om Ivanti hadde innført tidligere begrensninger. Ifølge Microsoft brukte angriperne legitimasjon stjålet fra Ivantis skybaserte servicedesk til å komme inn i kunders Microsoft-miljøer. De opprettet også egne hemmeligheter (secrets) for andre applikasjoner og logget inn med dem.",
+      "betydning": "Det holder ikke å bytte de stjålne legitimasjonene. Virksomheter som bruker Ivanti ITSM i skyen, bør også lete etter app-secrets opprettet av angriperne i sine Microsoft-miljøer.",
       "norge": false,
       "kilder": [
         {
@@ -35,32 +73,41 @@
           "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/"
         },
         {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-        },
-        {
           "navn": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
         }
       ]
     },
     {
-      "id": "2026-12-23-3",
-      "tittel": "ServiceNow-nulldagssårbarhet i AI Platform utnyttes aktivt",
+      "id": "2026-12-24-5",
+      "tittel": "Trellix HX-sårbarheter utnyttes aktivt – én med CVSS 10.0",
       "kategori": "teknologi",
       "alvorlighet": "kritisk",
       "status": "bekreftet",
-      "sammendrag": "ServiceNow advarer kunder om en kritisk nulldagssårbarhet i AI Platform som trusselaktører allerede utnytter. CISA har lagt den til i katalogen over utnyttede sårbarheter og krever rask patching.",
-      "tekst": "ServiceNow ba kunder om å patche en kritisk sårbarhet i AI Platform som er utnyttet i angrep. Feilen er en sandbox-escape som kan gi eksterne, uautentiserte angripere mulighet til å kjøre vilkårlig kode på berørte instanser. CISA har lagt sårbarheten til i KEV-katalogen basert på bevis for aktiv utnyttelse.",
-      "betydning": "Norske virksomheter som bruker ServiceNow bør patche umiddelbart og undersøke instansene for tegn på kompromittering.",
+      "sammendrag": "Tre kritiske sårbarheter i Trellix HX-enheter er under aktiv utnyttelse, ifølge europeiske cybersikkerhetsmyndigheter. Én har CVSS 10.0.",
+      "tekst": "Europeiske cybersikkerhetsmyndigheter advarer om at tre kritiske sårbarheter i Trellix HX-enheter utnyttes aktivt. Én av dem er en autentiseringsomgåelse via host header injection (CVSS 9.2), og én er en kommandokjøring med CVSS 10.0. Trellix har rettet de tre feilene. Det er uklart hvor mange av dem som ble utnyttet før rettelsene kom.",
+      "betydning": "Norske virksomheter som bruker Trellix HX, bør installere rettelsene umiddelbart og undersøke om enhetene er kompromittert.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-6",
+      "tittel": "ServiceNow AI Platform-sårbarhet utnyttet som zero-day",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "ServiceNow ber kunder om å oppdatere etter at en kritisk zero-day i AI Platform er utnyttet i angrep. CISA krever hurtig patching.",
+      "tekst": "ServiceNow advarer om en kritisk sårbarhet i AI Platform som trusselaktører har utnyttet før rettelse fantes. Feilen er en sandbox-escape som kan gi uautentiserte angripere mulighet til å kjøre vilkårlig kode eksternt på berørte instanser. CISA har oppfordret til umiddelbar patching.",
+      "betydning": "Norske virksomheter som bruker ServiceNow, bør bekrefte at rettelsen er installert og se etter tegn på kompromittering.",
       "norge": false,
       "kilder": [
         {
@@ -70,47 +117,39 @@
         {
           "navn": "SecurityWeek",
           "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
-        },
-        {
-          "navn": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
         }
       ]
     },
     {
-      "id": "2026-12-23-4",
-      "tittel": "Apple retter nulldagssårbarhet i MobileBackup utnyttet i målrettede angrep",
+      "id": "2026-12-24-7",
+      "tittel": "ScyllaDB Cloud hacket via zero-day – kundedata og kildekode eksponert",
       "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Apple har utgitt oppdateringer for iOS og iPadOS som tetter en nulldagssårbarhet i MobileBackup. Den er utnyttet i svært sofistikerte, målrettede angrep.",
-      "tekst": "Sårbarheten, CVE-2026-145459 (CVSS 7,0), kan gi vilkårlig kodekjøring når en spesiallaget SQLite-database behandles. Apple sier at feilen kan ha blitt utnyttet i «extremely sophisticated» angrep mot iOS-enheter. Problemet er rettet ved å begrense håndteringen av slike databaser. CISA har ifølge oppføringen i KEV-katalogen også registrert sårbarheten som utnyttet.",
-      "betydning": "Brukere og virksomheter med iPhone og iPad bør oppdatere straks, særlig personer som kan være mål for målrettede angrep, som ledere, journalister og politikere.",
+      "sammendrag": "En angriper utnyttet en zero-day og fikk tilgang til ScyllaDBs utviklings-, CI/CD- og produksjonsmiljøer. Angriperen kom seg inn igjen med stjålne legitimasjoner.",
+      "tekst": "En trusselaktør utnyttet en zero-day-sårbarhet og fikk tilgang til ScyllaDBs utviklings-, CI/CD- og produksjonsmiljøer. Hendelsen eksponerte kundedata og kildekode. Lørdag kom angriperen seg inn igjen med stjålne legitimasjoner som ScyllaDB allerede hadde slettet fra Jenkins-byggserveren. Tjenestene som hadde utstedt dem, godtok dem fortsatt, ifølge hendelsesresponsselskapet NebuSec.",
+      "betydning": "Virksomheter som bruker Scylla Cloud, bør følge ScyllaDBs varsler og rotere legitimasjon. Saken viser at sletting av hemmeligheter i ett system ikke er nok hvis de fortsatt gjelder hos utstederen.",
       "norge": false,
       "kilder": [
         {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
         },
         {
           "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-        },
-        {
-          "navn": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+          "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
         }
       ]
     },
     {
-      "id": "2026-12-23-5",
+      "id": "2026-12-24-8",
       "tittel": "Sompo Japan: opptil 27,6 millioner kunderegistre kan være eksponert",
       "kategori": "finans",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Det japanske forsikringsselskapet Sompo Japan advarer om at opptil 27,57 millioner kundeposter kan være eksponert etter innbrudd hos leverandøren Scala Communications.",
-      "tekst": "Hackere skal ha brutt seg inn i i-entry, et kundeundersøkelsessystem driftet av tjenesteleverandøren Scala Communications. Sompo Japan oppdaterte undersøkelsen sin 21. desember og sier at opptil 27,57 millioner poster kan være berørt. Selskapet undersøker fortsatt omfanget av den uautoriserte tilgangen.",
-      "betydning": "Saken viser risikoen ved tredjepartsleverandører og undersøkelsesplattformer som lagrer store mengder kundedata. Norske virksomheter bør kartlegge hvilke data leverandørene deres lagrer.",
+      "sammendrag": "Etter et innbrudd hos leverandøren Scala Communications kan opptil 27,57 millioner kunderegistre fra Sompo Japan være berørt.",
+      "tekst": "Hackere brøt seg inn i i-entry, et kundeundersøkelsessystem driftet av tjenesteleverandøren Scala Communications. Sompo Japan Insurance undersøker hendelsen og oppga i en uttalelse 21. desember at opptil 27,57 millioner kunderegistre kan være eksponert. Undersøkelsene pågår.",
+      "betydning": "Saken er et eksempel på leverandørrisiko ved eksterne undersøkelses- og kundeplattformer. Norske virksomheter bør kartlegge hvilke kundedata slike tredjeparter har tilgang til.",
       "norge": false,
       "kilder": [
         {
@@ -120,73 +159,6 @@
         {
           "navn": "SecurityWeek",
           "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-6",
-      "tittel": "USA avslører tiltale mot to ShinyHunters-medlemmer og BreachForums-drivere",
-      "kategori": "annet",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Det amerikanske justisdepartementet har offentliggjort tiltale mot to franske statsborgere for roller i utpresningsgruppen ShinyHunters og driften av BreachForums.",
-      "tekst": "Tiltalen ble opprinnelig utferdiget i desember 2025 og er nå avgradert. Den gjelder Adel Zohair El Mainy (23) og Rafael Lenoir (27), begge fra Frankrike. De anklages for å ha spilt sentrale roller i ShinyHunters' utpressingsopplegg, som omfatter angrep mot mer enn 60 selskaper, og for å ha drevet cyberkriminalitetsmarkedsplassen BreachForums.",
-      "betydning": "ShinyHunters har rammet mange selskaper internasjonalt. Tiltalen kan svekke gruppen, men norske virksomheter bør fortsatt være oppmerksomme på utpressing og sosial manipulering.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "Dark Reading",
-          "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
-        },
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-7",
-      "tittel": "W3C brutt gjennom sårbarhet i HTML-validatoren – passord-hasher kopiert",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Web-standardorganisasjonen W3C har tilbakestilt alle kontopassord etter at en angriper brøt seg inn via den offentlige HTML-validatoren og kopierte hashede passord.",
-      "tekst": "Ifølge W3C kom angriperen seg inn sent i forrige uke og beveget seg i interne systemer i 32 timer før tilgangen ble stengt. Innbruddet skjedde gjennom en kritisk sårbarhet i HTML-validatoren. Angriperen kopierte lageret med hashede kontopassord, og W3C har tilbakestilt passordene til alle kontoer.",
-      "betydning": "Alle med W3C-konto bør bytte passord også andre steder hvis det er gjenbrukt. Saken minner om at offentlig eksponerte verktøy kan være inngangspunkt til interne systemer.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-8",
-      "tittel": "Yazio-lekkasje: data om 26,5 millioner brukere eksponert",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Det tyske kaloritelleappen Yazio har bekreftet innbrudd i et internt analysemiljø. Navn, e-postadresser og ernærings- og treningsprofiler for 26,5 millioner brukere er eksponert.",
-      "tekst": "Yazio varslet om hendelsen 2. desember. Kompromitteringen skjedde 15. november og ble oppdaget tre dager senere. Angriperne fikk tilgang til selskapets interne systemer, og dataene omfatter navn, e-postadresser og profilinformasjon om ernæring og trening.",
-      "betydning": "Yazio brukes også i Europa utenfor Tyskland, og eksponerte e-postadresser og helserelaterte profildata kan brukes i målrettet phishing. Brukere bør være på vakt mot mistenkelige henvendelser.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
-        },
-        {
-          "navn": "DataBreaches.net",
-          "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/"
         }
       ]
     }
