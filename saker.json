@@ -1,126 +1,37 @@
 {
-  "dato": "2026-12-25",
-  "oppdatert": "2026-12-25T13:07:14.549Z",
+  "dato": "2026-12-26",
+  "oppdatert": "2026-12-26T12:30:19.788Z",
   "saker": [
     {
-      "id": "2026-12-25-1",
-      "tittel": "Én million Coop-kunder rammet av datainnbrudd hos underleverandør",
-      "kategori": "handel",
+      "id": "2026-12-26-1",
+      "tittel": "Bakdør i Debians anacron-pakke gir root-tilgang",
+      "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "En underleverandør av Coop er utsatt for et datainnbrudd. Coop har varslet én million kunder om at hackere kan ha fått tilgang til opplysninger.",
-      "tekst": "Coop har informert om at en av deres underleverandører har vært utsatt for et datainnbrudd. Coop har varslet omtrent én million berørte kunder om at uvedkommende kan ha fått tilgang til opplysninger om dem. Artikkelen oppgir ikke hvilke data som kan være berørt eller hvem som står bak.",
-      "betydning": "Saken viser at leverandørkjeden kan eksponere kundedata også når den egne virksomheten ikke er hacket. Norske virksomheter bør kartlegge hvilke personopplysninger underleverandører behandler og ha rutiner for varsling.",
-      "norge": true,
-      "kilder": [
-        {
-          "navn": "Digi.no",
-          "url": "https://www.digi.no/sikkerhet/en-million-coop-kunder-rammet-av-dataangrep/7197886"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-2",
-      "tittel": "Datainnbrudd hos NHG Health i Singapore rammer 1,1 millioner",
-      "kategori": "helse",
-      "alvorlighet": "kritisk",
-      "status": "bekreftet",
-      "sammendrag": "NHG Health og helseteknologibyrået Synapxe etterforsker et dataangrep som har gitt uautorisert tilgang til opplysninger om omtrent 1,1 millioner personer. Helseministeren sier at AI-verktøy kan ha vært brukt.",
-      "tekst": "NHG Health har opplyst om et datainnbrudd som berører omtrent 1,1 millioner personer. NHG Health og Synapxe etterforsker saken. Opplysningene som kan være hentet ut, omfatter blant annet navn, kontaktopplysninger, nasjonale ID-numre, alder og administrative koder. Singapores helseminister har uttalt at angriperne kan ha brukt AI-verktøy.",
-      "betydning": "Saken viser at helsesektoren fortsatt er et mål for angrep, og at angripere kan bruke AI-verktøy. Norske helseforetak bør ta det med i risikovurderingene sine.",
+      "sammendrag": "Google har avdekket en bakdør i Debians anacron-pakke som ble plantet i desember 2025. Den kan gi en angriper med begrenset tilgang root-rettigheter.",
+      "tekst": "Google-forsker Charlie Schaezlein beskrev bakdøren på oss-security-listen. Endringen ble gjort i desember 2025 og berører anacron-versjonene 2.3-46 til og med 2.3-53. Bakdøren kan kjøre en liten, forhåndsvalgt nyttelast med root-rettigheter. Pakken er distribuert med Debian og Ubuntu, og Kali Linux er også nevnt som berørt.",
+      "betydning": "Norske virksomheter som kjører Debian, Ubuntu eller Kali bør sjekke anacron-versjonen og følge oppdateringer fra distribusjonene. Bakdøren har vært i omløp i omtrent ett år.",
       "norge": false,
       "kilder": [
         {
           "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
         },
         {
-          "navn": "DataBreaches.net",
-          "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/"
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
         }
       ]
     },
     {
-      "id": "2026-12-25-3",
-      "tittel": "KFC Japan: opptil 17,45 millioner kunder berørt av datalekkasje",
-      "kategori": "handel",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Hackere brøt seg inn i en skybasert analysetjeneste fra tredjepart som KFC Japan bruker. Personopplysninger om appbrukere er eksponert.",
-      "tekst": "KFC Japan har opplyst at hackere kom seg inn i en skybasert dataanalysetjeneste levert av en tredjepart. Innbruddet eksponerte personopplysninger om brukere av KFC-appen. Selskapet oppgir at inntil 17,45 millioner kunder kan være berørt.",
-      "betydning": "Saken er enda et eksempel på risikoen ved eksterne analyse- og skytjenester. Norske virksomheter bør vurdere hvilke kundedata som deles med slike leverandører.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-4",
-      "tittel": "Skyinnbrudd hos ScyllaDB eksponerer kundedata og kildekode",
+      "id": "2026-12-26-2",
+      "tittel": "Lekket nøkkel brukt til å signere endret Temurin 17-lenke",
       "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "ubekreftet",
-      "sammendrag": "En trusselaktør utnyttet en zero-day-sårbarhet og fikk tilgang til ScyllaDBs utviklings-, CI/CD- og produksjonsmiljøer. Kundedata og kildekode er eksponert.",
-      "tekst": "Ifølge SecurityWeek utnyttet en trusselaktør en zero-day-sårbarhet og fikk tilgang til ScyllaDBs utviklings-, CI/CD- og produksjonsmiljøer. Hendelsen skal ha eksponert både kundedata og kildekode. Artikkelutdraget oppgir ikke hvilken sårbarhet som ble utnyttet eller hvem som står bak.",
-      "betydning": "Brukere av ScyllaDB Cloud bør følge selskapets varsler og vurdere om legitimasjon og integrasjoner må byttes ut. Tilgang til CI/CD-miljøer øker risikoen for følgeangrep.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-5",
-      "tittel": "PaperCut NG/MF angripes med AI-assisterte zero-day-angrep",
-      "kategori": "teknologi",
-      "alvorlighet": "kritisk",
-      "status": "bekreftet",
-      "sammendrag": "PaperCut advarer om at trusselaktører aktivt utnytter flere uopprettede sårbarheter i internettvendte NG/MF-servere. Angrepene skal være AI-genererte og bestå av flere trinn.",
-      "tekst": "PaperCut opplyser at angripere utnytter flere zero-day-sårbarheter i internettvendte installasjoner av utskriftsprogramvaren NG/MF. Selskapet beskriver angrepene som AI-genererte og flertrinns, der sårbarheter kobles i kjeder. PaperCut sier de har fått konfidensielle orienteringer fra sikkerhetsgrupper og Anthropics sikkerhetslaboratorium om saken.",
-      "betydning": "Norske virksomheter som har PaperCut NG/MF eksponert mot internett, bør vurdere å begrense tilgangen og følge PaperCuts råd. Det gjelder særlig skoler, kommuner og andre organisasjoner med store utskriftsløsninger.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-6",
-      "tittel": "Tre kritiske Trellix HX-sårbarheter utnyttes aktivt",
-      "kategori": "teknologi",
-      "alvorlighet": "kritisk",
-      "status": "bekreftet",
-      "sammendrag": "Europeiske sikkerhetsmyndigheter advarer om at tre kritiske sårbarheter i Trellix HX-enheter utnyttes i angrep. Én av dem gir kommandokjøring og har fått CVSS 10.0.",
-      "tekst": "Europeiske sikkerhetsmyndigheter har advart om at flere sårbarheter i Trellix HX-enheter er under aktiv utnyttelse. Det gjelder tre kritiske feil. En av dem er en omgåelse av autentisering via host header injection (CVE-2026-107101, CVSS 9.2). En annen gir kommandokjøring og har CVSS 10.0.",
-      "betydning": "HX-enheter brukes til endepunktsikkerhet og har bred tilgang i nettverket. Virksomheter som bruker dem, bør prioritere oppdatering og undersøke om enhetene er kompromittert.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-7",
-      "tittel": "Lekket nøkkel brukt til å endre nedlastingslenke for Eclipse Temurin 17",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
-      "status": "ubekreftet",
-      "sammendrag": "En botkonto hos Eclipse Adoptium pekte i drøyt fire minutter nedlastingslenken for en Linux-build av Temurin 17 til en ekstern webvert. Oppføringen var signert med prosjektets nøkkel.",
-      "tekst": "En botkonto som tilhører Eclipse Adoptium endret nedlastingslenken for en Linux-build av Eclipse Temurin 17 til en ekstern webvert. Endringen varte i drøyt fire minutter. Ifølge forskere verifiserer de nye signaturene mot prosjektets signeringsnøkkel for markedsplassen, og endringen kom timer etter at denne nøkkelen og andre CI-hemmeligheter ble lekket.",
-      "betydning": "Temurin brukes mye som gratis JDK. Virksomheter som lastet ned Temurin 17 fra markedsplassen i det aktuelle tidsrommet, bør verifisere nedlastingene sine.",
+      "sammendrag": "En botkonto hos Eclipse Adoptium pekte nedlastingslenken for Temurin 17 til en ekstern vertsmaskin i drøyt fire minutter. Oppføringen var signert med prosjektets nøkkel.",
+      "tekst": "Lenken gjaldt en Linux-bygg av Eclipse Temurin 17, et mye brukt gratis Java-utviklingsverktøy. Forskere fant at den endrede oppføringen hadde nye signaturer som kan verifiseres mot prosjektets signeringsnøkkel for markedsplassen. Dette skjedde noen timer etter at nøkkelen og andre CI-hemmeligheter var lekket. Lenken pekte til den eksterne verten i bare drøyt fire minutter.",
+      "betydning": "Virksomheter som laster ned Temurin 17 via markedsplassen bør kontrollere hva de har hentet ned i det aktuelle tidsrommet. Saken viser hvordan lekkede CI-nøkler kan ramme leverandørkjeden.",
       "norge": false,
       "kilder": [
         {
@@ -130,19 +41,104 @@
       ]
     },
     {
-      "id": "2026-12-25-8",
-      "tittel": "Bakdør i Debians anacron-pakke, også levert med Ubuntu",
-      "kategori": "teknologi",
+      "id": "2026-12-26-3",
+      "tittel": "Nexi-innbrudd eksponerte kortdata fra rundt 42 000 transaksjoner",
+      "kategori": "finans",
       "alvorlighet": "hoy",
-      "status": "ubekreftet",
-      "sammendrag": "Google-forsker har avdekket en bakdør i Debians anacron som kan kjøre en liten forhåndsvalgt nyttelast med rotrettigheter. Endringen skal ha skjedd i desember 2025.",
-      "tekst": "Google-forsker Charlie Schaezlein har på oss-security-e-postlisten beskrevet en bakdør som ble satt inn i Debians anacron. Den kan kjøre en liten forhåndsvalgt nyttelast med rotrettigheter. Endringen skal opprinnelig ha skjedd i desember 2025 og berører versjonene 2.3-46 til og med 2.3-53. Pakken skal også ha vært levert med Ubuntu.",
-      "betydning": "Norske virksomheter med Debian- eller Ubuntu-servere bør kontrollere hvilken anacron-versjon som er installert og følge distribusjonenes veiledning.",
+      "status": "bekreftet",
+      "sammendrag": "Betalingskonsernet Nexi har bekreftet uautorisert tilgang til systemene sine. Angriperne hentet ut transaksjonsdata, inkludert kortopplysninger, fra et begrenset antall kunder.",
+      "tekst": "Nexi oppdaget innbruddet 10. desember. Ukjente angripere fikk tak i betalingstransaksjonsdata, blant annet kortdetaljer. Det gjelder rundt 42 000 transaksjoner, og i noen tilfeller også CVV-koder. Nexi opplyser at det gjelder et begrenset antall kunder.",
+      "betydning": "Betalingsleverandører er attraktive mål, og kortdata kan misbrukes til svindel. Virksomheter og kortholdere som bruker Nexi bør følge med på varsler og uvanlige transaksjoner.",
       "norge": false,
       "kilder": [
         {
           "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-4",
+      "tittel": "Coinbase mistet midler gjennom feil i innskuddsbehandling",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Angripere utnyttet en feil i Coinbases behandling av innskudd og stjal børsens egne penger. Selskapet kaller tapet «et lite beløp» og sier kundemidler ikke er berørt.",
+      "tekst": "Coinbase oppdaget feilen tidligere på dagen, og den ble utnyttet til å ta ut selskapets egne midler. Selskapet opplyser at feilen er rettet. Det sier også at angriperne ikke fikk tilgang til systemer eller kontoer, og at kundemidler ikke er påvirket.",
+      "betydning": "Saken viser at logiske feil i forretningsprosesser kan gi økonomisk tap selv uten at systemene er brutt. Norske aktører innen krypto og betaling bør teste innskudds- og utbetalingslogikk.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-5",
+      "tittel": "Sør-Korea: Tollsystem rammet, opptil 860 000 reisende kan være berørt",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Sørkoreanske tollmyndigheter sier et mistenkt KI-assistert angrep mot den elektroniske tolldeklarasjonen kan ha eksponert personopplysninger om rundt 860 000 reisende.",
+      "tekst": "Korea Customs Service oppdaget mistenkelig aktivitet på nettsiden tirsdag og blokkerte uautorisert tilgang. Myndighetene opplyste fredag at angrepet kan ha eksponert opplysningene til om lag 860 000 reisende. Angrepet beskrives som mistenkt KI-assistert.",
+      "betydning": "Saken viser at offentlige digitale tjenester med store mengder persondata er mål. Den er også et eksempel på angrep som antas å bruke KI.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-6",
+      "tittel": "Pasientopplysninger kan være på avveie",
+      "kategori": "helse",
+      "alvorlighet": "middels",
+      "status": "ubekreftet",
+      "sammendrag": "Digi.no melder at opplysninger om pasienter kan være på avveie. Virksomheten sier at den forstår at saken kan skape bekymring hos pasientene.",
+      "tekst": "Artikkelen gir i utdraget få detaljer om hendelsen. Det opplyses at pasientopplysninger kan være kommet på avveie. En kilde sier at man forstår at dette kan skape bekymring hos pasientene. Omfang, årsak og hvem som står bak er ikke oppgitt i det tilgjengelige utdraget.",
+      "betydning": "Helsedata er svært sensitive, og hendelser i helsesektoren kan få store følger for de berørte. Detaljene bør følges opp i originalartikkelen.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/dataangrep-hos-leverandor-av-sms-tjenester-for-pasienter/7197969"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-7",
+      "tittel": "Skimmer stjal kortdata fra opptil 32 000 Supré-kunder",
+      "kategori": "handel",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Den australske motekjeden Supré sier at over 32 000 kunders kortopplysninger kan være stjålet via en skimmer på betalingssiden.",
+      "tekst": "Skimmeren lå på nettbutikkens betalingsside fra 10. november til 24. desember. Supré opplyste dette til den australske kringkasteren ABC. Over 32 000 kunder kan være rammet. Skimmeren omtales som en WebRTC-skimmer.",
+      "betydning": "Skimming av betalingssider rammer nettbutikker i alle land. Norske nettbutikker bør overvåke skript på betalingssider og se etter uvanlige endringer.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-8",
+      "tittel": "Sykehusets betalingsleverandør hacket i Sør-Korea",
+      "kategori": "helse",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Korea Payment Network, som behandler kortbetalinger for Seoul National University Hospital, er hacket. Noe pasientinformasjon er lekket.",
+      "tekst": "Sykehuset la ut et varsel på nettsiden sin den 24. En uvedkommende fikk tilgang til forhandlersystemet hos Korea Payment Network. Dermed ble deler av pasientenes personopplysninger lekket. Omfanget går ikke frem av utdraget.",
+      "betydning": "Hendelsen er et eksempel på at underleverandører og betalingsleverandører kan lekke helsedata. Virksomheter bør kartlegge hvilke personopplysninger som ligger hos leverandører.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/"
         }
       ]
     }
