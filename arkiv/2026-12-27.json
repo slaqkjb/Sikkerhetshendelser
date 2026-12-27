@@ -1,0 +1,142 @@
+{
+  "dato": "2026-12-27",
+  "oppdatert": "2026-12-27T12:43:02.979Z",
+  "saker": [
+    {
+      "id": "2026-12-27-1",
+      "tittel": "Coinbase bekrefter julaften-utnyttelse etter krypto-uttak for over 80 mill. dollar",
+      "kategori": "finans",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Kryptobørsen Coinbase bekrefter at trusselaktører utnyttet en sårbarhet i plattformen første juledag og stjal selskapets egne midler.",
+      "tekst": "Coinbase har bekreftet at angripere utnyttet en sårbarhet i plattformen på første juledag. Det ble rapportert om mistenkelige uttak av kryptovaluta for over 86 millioner dollar. Ifølge selskapet gjaldt tyveriet selskapets egne midler. Artikkelen oppgir ikke hvem som står bak eller detaljer om selve sårbarheten.",
+      "betydning": "Hendelsen viser at selv store børser kan miste betydelige verdier gjennom sårbarheter i egne plattformer. Norske virksomheter og privatpersoner med midler på kryptotjenester bør følge med på informasjon fra tilbyderne.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-2",
+      "tittel": "Blackboard tar læringsplattform offline globalt etter sikkerhetshendelse",
+      "kategori": "utdanning",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Blackboard stengte LMS-plattformen sin over hele verden 26. desember mens selskapet undersøker en sikkerhetshendelse. Universiteter har mistet tilgang til kursmateriell.",
+      "tekst": "Blackboard tok læringsplattformen Blackboard LMS offline globalt 26. desember mens en sikkerhetshendelse undersøkes. Nedstengingen har kuttet universiteter av fra kursmateriell som ligger i systemet. I Belgia er studenter ved KU Leuven, Antwerpen og Hasselt rammet i studieukene før eksamen. Omfanget av hendelsen og hva slags angrep det er snakk om, framgår ikke av artikkelen.",
+      "betydning": "Norske universiteter og høyskoler som bruker Blackboard kan bli rammet av avbrudd eller bør vurdere konsekvensene for egne studenter. Saken viser avhengigheten av enkeltleverandører i utdanningssektoren.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-3",
+      "tittel": "Japan: data fra 300 000 Mynaportal-kontoer kan være lekket",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Japans digitaliseringsetat melder at personopplysninger om rundt 300 000 personer kan ha lekket i et dataangrep mot Mynaportal, portalen for offentlige tjenester knyttet til My Number-kortet.",
+      "tekst": "Digital Agency i Japan har opplyst at et dataangrep mot Mynaportal kan ha eksponert personopplysninger om omtrent 300 000 personer. Portalen brukes til personlige offentlige tjenester og autentiseres med My Number-ID-kortet. Dataene gjelder hovedsakelig elektroniske søknadssystemer som brukes av kommuner, samt en samlet tjeneste. Det er ikke bekreftet at data faktisk er lekket.",
+      "betydning": "Saken illustrerer risikoen ved sentraliserte offentlige portaler med nasjonal ID. Norske myndigheter og kommuner med lignende løsninger kan hente lærdom om tilgangs- og leverandørsikkerhet.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-4",
+      "tittel": "Nexi: kortdata fra rundt 42 000 transaksjoner stjålet, noen med CVV",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Betalingskonsernet Nexi har bekreftet uautorisert tilgang til systemene sine, der angripere hentet ut betalingsdata fra et begrenset antall kunder.",
+      "tekst": "Nexi oppdaget uautorisert tilgang til systemene sine 10. desember. Ukjente angripere hentet ut transaksjonsdata, inkludert kortopplysninger, fra rundt 42 000 transaksjoner. I et lite antall tilfeller omfattet datatyveriet også CVV-koder. Selskapet omtaler det som et begrenset antall kunder.",
+      "betydning": "Nexi er en stor aktør innen betalingsløsninger i Europa, og norske kortinnehavere og forhandlere kan i prinsippet være berørt. Banker og forhandlere bør følge Nexis informasjon og overvåke uvanlige korttransaksjoner.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-5",
+      "tittel": "Orlando Health bekrefter at dataangrep har forstyrret driften",
+      "kategori": "helse",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Det amerikanske helsesystemet Orlando Health bekrefter at nylige driftsforstyrrelser skyldes et dataangrep som tvang selskapet til å ta IT-systemer offline.",
+      "tekst": "Orlando Health i Florida har bekreftet at de siste driftsforstyrrelsene skyldes et dataangrep. Selskapet tok IT-systemer offline som følge av angrepet. Artikkelen knytter angrepet til det som omtales som ARTEX, et KI-drevet angrep. Omfanget og eventuell datalekkasje er ikke beskrevet i oppsummeringen.",
+      "betydning": "Helseforetak er fortsatt et utsatt mål for angrep som rammer pasientbehandling. Norske helseforetak bør ha beredskap for drift uten sentrale IT-systemer.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-6",
+      "tittel": "F5 BIG-IP APM: kritisk sårbarhet utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "F5 melder at en kritisk sårbarhet i BIG-IP Access Policy Manager med VDI-profil utnyttes i det fri. CERT-EU anbefaler umiddelbar patching.",
+      "tekst": "F5 publiserte 9. desember en sikkerhetsmelding og et ekstraordinært varsel om en kritisk sårbarhet i BIG-IP Access Policy Manager (APM) med konfigurert VDI-profil. En uautentisert angriper kan utføre vilkårlig kode eksternt. F5 opplyser at sårbarheten utnyttes aktivt. CERT-EU anbefaler å installere F5s hotfix så raskt som mulig og prioritere eksponerte systemer.",
+      "betydning": "Norske virksomheter som bruker BIG-IP APM til fjerntilgang bør sjekke om de er berørt og installere hotfix umiddelbart. Aktiv utnyttelse betyr at eksponerte systemer kan være kompromittert allerede.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-7",
+      "tittel": "Cisco Secure Email Gateway: kritisk kodeinjeksjon utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Cisco melder om aktiv utnyttelse av en kritisk sårbarhet i AsyncOS for Secure Email Gateway som gir root-tilgang via en spesiallaget e-post.",
+      "tekst": "Cisco publiserte 9. desember en sikkerhetsmelding om kodeinjeksjon i anti-spam-motoren i AsyncOS for Cisco Secure Email Gateway. En uautentisert angriper kan kjøre vilkårlige kommandoer med root-rettigheter ved å sende en spesiallaget e-post gjennom en berørt enhet. Cisco PSIRT melder om aktiv utnyttelse. CERT-EU anbefaler på det sterkeste at sårbarheten utbedres.",
+      "betydning": "Virksomheter i Norge som bruker Cisco Secure Email Gateway bør straks følge Ciscos anbefalinger og undersøke om enhetene er kompromittert.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "CERT-EU",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-8",
+      "tittel": "Supré: kortdata fra over 32 000 kunder kan være stjålet via skimmer",
+      "kategori": "handel",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Den australske motekjeden Supré opplyser at over 32 000 kunder kan ha fått kortopplysninger stjålet av en skimmer på betalingssiden.",
+      "tekst": "Supré har opplyst at mer enn 32 000 kunder kan ha fått kredittkortdata stjålet. En skimmer lå på nettbutikkens betalingsside fra 10. november til 24. desember. Skimmeren omtales som en WebRTC-basert variant. Opplysningene kommer fra selskapets uttalelse til australske ABC News.",
+      "betydning": "Skimming av nettbutikkers betalingssider kan vare i uker før den oppdages. Norske nettbutikker bør overvåke skript på betalingssider og kontrollere eksterne avhengigheter.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+        }
+      ]
+    }
+  ]
+}
