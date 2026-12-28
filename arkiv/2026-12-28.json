@@ -1,0 +1,154 @@
+{
+  "dato": "2026-12-28",
+  "oppdatert": "2026-12-28T15:40:02.158Z",
+  "saker": [
+    {
+      "id": "2026-12-28-1",
+      "tittel": "DNB Finans avdekker datainnbrudd som kan ramme nordiske kunder",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "DNB Finans har avdekket et datainnbrudd der personopplysninger om enkelte nordiske kunder kan ha kommet på avveie.",
+      "tekst": "DNB Finans har avdekket et datainnbrudd. Personopplysninger om enkelte nordiske kunder kan ha kommet på avveie. Digi.no omtaler saken som en av flere datainnbrudd i julen. Artikkelutdraget oppgir ikke hvor mange som er rammet, hvilke opplysninger det gjelder eller hvem som står bak.",
+      "betydning": "Kunder av DNB Finans i Norge og Norden bør følge med på informasjon fra selskapet og være på vakt mot phishing. Virksomheter som samarbeider med DNB Finans bør avklare om de er berørt.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/datainnbrudd-hos-dnb-kan-ha-fatt-info-om-nesten-10000-kunder/7198164"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-2",
+      "tittel": "Vodafone UK bekrefter datainnbrudd med bankopplysninger",
+      "kategori": "annet",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Vodafone har bekreftet at færre enn 25 000 britiske kunder er rammet. Personopplysninger, bankkontodetaljer og delvis kortinformasjon kan være eksponert.",
+      "tekst": "Vodafone sier at selskapets digitale virksomhet i Storbritannia er utsatt for et dataangrep. Ifølge selskapet er «begrenset informasjon» om enkelte kunder åpnet, og de berørte er varslet på e-post. BleepingComputer skriver at færre enn 25 000 britiske kunder er rammet. Det gjelder personopplysninger, bankkontodetaljer og delvis betalingskortinformasjon.",
+      "betydning": "Saken viser at teleoperatører er mål for angrep som kan gi tilgang til kundenes finansielle data. Norske virksomheter med britiske kunder eller samarbeid med Vodafone bør følge med på utviklingen.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-3",
+      "tittel": "Springer Nature tar systemer offline etter dataangrep",
+      "kategori": "utdanning",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Forlaget Springer Nature oppdaget et dataangrep på julaften og har tatt flere digitale plattformer offline. Tilgang til publikasjoner og redaksjonelle tjenester er forstyrret.",
+      "tekst": "Springer Nature oppdaget et dataangrep på julaften og har tatt noen systemer og digitale plattformer ut av drift mens saken etterforskes. Forlaget skriver på LinkedIn at egne team jobber med eksterne sikkerhetseksperter for å kartlegge omfanget. Angrepet har rammet tilgangen til vitenskapelige publikasjoner, innsending av manuskripter og fagfellevurdering over hele verden. Angriperen og eventuelt datatap er ikke omtalt i artiklene.",
+      "betydning": "Norske universiteter, forskningsinstitusjoner og forskere som bruker Springer Nature kan oppleve avbrudd i tilgang og innlevering. Mulig datatap må avklares.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+        },
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-4",
+      "tittel": "Blackboard-brudd gir global driftsstans i læringsplattform",
+      "kategori": "utdanning",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Et sikkerhetsbrudd hos Blackboard har gitt global driftsstans i læringsplattformen. Kunder i Amerika, Europa, Midtøsten, Afrika og Asia-Stillehavsregionen er rammet.",
+      "tekst": "Et sikkerhetsbrudd hos Blackboard har ført til en global driftsstans i læringsplattformen. Avbruddet rammet kunder i Amerika, Europa, Midtøsten, Afrika og Asia-Stillehavsregionen. Selskapets skyløsning for amerikanske myndigheter ble også berørt. Artikkelutdraget sier ikke noe om hvem som står bak eller om data er stjålet.",
+      "betydning": "Utdanningsinstitusjoner som bruker Blackboard, også i Europa, kan ha opplevd bortfall av undervisningsverktøy. Virksomheter bør følge leverandørens informasjon om omfanget.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-5",
+      "tittel": "Mistral AI: inntrenger fikk tilgang til Vibe-sandkasser",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Mistral AI har varslet kunder om at en inntrenger fikk tilgang til enkelte Vibe-sandkasser tidlig i november. Kundenes kildekode, filer og øktlogger kan være eksponert.",
+      "tekst": "Mistral AI opplyser at en ukjent inntrenger fikk tilgang til et begrenset antall sandkasser i Vibe-assistenten tidlig i november. Sandkassene er midlertidige skybaserte arbeidsområder for koding og kontoroppgaver. Avhengig av oppgaven kan de ha inneholdt kildekode fra GitHub-repoer og filer lastet opp til Vibe. I tillegg kan øktloggene være eksponert. Selskapet varslet berørte kunder på e-post i forrige uke. The Hacker News peker på at det er uavklart hva som faktisk er eksponert av kundekode og hemmeligheter.",
+      "betydning": "Virksomheter som bruker Vibe bør vurdere om kildekode, tilgangsnøkler eller andre hemmeligheter kan ha vært tilgjengelige, og bytte dem ved behov.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-6",
+      "tittel": "PaperCut NG/MF: nulldagssårbarheter utnyttes i KI-støttede angrep",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Nulldagssårbarheter i PaperCut NG/MF utnyttes i angrep der KI er brukt. Leverandøren anbefaler å koble servere fra internett til patcher kommer 28. desember.",
+      "tekst": "SecurityWeek melder at nulldagssårbarheter i utskriftsløsningen PaperCut NG/MF er utnyttet i angrep som er støttet av kunstig intelligens. PaperCut anbefaler kundene å koble serverne fra internett frem til patcher er tilgjengelige 28. desember. Artikkelutdraget oppgir ikke hvem som står bak eller hvor mange som er rammet.",
+      "betydning": "Norske virksomheter og offentlige etater som kjører PaperCut NG/MF bør kontrollere om serverne er eksponert mot internett og følge leverandørens anbefaling. Patchene bør installeres så snart de er tilgjengelige.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-7",
+      "tittel": "HaloPSA tas offline etter at exploit uten innlogging ble publisert",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Halo har tatt hele den driftede PSA-plattformen offline. Det er publisert en exploit-kjede med fungerende proof-of-concept-kode som gir kodekjøring uten innlogging i HaloPSA.",
+      "tekst": "En exploit-kjede for HaloPSA ble publisert dagen før, med fungerende proof-of-concept-kode. Ifølge forskeren som utviklet den og sikkerhetsselskaper som har gjennomgått koden, kan angripere kjøre kode på HaloPSA-servere uten å logge inn. HaloPSA brukes av MSP-er og IT-avdelinger til saksbehandling, fakturering og kundearbeid. Halo har tatt hele den driftede plattformen offline. Artikkelutdraget omtaler ikke bekreftet utnyttelse.",
+      "betydning": "Norske MSP-er og IT-avdelinger som bruker HaloPSA, særlig i egendrift, bør følge leverandørens anvisninger og vurdere å isolere tjenesten. Selve plattformen er et attraktivt mål fordi den dekker mange kunder.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-8",
+      "tittel": "Dataangrep mot Kraków kommune rammer digitale tjenester",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Et dataangrep mot Kraków har lagt ned de fleste av kommunens elektroniske tjenester. Innbyggere har problemer med å få dokumenter, betale og bruke kollektivtjenester.",
+      "tekst": "Et dataangrep over julen rammet rådhuset i Kraków, Polens nest største by. Det har forstyrret mesteparten av kommunens elektroniske tjenester. Innbyggerne har problemer med å få offisielle dokumenter, foreta betalinger og bruke kollektivtransporten. Parkeringsbetaling er også berørt. Artikkelutdraget sier ikke hvem som står bak.",
+      "betydning": "Angrepet viser hvor sårbare kommunale tjenester er for digitale angrep, også i Europa. Norske kommuner kan bruke saken til å vurdere egne beredskapsrutiner.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/krakow-poland-cyberattack-outages"
+        }
+      ]
+    }
+  ]
+}
