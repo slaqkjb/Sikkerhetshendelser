@@ -1,0 +1,190 @@
+{
+  "dato": "2026-12-29",
+  "oppdatert": "2026-12-29T14:37:00.634Z",
+  "saker": [
+    {
+      "id": "2026-12-29-1",
+      "tittel": "Citrix: Innbrudd i Endpoint Management eksponerte kundelegitimasjon",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "En angriper brøt seg inn i Citrix' skytjeneste Endpoint Management og stjal kundedata. Citrix ber alle kunder rotere legitimasjon som er konfigurert i tjenesten.",
+      "tekst": "Citrix opplyser at en angriper brøt seg inn i skytjenesten Endpoint Management (CEM) på julaften og kopierte kundedata. Tjenesten lagrer passord, nøkler og API-nøkler som brukes til å administrere ansattes mobiler og bærbare PC-er. Ifølge SecurityWeek utnyttet angriperen en kjent sårbarhet i Apache Axis. Bare noen kunder er rammet, men Citrix anbefaler at alle kunder roterer all legitimasjon som er satt opp via tjenesten, også de som ikke er kontaktet.",
+      "betydning": "Norske virksomheter som bruker Citrix Endpoint Management bør rotere passord, nøkler og API-nøkler som er konfigurert i tjenesten. De bør også se etter uvanlig aktivitet mot administrerte enheter.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-2",
+      "tittel": "DNB Finans avdekket datainnbrudd som rammer nordiske kunder",
+      "kategori": "finans",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "DNB Finans har avdekket et datainnbrudd der personopplysninger om enkelte nordiske kunder kan ha kommet på avveie.",
+      "tekst": "DNB Finans har avdekket et datainnbrudd der personopplysninger om enkelte nordiske kunder kan ha kommet på avveie. Digi.no omtaler saken som en av flere datainnbrudd i julen. Artikkelen oppgir ikke hvor mange som er rammet eller hvilke opplysninger det gjelder.",
+      "betydning": "Kunder av DNB Finans i Norge og Norden kan være berørt og bør følge med på henvendelser fra selskapet. De bør også være på vakt mot phishing og svindelforsøk.",
+      "norge": true,
+      "kilder": [
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/sikkerhet/datainnbrudd-hos-dnb-kan-ha-fatt-info-om-nesten-10000-kunder/7198164"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-3",
+      "tittel": "Ansible Galaxy kompromittert via nulldagssårbarhet – tatt offline",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Red Hat har tatt Ansible Galaxy offline etter et innbrudd. En nulldagssårbarhet lot angriperen kjøre kode og hente ut tokens og administratorlegitimasjon.",
+      "tekst": "Red Hat tok det offentlige Ansible Galaxy-registeret offline etter at sikkerhetsselskapet Lava varslet om et innbrudd i helgen. En nulldagssårbarhet gjorde at en angriper kunne kjøre kode under import av samlinger. Dermed ble API-tokens, GitHub-tokens og administratorlegitimasjon eksponert i offentlige logger. StepSecurity sier angriperne lastet opp samlinger bygget for å kjøre på Galaxys servere og stjele legitimasjon. Den siste av dem hentet brukeres GitHub OAuth-tokens fra databasen. Red Hat etterforsker saken.",
+      "betydning": "Virksomheter som bruker Ansible-samlinger fra Galaxy eller logger inn med GitHub-konto bør vurdere å rotere tokens og kontrollere automatiseringskode hentet derfra i det aktuelle tidsrommet.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-4",
+      "tittel": "HaloPSA-sårbarheten Halo2Shell utnyttes mot selvhostede servere",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "En kritisk sårbarhet i HaloPSA utnyttes aktivt, etter at exploit-kode ble offentlig. Halo sier at deres egne driftede instanser er patchet, og at selvhostede installasjoner er utsatt.",
+      "tekst": "Halo bekrefter at sårbarheten Halo2Shell, en nulldagssårbarhet i PSA-plattformen HaloPSA, utnyttes i enkelte upatchede selvhostede instanser. Angrepene startet dagen etter at sårbarheten ble offentliggjort med fungerende proof-of-concept-kode. Angripere kan kjøre kode på serverne uten innlogging. Halo sier at alle driftede instanser er patchet og uten tegn til kompromittering. Selskapet har oppfordret brukere av selvhostede installasjoner til å ta dem offline. HaloPSA brukes av IT-leverandører til å styre saker, fakturering og kundearbeid.",
+      "betydning": "Norske IT-leverandører og andre som kjører HaloPSA selv, bør følge Halos anbefalinger umiddelbart og undersøke om serverne er kompromittert.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-5",
+      "tittel": "PaperCut retter utnyttede nulldagssårbarheter i utskriftsprogramvare",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "PaperCut har sluppet oppdateringer for sju sårbarheter, to av dem kritiske. Angripere har kjedet opptil fire av dem for å kjøre kode eksternt.",
+      "tekst": "PaperCut har gitt ut versjon 26.0.8 og 25.0.15 av NG og MF, som retter sju sårbarheter. To av dem er vurdert som kritiske. Selskapet kjenner til et lite antall målrettede angrep der opptil fire sårbarheter er kjedet for å kjøre kode eksternt på servere som er tilgjengelige fra internett.",
+      "betydning": "Virksomheter som kjører PaperCut NG eller MF, for eksempel skoler og kontorer, bør oppdatere raskt. Servere eksponert mot internett bør prioriteres.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-6",
+      "tittel": "Blackboard bekrefter sikkerhetsbrudd bak global LMS-nedetid",
+      "kategori": "utdanning",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Blackboard tok læringsplattformen offline etter et sikkerhetsbrudd som rammet enkelte kundemiljøer. Nedetiden gjaldt flere verdensdeler.",
+      "tekst": "Blackboard bekrefter at selskapet tok sin LMS-tjeneste offline etter et sikkerhetsbrudd som påvirket noen kundemiljøer. Nedetiden rammet kunder i Amerika, Europa, Midtøsten, Afrika og Asia-Stillehavsregionen. Den rammet også selskapets amerikanske myndighetssky. Artiklene oppgir ikke hvem som står bak eller hvilke data som er berørt.",
+      "betydning": "Utdanningsinstitusjoner som bruker Blackboard bør følge leverandørens oppdateringer og være forberedt på at brukerdata kan være berørt.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-7",
+      "tittel": "CISA: Utnyttede feil i SonicWall SMA 1000, Movable Type og Rocket",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "CISA har lagt til tre aktivt utnyttede sårbarheter i KEV-katalogen. Blant dem er en nylig patchet autentiseringsomgåelse i SonicWall SMA 1000.",
+      "tekst": "CISA la til sårbarheter i Six Apart Movable Type, SonicWall Secure Mobile Access 1000 og Rocket Terminal Emulator i katalogen over kjente utnyttede sårbarheter. Byrået bekrefter at en nylig patchet autentiseringsomgåelse i SonicWall nå utnyttes i angrep. Amerikanske føderale etater er pålagt å sikre systemene innen torsdag.",
+      "betydning": "Norske virksomheter med SonicWall SMA 1000, Movable Type eller Rocket Terminal Emulator bør patche umiddelbart. SMA-enheter er eksponert mot internett og er derfor spesielt utsatt.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+        },
+        {
+          "navn": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-8",
+      "tittel": "Phoenix Contact rammet av dataangrep, trolig før løsepengeangrep",
+      "kategori": "industri",
+      "alvorlighet": "hoy",
+      "status": "ubekreftet",
+      "sammendrag": "Den tyske industriautomasjonsgiganten Phoenix Contact har tatt IT-systemer offline etter et angrep der data er stjålet. Det ser ut til å være forberedelse til et løsepengeangrep.",
+      "tekst": "Phoenix Contact har tatt IT-systemer offline etter et dataangrep. Ifølge SecurityWeek har angriperne stjålet data, og det ser ut til å være forberedelse til et løsepengeangrep. Omfanget og hvilke data som er berørt, er ikke oppgitt i artikkelen.",
+      "betydning": "Norske virksomheter som bruker Phoenix Contact-produkter eller har leverandørforhold til selskapet, bør følge med på meldinger om driftsforstyrrelser og mulig datalekkasje.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+        }
+      ]
+    }
+  ]
+}
