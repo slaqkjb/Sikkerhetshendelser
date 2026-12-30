@@ -1,22 +1,51 @@
 {
-  "dato": "2026-12-29",
-  "oppdatert": "2026-12-29T14:37:00.634Z",
+  "dato": "2026-12-30",
+  "oppdatert": "2026-12-30T13:43:29.302Z",
   "saker": [
     {
-      "id": "2026-12-29-1",
-      "tittel": "Citrix: Innbrudd i Endpoint Management eksponerte kundelegitimasjon",
+      "id": "2026-12-30-1",
+      "tittel": "Google bekrefter tyveri av kode til Gemini 4-modeller",
       "kategori": "teknologi",
-      "alvorlighet": "kritisk",
+      "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "En angriper brøt seg inn i Citrix' skytjeneste Endpoint Management og stjal kundedata. Citrix ber alle kunder rotere legitimasjon som er konfigurert i tjenesten.",
-      "tekst": "Citrix opplyser at en angriper brøt seg inn i skytjenesten Endpoint Management (CEM) på julaften og kopierte kundedata. Tjenesten lagrer passord, nøkler og API-nøkler som brukes til å administrere ansattes mobiler og bærbare PC-er. Ifølge SecurityWeek utnyttet angriperen en kjent sårbarhet i Apache Axis. Bare noen kunder er rammet, men Citrix anbefaler at alle kunder roterer all legitimasjon som er satt opp via tjenesten, også de som ikke er kontaktet.",
-      "betydning": "Norske virksomheter som bruker Citrix Endpoint Management bør rotere passord, nøkler og API-nøkler som er konfigurert i tjenesten. De bør også se etter uvanlig aktivitet mot administrerte enheter.",
+      "sammendrag": "Google har bekreftet at en ukjent angriper brøt seg inn i et skybasert testmiljø og stjal kode til to Gemini 4-modeller. Selskapet opplyser at det ikke er tegn til at brukerdata er kompromittert.",
+      "tekst": "Innbruddet skjedde 24. og 25. desember 2026 i et frittstående skymiljø som brukes til testing av Gemini-modeller. Ifølge Google utnyttet angriperen en sårbarhet knyttet til en ansatts legitimasjon. Kode for Gemini 4 Hydrogen og Carbon ble kopiert. FBI skal etterforske saken, og Google jobber med å identifisere angriperen.",
+      "betydning": "Saken viser at testmiljøer og ansattlegitimasjon er et attraktivt mål, også hos de største teknologiselskapene. Norske virksomheter som bruker Googles KI-tjenester har foreløpig ingen opplysninger om at kundedata er rammet.",
       "norge": false,
       "kilder": [
         {
-          "navn": "The Record",
-          "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/kunstig-intelligens/hackere-brot-seg-inn-og-stjal-kode-fra-googles-kraftigste-ki-modeller/7198525"
         },
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/kunstig-intelligens/fbi-etterforsker-hacking-av-googles-mest-avanserte-ki-modell/7198533"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-2",
+      "tittel": "Citrix: data stjålet fra skytjenesten Endpoint Management",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "En angriper brøt seg inn i Citrix' skytjeneste Endpoint Management og stjal kundedata, deriblant legitimasjon og API-nøkler. Citrix ber alle kunder bytte alle credentials som er satt opp via tjenesten.",
+      "tekst": "Citrix opplyser at innbruddet skjedde på julaften, og at angriperen kopierte data fra enkelte kunder. Rådet om å rotere legitimasjon gjelder likevel alle kunder, også dem selskapet ikke har kontaktet. Tjenesten lagrer hemmeligheter som brukes til å administrere ansattes enheter. SecurityWeek skriver at angriperen utnyttet en kjent sårbarhet i Apache Axis.",
+      "betydning": "Norske virksomheter som bruker Citrix Endpoint Management bør rotere alle credentials og API-nøkler som er konfigurert i tjenesten, uavhengig av om de er kontaktet.",
+      "norge": false,
+      "kilder": [
         {
           "navn": "SecurityWeek",
           "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
@@ -32,31 +61,14 @@
       ]
     },
     {
-      "id": "2026-12-29-2",
-      "tittel": "DNB Finans avdekket datainnbrudd som rammer nordiske kunder",
-      "kategori": "finans",
-      "alvorlighet": "middels",
-      "status": "bekreftet",
-      "sammendrag": "DNB Finans har avdekket et datainnbrudd der personopplysninger om enkelte nordiske kunder kan ha kommet på avveie.",
-      "tekst": "DNB Finans har avdekket et datainnbrudd der personopplysninger om enkelte nordiske kunder kan ha kommet på avveie. Digi.no omtaler saken som en av flere datainnbrudd i julen. Artikkelen oppgir ikke hvor mange som er rammet eller hvilke opplysninger det gjelder.",
-      "betydning": "Kunder av DNB Finans i Norge og Norden kan være berørt og bør følge med på henvendelser fra selskapet. De bør også være på vakt mot phishing og svindelforsøk.",
-      "norge": true,
-      "kilder": [
-        {
-          "navn": "Digi.no",
-          "url": "https://www.digi.no/sikkerhet/datainnbrudd-hos-dnb-kan-ha-fatt-info-om-nesten-10000-kunder/7198164"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-3",
-      "tittel": "Ansible Galaxy kompromittert via nulldagssårbarhet – tatt offline",
+      "id": "2026-12-30-3",
+      "tittel": "Red Hat tok Ansible Galaxy offline etter innbrudd",
       "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Red Hat har tatt Ansible Galaxy offline etter et innbrudd. En nulldagssårbarhet lot angriperen kjøre kode og hente ut tokens og administratorlegitimasjon.",
-      "tekst": "Red Hat tok det offentlige Ansible Galaxy-registeret offline etter at sikkerhetsselskapet Lava varslet om et innbrudd i helgen. En nulldagssårbarhet gjorde at en angriper kunne kjøre kode under import av samlinger. Dermed ble API-tokens, GitHub-tokens og administratorlegitimasjon eksponert i offentlige logger. StepSecurity sier angriperne lastet opp samlinger bygget for å kjøre på Galaxys servere og stjele legitimasjon. Den siste av dem hentet brukeres GitHub OAuth-tokens fra databasen. Red Hat etterforsker saken.",
-      "betydning": "Virksomheter som bruker Ansible-samlinger fra Galaxy eller logger inn med GitHub-konto bør vurdere å rotere tokens og kontrollere automatiseringskode hentet derfra i det aktuelle tidsrommet.",
+      "sammendrag": "Red Hat har tatt det offentlige Ansible Galaxy-registeret ned mens selskapet undersøker et sikkerhetsbrudd. Angripere skal ha lastet opp kode som stjeler legitimasjon, blant annet GitHub OAuth-tokens.",
+      "tekst": "Sikkerhetsselskapet Lava varslet om bruddet i helgen. En zero day-sårbarhet gjorde at en angriper kunne kjøre kode under import av collections, og API-tokens, GitHub-tokens og administratorlegitimasjon ble eksponert i offentlige logger. StepSecurity opplyser at de opplastede collectionene var laget for å kjøre på Galaxys servere, og at den siste spør databasen etter brukeres GitHub OAuth-tokens. Red Hat undersøker saken.",
+      "betydning": "Virksomheter som henter Ansible-innhold fra Galaxy eller logger inn med GitHub-konto bør vurdere å rotere tokens og kontrollere hva de har lastet ned.",
       "norge": false,
       "kilder": [
         {
@@ -74,45 +86,83 @@
       ]
     },
     {
-      "id": "2026-12-29-4",
-      "tittel": "HaloPSA-sårbarheten Halo2Shell utnyttes mot selvhostede servere",
-      "kategori": "teknologi",
-      "alvorlighet": "kritisk",
+      "id": "2026-12-30-4",
+      "tittel": "Wyoming erklærer unntakstilstand etter serie dataangrep",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "En kritisk sårbarhet i HaloPSA utnyttes aktivt, etter at exploit-kode ble offentlig. Halo sier at deres egne driftede instanser er patchet, og at selvhostede installasjoner er utsatt.",
-      "tekst": "Halo bekrefter at sårbarheten Halo2Shell, en nulldagssårbarhet i PSA-plattformen HaloPSA, utnyttes i enkelte upatchede selvhostede instanser. Angrepene startet dagen etter at sårbarheten ble offentliggjort med fungerende proof-of-concept-kode. Angripere kan kjøre kode på serverne uten innlogging. Halo sier at alle driftede instanser er patchet og uten tegn til kompromittering. Selskapet har oppfordret brukere av selvhostede installasjoner til å ta dem offline. HaloPSA brukes av IT-leverandører til å styre saker, fakturering og kundearbeid.",
-      "betydning": "Norske IT-leverandører og andre som kjører HaloPSA selv, bør følge Halos anbefalinger umiddelbart og undersøke om serverne er kompromittert.",
+      "sammendrag": "Guvernør Mark Gordon erklærte mandag unntakstilstand i Wyoming etter flere dataangrep mot statlige nettsteder og infrastruktur. Flere offentlige nettsider ble tatt ned.",
+      "tekst": "Ifølge delstatens IT-direktør har Wyoming opplevd en serie atskilte angrep med lignende mønster. Det siste angrepet tvang delstaten til å ta ned flere offentlige nettsteder, blant dem guvernørens og utenriksministerens (secretary of state), på grunn av sårbarheter i applikasjoner. SecurityWeek skriver at Wyoming er den fjerde delstaten som erklærer cybernødsituasjon i desember, og at to av angrepene antas å være KI-assisterte. Personopplysninger er eksponert i noen av angrepene.",
+      "betydning": "Saken viser at offentlige nettløsninger kan måtte tas helt ned når applikasjonssårbarheter utnyttes. Norske virksomheter bør se på hvor raskt de kan lukke og isolere eksponerte webapplikasjoner.",
       "norge": false,
       "kilder": [
         {
           "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
         },
         {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+          "navn": "The Record",
+          "url": "https://therecord.media/wyoming-state-government-cyberattacks"
         },
         {
           "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
         },
         {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/"
         }
       ]
     },
     {
-      "id": "2026-12-29-5",
-      "tittel": "PaperCut retter utnyttede nulldagssårbarheter i utskriftsprogramvare",
+      "id": "2026-12-30-5",
+      "tittel": "Slovakias regjeringskontor rammet av dataangrep",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Slovakias regjeringskontor, som støtter statsministeren og regjeringen, bekrefter et dataangrep. Enkelte tjenester er tatt ut av drift som en forholdsregel.",
+      "tekst": "Regjeringskontoret har bekreftet at systemene er utsatt for et angrep og har tatt noen tjenester offline. Artikkelen oppgir ikke hvem som står bak, hvordan angriperne kom seg inn eller om data er stjålet.",
+      "betydning": "Angrep mot regjeringsapparatet i et europeisk land er relevant for norske myndigheter og virksomheter som følger trusselbildet i Europa. Omfanget er foreløpig uklart.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/slovakia-cyberattack-government-office"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-6",
+      "tittel": "Oscar Health: 8,1 millioner rammet i tre datainnbrudd",
+      "kategori": "helse",
+      "alvorlighet": "hoy",
+      "status": "ubekreftet",
+      "sammendrag": "Tre separate hendelser hos Oscar Health rammer til sammen 8,1 millioner personer. Kontaktinformasjon, personnumre (Social Security numbers) og helseforsikringsopplysninger er stjålet.",
+      "tekst": "Ifølge SecurityWeek stammer dataene fra tre separate sikkerhetshendelser. De stjålne opplysningene omfatter kontaktinformasjon, Social Security-numre og helseforsikringsdetaljer. Artikkelen i oversikten gir ikke flere detaljer om angriperne eller når hendelsene skjedde.",
+      "betydning": "Hendelsen rammer først og fremst amerikanske kunder, men viser hvor sårbare helse- og forsikringsdata er for gjentatte innbrudd.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-7",
+      "tittel": "PaperCut-sårbarheter utnyttet som zero-days",
       "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "PaperCut har sluppet oppdateringer for sju sårbarheter, to av dem kritiske. Angripere har kjedet opptil fire av dem for å kjøre kode eksternt.",
-      "tekst": "PaperCut har gitt ut versjon 26.0.8 og 25.0.15 av NG og MF, som retter sju sårbarheter. To av dem er vurdert som kritiske. Selskapet kjenner til et lite antall målrettede angrep der opptil fire sårbarheter er kjedet for å kjøre kode eksternt på servere som er tilgjengelige fra internett.",
-      "betydning": "Virksomheter som kjører PaperCut NG eller MF, for eksempel skoler og kontorer, bør oppdatere raskt. Servere eksponert mot internett bør prioriteres.",
+      "sammendrag": "PaperCut har sluppet nødoppdateringer for NG og MF etter at angripere har kjedet sammen opptil fire sårbarheter for å kjøre kode eksternt. Til sammen er syv feil rettet.",
+      "tekst": "Oppdateringene, versjon 26.0.8 og 25.0.15, retter syv sårbarheter, to av dem kritiske. PaperCut kjenner til et lite antall målrettede angrep mot servere som er eksponert mot internett. Angriperne har kjedet opptil fire feil for å oppnå ekstern kodekjøring.",
+      "betydning": "Virksomheter med PaperCut NG eller MF som er tilgjengelig fra internett, bør oppdatere umiddelbart og vurdere å begrense ekstern tilgang.",
       "norge": false,
       "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+        },
         {
           "navn": "SecurityWeek",
           "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
@@ -124,65 +174,27 @@
       ]
     },
     {
-      "id": "2026-12-29-6",
-      "tittel": "Blackboard bekrefter sikkerhetsbrudd bak global LMS-nedetid",
-      "kategori": "utdanning",
-      "alvorlighet": "hoy",
+      "id": "2026-12-30-8",
+      "tittel": "Kritisk feil i ByteDance-agenten UI-TARS utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
       "status": "bekreftet",
-      "sammendrag": "Blackboard tok læringsplattformen offline etter et sikkerhetsbrudd som rammet enkelte kundemiljøer. Nedetiden gjaldt flere verdensdeler.",
-      "tekst": "Blackboard bekrefter at selskapet tok sin LMS-tjeneste offline etter et sikkerhetsbrudd som påvirket noen kundemiljøer. Nedetiden rammet kunder i Amerika, Europa, Midtøsten, Afrika og Asia-Stillehavsregionen. Den rammet også selskapets amerikanske myndighetssky. Artiklene oppgir ikke hvem som står bak eller hvilke data som er berørt.",
-      "betydning": "Utdanningsinstitusjoner som bruker Blackboard bør følge leverandørens oppdateringer og være forberedt på at brukerdata kan være berørt.",
+      "sammendrag": "Sårbarheten CVE-2026-81735 (CVSS 10,0) i den åpne KI-agenten UI-TARS utnyttes i angrep. Den lar angripere kjøre kommandoer uten autentisering.",
+      "tekst": "Feilen skyldes manglende autentisering for en kritisk funksjon og gir kommandokjøring som brukeren serveren kjører som. Rettelsen ble gjort i kildekoden til UI-TARS, men ble aldri publisert til NPM. Ifølge The Hacker News og Pluto Security er feilen fortsatt upatchet i tre npm-pakker.",
+      "betydning": "Norske utviklere og virksomheter som bruker UI-TARS via npm, kan være sårbare selv om en rettelse finnes i kildekoden. De bør kontrollere hvilken versjon de bruker og begrense nettverkstilgang til tjenesten.",
       "norge": false,
       "kilder": [
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
-        },
         {
           "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-7",
-      "tittel": "CISA: Utnyttede feil i SonicWall SMA 1000, Movable Type og Rocket",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "CISA har lagt til tre aktivt utnyttede sårbarheter i KEV-katalogen. Blant dem er en nylig patchet autentiseringsomgåelse i SonicWall SMA 1000.",
-      "tekst": "CISA la til sårbarheter i Six Apart Movable Type, SonicWall Secure Mobile Access 1000 og Rocket Terminal Emulator i katalogen over kjente utnyttede sårbarheter. Byrået bekrefter at en nylig patchet autentiseringsomgåelse i SonicWall nå utnyttes i angrep. Amerikanske føderale etater er pålagt å sikre systemene innen torsdag.",
-      "betydning": "Norske virksomheter med SonicWall SMA 1000, Movable Type eller Rocket Terminal Emulator bør patche umiddelbart. SMA-enheter er eksponert mot internett og er derfor spesielt utsatt.",
-      "norge": false,
-      "kilder": [
+          "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+        },
         {
           "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
-        },
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
-        },
-        {
-          "navn": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-8",
-      "tittel": "Phoenix Contact rammet av dataangrep, trolig før løsepengeangrep",
-      "kategori": "industri",
-      "alvorlighet": "hoy",
-      "status": "ubekreftet",
-      "sammendrag": "Den tyske industriautomasjonsgiganten Phoenix Contact har tatt IT-systemer offline etter et angrep der data er stjålet. Det ser ut til å være forberedelse til et løsepengeangrep.",
-      "tekst": "Phoenix Contact har tatt IT-systemer offline etter et dataangrep. Ifølge SecurityWeek har angriperne stjålet data, og det ser ut til å være forberedelse til et løsepengeangrep. Omfanget og hvilke data som er berørt, er ikke oppgitt i artikkelen.",
-      "betydning": "Norske virksomheter som bruker Phoenix Contact-produkter eller har leverandørforhold til selskapet, bør følge med på meldinger om driftsforstyrrelser og mulig datalekkasje.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
         }
       ]
     }
