@@ -1,0 +1,203 @@
+{
+  "dato": "2026-12-31",
+  "oppdatert": "2026-12-31T13:56:28.115Z",
+  "saker": [
+    {
+      "id": "2026-12-31-1",
+      "tittel": "Google: innbrudd i testmiljø med Gemini-modeller",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Google har meldt til SEC at en angriper brøt seg inn i et frittstående skybasert testmiljø med Gemini-modeller 24. og 25. desember. Anthropic skal ha blitt forsøkt angrepet på lignende måte, men blokkerte forsøkene.",
+      "tekst": "Alphabet meldte i en 8-K-melding til SEC om en vesentlig cyberhendelse hos Google 24. og 25. desember 2026. Angriperen utnyttet en sårbarhet knyttet til en ansattlegitimasjon og kom seg inn i et frittstående skytestmiljø som hostet Gemini-modeller. Norske medier skriver at kode fra selskapets kraftigste KI-modeller ble stjålet, og at det ikke er tegn til at brukerdata er kompromittert. Ifølge Reuters, gjengitt av The Hacker News, ble Anthropic utsatt for et lignende, mislykket angrep som ble oppdaget og stoppet uten vesentlig effekt.",
+      "betydning": "Saken viser at KI-modeller og utviklingsmiljøer er mål for målrettede angrep. Norske virksomheter som bruker slike tjenester bør følge med på hvordan leverandørene sikrer testmiljø og legitimasjon.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec/"
+        },
+        {
+          "navn": "Digi.no",
+          "url": "https://www.digi.no/kunstig-intelligens/hackere-brot-seg-inn-og-stjal-kode-fra-googles-kraftigste-ki-modeller/7198525"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-2",
+      "tittel": "Zoho bekrefter datatyveri etter sosial manipulering",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Angripere overtok to ansattkontoer hos Zoho via sosial manipulering og kopierte kundeinformasjon fra selskapets kundesystem.",
+      "tekst": "Zoho opplyser at angripere tok over arbeidskontoene til to ansatte gjennom sosial manipulering. Én av kontoene ble brukt til å kopiere informasjon fra systemet der selskapet lagrer kundeoppføringer. Ifølge selskapet ble ikke innloggingsopplysninger som passord og tokener, betalingskort- eller bankkontonumre eller kundenes forretningsdata i applikasjonene tatt.",
+      "betydning": "Norske virksomheter som bruker Zoho kan oppleve målrettet phishing basert på kundeopplysningene som ble kopiert. De bør være ekstra på vakt mot henvendelser som utgir seg for å komme fra leverandøren.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-3",
+      "tittel": "Apache Software Foundation brutt seg inn i via offentlig demo",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "En inntrenger fikk tilgang til interne systemer, sikkerhetskopier og lagret legitimasjon hos Apache Software Foundation. Inngangen var en offentlig demo av Apache Syncope.",
+      "tekst": "Apache Software Foundation har varslet om et sikkerhetsbrudd som ble oppdaget 8. desember. Angriperen kom inn via en offentlig demo av stiftelsens egen identitetsløsning Apache Syncope, som ga besøkende administratorlegitimasjon. Inntrengeren fikk tilgang til interne systemer, sikkerhetskopier og legitimasjonen som lå lagret der. Stiftelsen har tilbakestilt legitimasjon.",
+      "betydning": "Apache-programvare brukes bredt, også i Norge. Virksomheter bør følge stiftelsens varsler og vurdere om egne forbindelser eller hemmeligheter kan være berørt.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-4",
+      "tittel": "SYNLAB Frankrike hacket: helse- og bankdata stjålet",
+      "kategori": "helse",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "SYNLAB France, med nærmere 400 medisinske laboratorier, bekrefter et cyberangrep der helseopplysninger, adresser, personnumre og bankinformasjon er stjålet.",
+      "tekst": "SYNLAB France bekreftet 29. desember at selskapet er rammet av et cyberangrep. Ifølge DataBreaches.net gjelder det helsedata, hjemmeadresser, trygdenumre og bankopplysninger. Laboratorienettverket oppfordrer pasienter til å være på vakt mot misbruk av opplysningene. Omfanget i antall personer fremgår ikke av artikkelen.",
+      "betydning": "Saken gjelder en fransk enhet, men viser risikoen for helsesektoren. Norske helseaktører bør vurdere egen sikring av laboratorie- og pasientdata.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-5",
+      "tittel": "Aktivt utnyttede sårbarheter i VMware vCenter og Citrix NetScaler",
+      "kategori": "teknologi",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "CISA har lagt til flere sårbarheter i katalogen over utnyttede sårbarheter, blant annet en tredje vCenter-feil på to måneder. En massekampanje har samtidig skannet tusenvis av Citrix NetScaler-enheter.",
+      "tekst": "CISA la onsdag til åtte sårbarheter i Trellix HX Console, VMware vCenter og PaperCut. En av dem er en autentisert kommandoinjeksjon i vCenter, den tredje utnyttede vCenter-feilen på to måneder. SOCRadar beskriver en massekampanje 24. desember som skannet 9 337 NetScaler-enheter i 69 land etter en autentiseringsomgåelse (CVE-2026-19490, CVSS 9,3) som allerede er rettet. Tidligere i uken kom også GLPI, CAREL, Nu.Validator, Movable Type og SonicWall SMA 1000 på listen.",
+      "betydning": "VMware, Citrix og PaperCut er utbredt i norske virksomheter. Oppdateringer bør prioriteres, og eksponerte enheter bør sjekkes for tegn på kompromittering.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+          "navn": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-6",
+      "tittel": "GitHub rettet feil som kunne kompromittere Actions-arbeidsflyter",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "GitHub grep inn mot en sikkerhetsfeil som kunne latt en angriper kompromittere enkelte Actions-arbeidsflyter. Tiltaket forstyrret Actions midlertidig.",
+      "tekst": "GitHubs teknologisjef Vladimir Fedorov opplyste i et innlegg på X at selskapet natten før ble kjent med et mulig sikkerhetsproblem. Det kunne gjort det mulig for en trusselaktør å kompromittere visse Actions-arbeidsflyter. GitHub iverksatte umiddelbare tiltak, og det førte til midlertidige forstyrrelser i Actions.",
+      "betydning": "Mange norske utviklingsteam bruker GitHub Actions i CI/CD. De bør gå gjennom egne arbeidsflyter og hemmeligheter og følge GitHubs videre informasjon.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-7",
+      "tittel": "Europeiske banker stenger nettjenester midt i økende angrepsbølge",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Minst 18 banker i seks europeiske land har begrenset nettjenestene de siste to ukene, noen etter sikkerhetsbrudd og andre som føre-var-tiltak.",
+      "tekst": "The Record melder at minst 18 banker i seks europeiske land har begrenset nettbanktjenester de siste to ukene. Noen gjorde det etter sikkerhetsbrudd, andre som en forholdsregel. Bakgrunnen er økende bekymring for at KI-støttede cyberangrep kan gi omfattende forstyrrelser i finanssektoren.",
+      "betydning": "Utviklingen viser økt trusselnivå mot finanssektoren i Europa. Norske banker og deres leverandører bør være forberedt på lignende angrep.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-8",
+      "tittel": "Delstater erklærer cybernødsituasjon og rettssystem rammet i USA",
+      "kategori": "offentlig",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Wyoming er fjerde delstat i desember som erklærer cybernødsituasjon. Rhode Islands domstoler har avlyst rettsmøter etter et angrep.",
+      "tekst": "Fire cyberangrep i desember, to av dem antatt KI-støttet, har forstyrret delstatlige tjenester og eksponert personopplysninger, ifølge SecurityWeek. Wyoming er den fjerde delstaten som erklærer nødsituasjon. Rhode Island Judiciary ble rammet 27. desember, og dommeren i høyesterett suspenderte rettsmøter til 6. januar.",
+      "betydning": "Angrepene viser hvor sårbare offentlige tjenester er for driftsstans. Norske kommuner og statlige virksomheter bør teste beredskap for tjenestebortfall.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+        },
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-9",
+      "tittel": "Store lekkasjer: Oscar Health og ezTaxReturn",
+      "kategori": "helse",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Tre separate hendelser hos Oscar Health rammer 8,1 millioner personer. Et brudd hos ezTaxReturn rammer 2,6 millioner.",
+      "tekst": "Oscar Health meldes å ha hatt tre separate datainnbrudd der kontaktinformasjon, personnumre og helseforsikringsopplysninger ble stjålet. Til sammen rammes 8,1 millioner personer. Skatteopplysningstjenesten ezTaxReturn, som hjelper brukere med å fylle ut og sende inn føderale og delstatlige selvangivelser, har også meldt om et brudd som rammer 2,6 millioner.",
+      "betydning": "Sakene gjelder amerikanske kunder og har ingen kjent norsk tilknytning. De er eksempler på omfattende lekkasjer av sensitive personopplysninger.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+        }
+      ]
+    }
+  ]
+}
