@@ -1,0 +1,162 @@
+{
+  "dato": "2027-01-01",
+  "oppdatert": "2027-01-01T14:33:35.337Z",
+  "saker": [
+    {
+      "id": "2027-01-01-1",
+      "tittel": "Frankrike tok statlige nettsteder ned etter omfattende hackerangrep",
+      "kategori": "offentlig",
+      "alvorlighet": "kritisk",
+      "status": "bekreftet",
+      "sammendrag": "Den franske staten har tatt skatteetatens nettsted offline og stanset søknader om førerkort etter et innbrudd. Statsminister Lecornu omtaler angrepsbølgen som uten sidestykke.",
+      "tekst": "Etter et dataangrep tok den franske regjeringen skattenettstedet offline og suspenderte søknader om førerkort. Statsminister Sébastien Lecornu advarer om en enestående bølge av angrep som forstyrrer offentlige tjenester. Påtalemyndigheten i Paris mistenker at den samme aktøren, «OxRuby», står bak fire angrep i romjulen, blant annet mot parlamentet. Angrepene kan ha gitt tilgang til data om millioner av personer.",
+      "betydning": "Angrepene viser at sentrale offentlige tjenester i et europeisk land kan stanses over tid. Norske virksomheter og myndigheter bør se på beredskapen for tilsvarende hendelser.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/31/france-prosecutors-say-suspect-same-hacker-behind-holiday-cyberattacks/"
+        },
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/france-cyberattacks-website-offline"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-2",
+      "tittel": "Minst 18 europeiske banker har stengt eller begrenset nettjenester",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
+      "status": "ubekreftet",
+      "sammendrag": "Banker i seks europeiske land har de siste to ukene begrenset nettbanktjenester, noen etter sikkerhetsbrudd og andre som forholdsregel. Bakgrunnen er frykt for AI-støttede angrep mot finanssektoren.",
+      "tekst": "The Record melder at minst 18 banker i seks europeiske land har begrenset nettjenestene sine de siste to ukene. Noen gjorde det etter sikkerhetsbrudd, andre av forsiktighetshensyn. Det er økende bekymring for at AI-støttede cyberangrep kan gi omfattende forstyrrelser i finanssektoren. Saken bygger på én kilde, og artikkelen oppgir ikke hvilke banker eller land det gjelder.",
+      "betydning": "Norske banker og deres leverandører kan bli rammet av de samme angrepsmønstrene. Det gjør beredskap for nedetid i nettbank og betalingstjenester viktig.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Record",
+          "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-3",
+      "tittel": "Zoho bekrefter datainnbrudd etter sosial manipulering av ansatte",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Angripere kompromitterte to ansattkontoer hos Zoho via sosial manipulering og kopierte kundeinformasjon fra selskapets systemer.",
+      "tekst": "Zoho har bekreftet et datainnbrudd. Angripere tok over arbeidskontoene til to ansatte gjennom et angrep basert på sosial manipulering. Kontoene ble brukt til å kopiere kundeinformasjon fra Zohos systemer. Artiklene oppgir ikke hvor mange kunder som er rammet.",
+      "betydning": "Zoho brukes av mange virksomheter som skytjeneste. Norske kunder bør følge Zohos varsler og vurdere hvilke data som kan være eksponert.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-4",
+      "tittel": "Foxit bekrefter innbrudd i Admin Console og ber Entra-kunder bytte hemmeligheter",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Angripere utnyttet en sårbarhet i Foxit Admin Console og fikk tilgang til kunders integrasjonsinnstillinger og påloggingsdata. Kunder med Microsoft Entra bes tilbakekalle app-hemmeligheter.",
+      "tekst": "Foxit opplyser at selskapet er utsatt for et koordinert angrep mot egne systemer, blant annet Foxit Admin Console. Det kom etter meldinger om massive mistenkelige pålogginger mot Foxit PDF SSO-applikasjoner. Ifølge selskapet utnyttet angriperne en sårbarhet for autorisasjon på tvers av tenanter (cross-tenant) og fikk tilgang til enkelte kunders integrasjonsinnstillinger og legitimasjon. Foxit oppfordrer kunder som bruker Microsoft Entra til å tilbakekalle app-hemmeligheter.",
+      "betydning": "Virksomheter som bruker Foxit med Entra SSO bør raskt tilbakekalle og rotere hemmeligheter og se etter uvanlige pålogginger.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-5",
+      "tittel": "Zapier-brudd kan ha eksponert kundedata, API-nøkler og tilgangstokener",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "En uautorisert tredjepart brukte en ansatts konto til å hente kundeposter og Zap-konfigurasjon fra analyseverktøyet Looker. Aktiviteten pågikk fra 30. mars til 27. juli 2026.",
+      "tekst": "Zapier har opplyst om en sikkerhetshendelse. En uautorisert part tok i bruk en ansatts konto og fikk tilgang til analyseverktøyet Looker. Gjennom eksisterende tillatelser hentet den ut kundeposter og konfigurasjonsdata for Zaps mellom 30. mars og 27. juli 2026. API-nøkler og tilgangstokener kan ha blitt kompromittert.",
+      "betydning": "Virksomheter som kobler systemer via Zapier bør vurdere å rotere API-nøkler og tokens i tilkoblede tjenester.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-6",
+      "tittel": "ZeroTier rammet av innbrudd knyttet til mistenkt zero-day",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "ZeroTier opplyser om uautorisert tilgang til interne systemer via en mistenkt zero-day i Legacy Central. Brukere oppfordres til å opprette nettverkene sine på nytt.",
+      "tekst": "ZeroTier har beskrevet et innbrudd mellom 18. og 22. desember 2026. Angriperne utnyttet trolig en zero-day i plattformen Legacy Central. De nådde internt nettverk og databaser med begrensede faktureringsdata, og kanskje også kodelagre. Selskapet ber brukere opprette nettverkene sine på nytt.",
+      "betydning": "Norske virksomheter som bruker ZeroTier til virtuelle nettverk, bør følge anbefalingen og gå gjennom tilgangene sine.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+        },
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-7",
+      "tittel": "CISA: VMware vCenter, Trellix HX og PaperCut-sårbarheter utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "CISA har lagt åtte sårbarheter i Trellix HX Console, VMware vCenter og PaperCut i katalogen over utnyttede sårbarheter. En ny vCenter-feil er den tredje som utnyttes på to måneder.",
+      "tekst": "CISA la onsdag til åtte feil som berører Trellix HX Console, Broadcom VMware vCenter og PaperCut NG og MF i KEV-katalogen, med henvisning til aktiv utnyttelse. Blant dem er CVE-2026-149566 i vCenter, en autentisert kommandoinjeksjon i e-postarbeidsflyten (sendmail) som gir vilkårlig kommandokjøring. Den er den tredje vCenter-sårbarheten som er flagget som utnyttet på to måneder.",
+      "betydning": "Norske virksomheter som kjører disse produktene bør prioritere patching, spesielt vCenter, som gir tilgang til sentral infrastruktur.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "SecurityWeek",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-8",
+      "tittel": "Google bekrefter tyveri av Gemini-kode, Anthropic avverget lignende angrep",
+      "kategori": "teknologi",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Hackere brøt seg inn hos Google og stjal kode fra to Gemini-modeller. Anthropic sier det ble utsatt for mislykkede angrep omtrent samtidig.",
+      "tekst": "Google har opplyst om et innbrudd der hackere stjal kode fra to av selskapets Gemini-modeller. Anthropic bekrefter at det ble forsøkt angrepet omtrent samtidig, men at forsøkene mislyktes. Ifølge Reuters, som siterer en kilde, er det ingen tegn til vesentlig skade, og ingen kildekode eller kundedata er berørt.",
+      "betydning": "Angrep mot AI-utviklere kan ramme den underliggende teknologien norske virksomheter tar i bruk. Det er en påminnelse om leverandørrisiko.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+        },
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+        }
+      ]
+    }
+  ]
+}
