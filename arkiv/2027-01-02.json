@@ -1,0 +1,146 @@
+{
+  "dato": "2027-01-02",
+  "oppdatert": "2027-01-02T13:04:49.170Z",
+  "saker": [
+    {
+      "id": "2027-01-02-1",
+      "tittel": "Alby bekrefter bitcointyveri fra skylommebøker etter innbrudd",
+      "kategori": "finans",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Angripere har brutt seg inn i systemene til Alby, selskapet bak Lightning-lommeboken Alby Hub. Midler er tatt fra enkelte kunder som bruker Alby Cloud.",
+      "tekst": "Alby opplyser at angripere har kommet seg inn i selskapets systemer, og at midler er tappet fra noen kunder av hostingtjenesten Alby Cloud. Selskapet tok egne tjenester ned som en forholdsregel. Brukere som kjører Alby Hub på egen maskinvare og har en tilknyttet Alby-konto, får beskjed om å slå av lommeboken inntil videre. Omfanget av tyveriet er ikke oppgitt i artikkelen.",
+      "betydning": "Norske brukere av Alby Hub, også med selvhostet løsning, bør følge selskapets råd og slå av lommeboken til situasjonen er avklart.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-2",
+      "tittel": "Zapier-brudd kan ha eksponert kundedata, API-nøkler og tokens",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Zapier har varslet om en sikkerhetshendelse der en uautorisert tredjepart fikk tilgang til kundeopplysninger og Zap-konfigurasjon. API-nøkler og tilgangstokens kan være kompromittert.",
+      "tekst": "Ifølge Zapier brukte en uautorisert tredjepart kontoen til en ansatt for å komme seg inn i analyseverktøyet Looker. Med eksisterende rettigheter ble det gjort spørringer mot kundeposter og konfigurasjonsdata for Zaps. Aktiviteten pågikk mellom 30. mars og 27. juli 2026. API-nøkler og tilgangstokens kan ha blitt kompromittert.",
+      "betydning": "Norske virksomheter som bruker Zapier til automatisering bør vurdere å rotere API-nøkler og tokens i tilkoblede tjenester.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-3",
+      "tittel": "Foxit bekrefter innbrudd i Admin Console og ber om tilbakekalling av app-hemmeligheter",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Foxit har bekreftet et koordinert angrep mot egne systemer, blant annet Foxit Admin Console. Kunder som bruker Microsoft Entra, oppfordres til å tilbakekalle app-hemmeligheter.",
+      "tekst": "Angrepet kom etter meldinger om et stort antall ondsinnede innloggingsforsøk mot Foxits PDF SSO-applikasjoner. Ifølge Foxit utnyttet angriperne en sårbarhet i tilgangsstyringen mellom tenanter i Admin Console. De fikk tilgang til enkelte av kundenes integrasjonsinnstillinger og legitimasjon.",
+      "betydning": "Norske virksomheter som bruker Foxit med Entra-integrasjon bør følge selskapets råd og tilbakekalle og bytte ut app-hemmeligheter.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-4",
+      "tittel": "Ny iOS-utnyttelsespakke «d0wnp0ur» brukes aktivt via kompromitterte nettsteder",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "Forskere har avdekket den første kjente angrepskjeden mot iOS 27. Den brukes på hackede nettsteder for å infisere iPhone via Safari og stjele øktinformasjonskapsler.",
+      "tekst": "Utnyttelsespakken er kalt d0wnp0ur og bygger på en eldre angrepskjede kalt sl0pra1n. Ifølge iVerify og Report URI brukes den aktivt mot mål via Safari, og den utnytter CVE-2026-132519. Målet er å stjele øktinformasjonskapsler og kapre nettkontoer. Det er ifølge artikkelen ikke nødvendig med brukerinteraksjon ut over å besøke et infisert nettsted.",
+      "betydning": "Norske iPhone-brukere og virksomheter med iOS-enheter bør holde enhetene oppdatert og følge Apples råd, siden angrepet skjer gjennom vanlig nettsurfing.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+        },
+        {
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-5",
+      "tittel": "Over 23 900 WhatsApp Business-tokens stjålet i pågående kampanje",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "ubekreftet",
+      "sammendrag": "CloudSEK melder om en kampanje mot leverandører som sender WhatsApp-meldinger for bedrifter. Angriperne kan sende meldinger fra ekte numre til banker, butikker og offentlige etater.",
+      "tekst": "Ifølge CloudSEK er over 23 900 tokens høstet i en pågående kampanje mot leverandørene som formidler meldinger for virksomheter. En melding sendt med stjålet legitimasjon havner i kundens eksisterende chat med organisasjonen, under det riktige navnet. Dette gjør svindelmeldinger vanskelige å avsløre. Opplysningene kommer fra CloudSEK alene.",
+      "betydning": "Norske virksomheter som sender kundemeldinger via WhatsApp Business gjennom leverandører bør kontrollere tilgangsnøkler, og kunder bør være forsiktige med lenker selv i kjente chatter.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-6",
+      "tittel": "AlmaLinux tilbakestiller alle passord etter innbrudd i feilsporingssystem",
+      "kategori": "teknologi",
+      "alvorlighet": "middels",
+      "status": "bekreftet",
+      "sammendrag": "Angripere brøt seg inn i AlmaLinux sin offentlige feilsporer ved å utnytte en mistenkt nulldagssårbarhet i MantisBT. Alle kontoer som noen gang har logget inn, har fått passordet tilbakestilt.",
+      "tekst": "AlmaLinux opplyser at feilsporeren ble kompromittert gjennom en svakhet i MantisBT, programvaren den kjører på. Brukerne må velge nytt passord før de kan logge inn på sin sentrale AlmaLinux-konto igjen. Flaggingen som nulldag er en mistanke.",
+      "betydning": "Norske brukere av AlmaLinux-kontoer bør bytte passord også andre steder hvis det er gjenbrukt, og virksomheter som kjører MantisBT bør følge med på oppdateringer.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-7",
+      "tittel": "CISA: HaloPSA-sårbarhet «Halo2Shell» utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "CISA har lagt CVE-2026-160777 i HaloPSA (CVSS 9,3) til katalogen over utnyttede sårbarheter. Amerikanske etater må patche innen 3. januar 2027.",
+      "tekst": "CISA bekrefter at trusselaktører aktivt utnytter den nylig patchede sårbarheten, kalt Halo2Shell. Den er vurdert til 9,3 på CVSS v4. Føderale etater i USA har frist til 3. januar 2027 for å installere rettelsene.",
+      "betydning": "Norske virksomheter som bruker HaloPSA bør patche umiddelbart og undersøke om systemene er utnyttet.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-8",
+      "tittel": "Falske jobbintervjuer brukes av nordkoreanske hackere mot europeiske selskaper",
+      "kategori": "teknologi",
+      "alvorlighet": "middels",
+      "status": "ubekreftet",
+      "sammendrag": "Ingeniøren har deltatt i et svindelopptak som ligner en nordkoreansk hacker, og viser hvordan falske jobbintervjuer brukes for å få tilgang til europeiske virksomheter.",
+      "tekst": "Ifølge Version2/Ingeniøren har nordkoreanske hackere over tid brukt falske jobbsamtaler for å komme inn i europeiske selskaper. Journalisten deltok selv i en slik samtale med en person som ligner en nordkoreansk hacker. Artikkelen gir et sjeldent innblikk i metoden. Koblingen til Lazarus-gruppen er basert på journalistens egen vurdering.",
+      "betydning": "Nordiske virksomheter og jobbsøkere bør være på vakt mot uventede jobbtilbud og intervjuer som ber om å installere programvare eller dele tilgang.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "Version2",
+          "url": "https://www.version2.dk/artikel/falske-jobsamtaler-med-nordkoreanske-hackere-haerger-virksomheder-saadan-gik-min-jobsamtale-med-0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,92 +1,33 @@
 {
-  "dato": "2027-01-01",
-  "oppdatert": "2027-01-01T14:33:35.337Z",
+  "dato": "2027-01-02",
+  "oppdatert": "2027-01-02T13:04:49.170Z",
   "saker": [
     {
-      "id": "2027-01-01-1",
-      "tittel": "Frankrike tok statlige nettsteder ned etter omfattende hackerangrep",
-      "kategori": "offentlig",
-      "alvorlighet": "kritisk",
-      "status": "bekreftet",
-      "sammendrag": "Den franske staten har tatt skatteetatens nettsted offline og stanset søknader om førerkort etter et innbrudd. Statsminister Lecornu omtaler angrepsbølgen som uten sidestykke.",
-      "tekst": "Etter et dataangrep tok den franske regjeringen skattenettstedet offline og suspenderte søknader om førerkort. Statsminister Sébastien Lecornu advarer om en enestående bølge av angrep som forstyrrer offentlige tjenester. Påtalemyndigheten i Paris mistenker at den samme aktøren, «OxRuby», står bak fire angrep i romjulen, blant annet mot parlamentet. Angrepene kan ha gitt tilgang til data om millioner av personer.",
-      "betydning": "Angrepene viser at sentrale offentlige tjenester i et europeisk land kan stanses over tid. Norske virksomheter og myndigheter bør se på beredskapen for tilsvarende hendelser.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "DataBreaches.net",
-          "url": "https://databreaches.net/2026/12/31/france-prosecutors-say-suspect-same-hacker-behind-holiday-cyberattacks/"
-        },
-        {
-          "navn": "The Record",
-          "url": "https://therecord.media/france-cyberattacks-website-offline"
-        }
-      ]
-    },
-    {
-      "id": "2027-01-01-2",
-      "tittel": "Minst 18 europeiske banker har stengt eller begrenset nettjenester",
+      "id": "2027-01-02-1",
+      "tittel": "Alby bekrefter bitcointyveri fra skylommebøker etter innbrudd",
       "kategori": "finans",
       "alvorlighet": "hoy",
-      "status": "ubekreftet",
-      "sammendrag": "Banker i seks europeiske land har de siste to ukene begrenset nettbanktjenester, noen etter sikkerhetsbrudd og andre som forholdsregel. Bakgrunnen er frykt for AI-støttede angrep mot finanssektoren.",
-      "tekst": "The Record melder at minst 18 banker i seks europeiske land har begrenset nettjenestene sine de siste to ukene. Noen gjorde det etter sikkerhetsbrudd, andre av forsiktighetshensyn. Det er økende bekymring for at AI-støttede cyberangrep kan gi omfattende forstyrrelser i finanssektoren. Saken bygger på én kilde, og artikkelen oppgir ikke hvilke banker eller land det gjelder.",
-      "betydning": "Norske banker og deres leverandører kan bli rammet av de samme angrepsmønstrene. Det gjør beredskap for nedetid i nettbank og betalingstjenester viktig.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "The Record",
-          "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
-        }
-      ]
-    },
-    {
-      "id": "2027-01-01-3",
-      "tittel": "Zoho bekrefter datainnbrudd etter sosial manipulering av ansatte",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "Angripere kompromitterte to ansattkontoer hos Zoho via sosial manipulering og kopierte kundeinformasjon fra selskapets systemer.",
-      "tekst": "Zoho har bekreftet et datainnbrudd. Angripere tok over arbeidskontoene til to ansatte gjennom et angrep basert på sosial manipulering. Kontoene ble brukt til å kopiere kundeinformasjon fra Zohos systemer. Artiklene oppgir ikke hvor mange kunder som er rammet.",
-      "betydning": "Zoho brukes av mange virksomheter som skytjeneste. Norske kunder bør følge Zohos varsler og vurdere hvilke data som kan være eksponert.",
-      "norge": false,
-      "kilder": [
-        {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
-        },
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
-        }
-      ]
-    },
-    {
-      "id": "2027-01-01-4",
-      "tittel": "Foxit bekrefter innbrudd i Admin Console og ber Entra-kunder bytte hemmeligheter",
-      "kategori": "teknologi",
-      "alvorlighet": "hoy",
-      "status": "bekreftet",
-      "sammendrag": "Angripere utnyttet en sårbarhet i Foxit Admin Console og fikk tilgang til kunders integrasjonsinnstillinger og påloggingsdata. Kunder med Microsoft Entra bes tilbakekalle app-hemmeligheter.",
-      "tekst": "Foxit opplyser at selskapet er utsatt for et koordinert angrep mot egne systemer, blant annet Foxit Admin Console. Det kom etter meldinger om massive mistenkelige pålogginger mot Foxit PDF SSO-applikasjoner. Ifølge selskapet utnyttet angriperne en sårbarhet for autorisasjon på tvers av tenanter (cross-tenant) og fikk tilgang til enkelte kunders integrasjonsinnstillinger og legitimasjon. Foxit oppfordrer kunder som bruker Microsoft Entra til å tilbakekalle app-hemmeligheter.",
-      "betydning": "Virksomheter som bruker Foxit med Entra SSO bør raskt tilbakekalle og rotere hemmeligheter og se etter uvanlige pålogginger.",
+      "sammendrag": "Angripere har brutt seg inn i systemene til Alby, selskapet bak Lightning-lommeboken Alby Hub. Midler er tatt fra enkelte kunder som bruker Alby Cloud.",
+      "tekst": "Alby opplyser at angripere har kommet seg inn i selskapets systemer, og at midler er tappet fra noen kunder av hostingtjenesten Alby Cloud. Selskapet tok egne tjenester ned som en forholdsregel. Brukere som kjører Alby Hub på egen maskinvare og har en tilknyttet Alby-konto, får beskjed om å slå av lommeboken inntil videre. Omfanget av tyveriet er ikke oppgitt i artikkelen.",
+      "betydning": "Norske brukere av Alby Hub, også med selvhostet løsning, bør følge selskapets råd og slå av lommeboken til situasjonen er avklart.",
       "norge": false,
       "kilder": [
         {
           "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+          "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
         }
       ]
     },
     {
-      "id": "2027-01-01-5",
-      "tittel": "Zapier-brudd kan ha eksponert kundedata, API-nøkler og tilgangstokener",
+      "id": "2027-01-02-2",
+      "tittel": "Zapier-brudd kan ha eksponert kundedata, API-nøkler og tokens",
       "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "En uautorisert tredjepart brukte en ansatts konto til å hente kundeposter og Zap-konfigurasjon fra analyseverktøyet Looker. Aktiviteten pågikk fra 30. mars til 27. juli 2026.",
-      "tekst": "Zapier har opplyst om en sikkerhetshendelse. En uautorisert part tok i bruk en ansatts konto og fikk tilgang til analyseverktøyet Looker. Gjennom eksisterende tillatelser hentet den ut kundeposter og konfigurasjonsdata for Zaps mellom 30. mars og 27. juli 2026. API-nøkler og tilgangstokener kan ha blitt kompromittert.",
-      "betydning": "Virksomheter som kobler systemer via Zapier bør vurdere å rotere API-nøkler og tokens i tilkoblede tjenester.",
+      "sammendrag": "Zapier har varslet om en sikkerhetshendelse der en uautorisert tredjepart fikk tilgang til kundeopplysninger og Zap-konfigurasjon. API-nøkler og tilgangstokens kan være kompromittert.",
+      "tekst": "Ifølge Zapier brukte en uautorisert tredjepart kontoen til en ansatt for å komme seg inn i analyseverktøyet Looker. Med eksisterende rettigheter ble det gjort spørringer mot kundeposter og konfigurasjonsdata for Zaps. Aktiviteten pågikk mellom 30. mars og 27. juli 2026. API-nøkler og tilgangstokens kan ha blitt kompromittert.",
+      "betydning": "Norske virksomheter som bruker Zapier til automatisering bør vurdere å rotere API-nøkler og tokens i tilkoblede tjenester.",
       "norge": false,
       "kilder": [
         {
@@ -96,65 +37,108 @@
       ]
     },
     {
-      "id": "2027-01-01-6",
-      "tittel": "ZeroTier rammet av innbrudd knyttet til mistenkt zero-day",
+      "id": "2027-01-02-3",
+      "tittel": "Foxit bekrefter innbrudd i Admin Console og ber om tilbakekalling av app-hemmeligheter",
       "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "ZeroTier opplyser om uautorisert tilgang til interne systemer via en mistenkt zero-day i Legacy Central. Brukere oppfordres til å opprette nettverkene sine på nytt.",
-      "tekst": "ZeroTier har beskrevet et innbrudd mellom 18. og 22. desember 2026. Angriperne utnyttet trolig en zero-day i plattformen Legacy Central. De nådde internt nettverk og databaser med begrensede faktureringsdata, og kanskje også kodelagre. Selskapet ber brukere opprette nettverkene sine på nytt.",
-      "betydning": "Norske virksomheter som bruker ZeroTier til virtuelle nettverk, bør følge anbefalingen og gå gjennom tilgangene sine.",
+      "sammendrag": "Foxit har bekreftet et koordinert angrep mot egne systemer, blant annet Foxit Admin Console. Kunder som bruker Microsoft Entra, oppfordres til å tilbakekalle app-hemmeligheter.",
+      "tekst": "Angrepet kom etter meldinger om et stort antall ondsinnede innloggingsforsøk mot Foxits PDF SSO-applikasjoner. Ifølge Foxit utnyttet angriperne en sårbarhet i tilgangsstyringen mellom tenanter i Admin Console. De fikk tilgang til enkelte av kundenes integrasjonsinnstillinger og legitimasjon.",
+      "betydning": "Norske virksomheter som bruker Foxit med Entra-integrasjon bør følge selskapets råd og tilbakekalle og bytte ut app-hemmeligheter.",
       "norge": false,
       "kilder": [
         {
           "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
-        },
-        {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
+          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
         }
       ]
     },
     {
-      "id": "2027-01-01-7",
-      "tittel": "CISA: VMware vCenter, Trellix HX og PaperCut-sårbarheter utnyttes aktivt",
+      "id": "2027-01-02-4",
+      "tittel": "Ny iOS-utnyttelsespakke «d0wnp0ur» brukes aktivt via kompromitterte nettsteder",
       "kategori": "teknologi",
       "alvorlighet": "hoy",
       "status": "bekreftet",
-      "sammendrag": "CISA har lagt åtte sårbarheter i Trellix HX Console, VMware vCenter og PaperCut i katalogen over utnyttede sårbarheter. En ny vCenter-feil er den tredje som utnyttes på to måneder.",
-      "tekst": "CISA la onsdag til åtte feil som berører Trellix HX Console, Broadcom VMware vCenter og PaperCut NG og MF i KEV-katalogen, med henvisning til aktiv utnyttelse. Blant dem er CVE-2026-149566 i vCenter, en autentisert kommandoinjeksjon i e-postarbeidsflyten (sendmail) som gir vilkårlig kommandokjøring. Den er den tredje vCenter-sårbarheten som er flagget som utnyttet på to måneder.",
-      "betydning": "Norske virksomheter som kjører disse produktene bør prioritere patching, spesielt vCenter, som gir tilgang til sentral infrastruktur.",
+      "sammendrag": "Forskere har avdekket den første kjente angrepskjeden mot iOS 27. Den brukes på hackede nettsteder for å infisere iPhone via Safari og stjele øktinformasjonskapsler.",
+      "tekst": "Utnyttelsespakken er kalt d0wnp0ur og bygger på en eldre angrepskjede kalt sl0pra1n. Ifølge iVerify og Report URI brukes den aktivt mot mål via Safari, og den utnytter CVE-2026-132519. Målet er å stjele øktinformasjonskapsler og kapre nettkontoer. Det er ifølge artikkelen ikke nødvendig med brukerinteraksjon ut over å besøke et infisert nettsted.",
+      "betydning": "Norske iPhone-brukere og virksomheter med iOS-enheter bør holde enhetene oppdatert og følge Apples råd, siden angrepet skjer gjennom vanlig nettsurfing.",
       "norge": false,
       "kilder": [
         {
-          "navn": "SecurityWeek",
-          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
         },
         {
-          "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+          "navn": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
         }
       ]
     },
     {
-      "id": "2027-01-01-8",
-      "tittel": "Google bekrefter tyveri av Gemini-kode, Anthropic avverget lignende angrep",
+      "id": "2027-01-02-5",
+      "tittel": "Over 23 900 WhatsApp Business-tokens stjålet i pågående kampanje",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "ubekreftet",
+      "sammendrag": "CloudSEK melder om en kampanje mot leverandører som sender WhatsApp-meldinger for bedrifter. Angriperne kan sende meldinger fra ekte numre til banker, butikker og offentlige etater.",
+      "tekst": "Ifølge CloudSEK er over 23 900 tokens høstet i en pågående kampanje mot leverandørene som formidler meldinger for virksomheter. En melding sendt med stjålet legitimasjon havner i kundens eksisterende chat med organisasjonen, under det riktige navnet. Dette gjør svindelmeldinger vanskelige å avsløre. Opplysningene kommer fra CloudSEK alene.",
+      "betydning": "Norske virksomheter som sender kundemeldinger via WhatsApp Business gjennom leverandører bør kontrollere tilgangsnøkler, og kunder bør være forsiktige med lenker selv i kjente chatter.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-6",
+      "tittel": "AlmaLinux tilbakestiller alle passord etter innbrudd i feilsporingssystem",
       "kategori": "teknologi",
       "alvorlighet": "middels",
       "status": "bekreftet",
-      "sammendrag": "Hackere brøt seg inn hos Google og stjal kode fra to Gemini-modeller. Anthropic sier det ble utsatt for mislykkede angrep omtrent samtidig.",
-      "tekst": "Google har opplyst om et innbrudd der hackere stjal kode fra to av selskapets Gemini-modeller. Anthropic bekrefter at det ble forsøkt angrepet omtrent samtidig, men at forsøkene mislyktes. Ifølge Reuters, som siterer en kilde, er det ingen tegn til vesentlig skade, og ingen kildekode eller kundedata er berørt.",
-      "betydning": "Angrep mot AI-utviklere kan ramme den underliggende teknologien norske virksomheter tar i bruk. Det er en påminnelse om leverandørrisiko.",
+      "sammendrag": "Angripere brøt seg inn i AlmaLinux sin offentlige feilsporer ved å utnytte en mistenkt nulldagssårbarhet i MantisBT. Alle kontoer som noen gang har logget inn, har fått passordet tilbakestilt.",
+      "tekst": "AlmaLinux opplyser at feilsporeren ble kompromittert gjennom en svakhet i MantisBT, programvaren den kjører på. Brukerne må velge nytt passord før de kan logge inn på sin sentrale AlmaLinux-konto igjen. Flaggingen som nulldag er en mistanke.",
+      "betydning": "Norske brukere av AlmaLinux-kontoer bør bytte passord også andre steder hvis det er gjenbrukt, og virksomheter som kjører MantisBT bør følge med på oppdateringer.",
       "norge": false,
       "kilder": [
         {
-          "navn": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
-        },
+          "navn": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-7",
+      "tittel": "CISA: HaloPSA-sårbarhet «Halo2Shell» utnyttes aktivt",
+      "kategori": "teknologi",
+      "alvorlighet": "hoy",
+      "status": "bekreftet",
+      "sammendrag": "CISA har lagt CVE-2026-160777 i HaloPSA (CVSS 9,3) til katalogen over utnyttede sårbarheter. Amerikanske etater må patche innen 3. januar 2027.",
+      "tekst": "CISA bekrefter at trusselaktører aktivt utnytter den nylig patchede sårbarheten, kalt Halo2Shell. Den er vurdert til 9,3 på CVSS v4. Føderale etater i USA har frist til 3. januar 2027 for å installere rettelsene.",
+      "betydning": "Norske virksomheter som bruker HaloPSA bør patche umiddelbart og undersøke om systemene er utnyttet.",
+      "norge": false,
+      "kilder": [
         {
           "navn": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-8",
+      "tittel": "Falske jobbintervjuer brukes av nordkoreanske hackere mot europeiske selskaper",
+      "kategori": "teknologi",
+      "alvorlighet": "middels",
+      "status": "ubekreftet",
+      "sammendrag": "Ingeniøren har deltatt i et svindelopptak som ligner en nordkoreansk hacker, og viser hvordan falske jobbintervjuer brukes for å få tilgang til europeiske virksomheter.",
+      "tekst": "Ifølge Version2/Ingeniøren har nordkoreanske hackere over tid brukt falske jobbsamtaler for å komme inn i europeiske selskaper. Journalisten deltok selv i en slik samtale med en person som ligner en nordkoreansk hacker. Artikkelen gir et sjeldent innblikk i metoden. Koblingen til Lazarus-gruppen er basert på journalistens egen vurdering.",
+      "betydning": "Nordiske virksomheter og jobbsøkere bør være på vakt mot uventede jobbtilbud og intervjuer som ber om å installere programvare eller dele tilgang.",
+      "norge": false,
+      "kilder": [
+        {
+          "navn": "Version2",
+          "url": "https://www.version2.dk/artikel/falske-jobsamtaler-med-nordkoreanske-hackere-haerger-virksomheder-saadan-gik-min-jobsamtale-med-0"
         }
       ]
     }
